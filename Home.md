@@ -1,3 +1,4 @@
+# EcoPortal Help Desk Documentation
 Welcome to EcoPortal documentation wiki.
 
 There are multiple sources for documentation :
