@@ -1,0 +1,1 @@
+Creating and Editing Semantic Resources with VocBench Documentation
