@@ -2,12 +2,12 @@
 This page describes the general information about EcoPortal:
 ***
 
-- [What is EcoPortal and who developed it?](#what)
-- [Why EcoPortal and how it works?](#why)
-- [Terms of usage](#termsusage)
-- [How to Cite EcoPortal](#howtocite)
-- [Team](#team)
-- [Contacts](#contacts)
+> - [What is EcoPortal and who developed it?](#what)
+> - [Why EcoPortal and how it works?](#why)
+> - [Terms of usage](#termsusage)
+> - [How to Cite EcoPortal](#howtocite)
+> - [Team](#team)
+> - [Contacts](#contacts)
 
 ***
 
