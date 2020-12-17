@@ -146,6 +146,7 @@ You can use the [form](http://ecoportal.lifewatchitaly.eu/feedback?location=http
 <address>
   <a href="mailto:service.centre@lifewatch.eu">service.centre@lifewatch.eu</a>
 </address>
+If you are interested and would like to join our information mailing list, please subscribe to our user mailing list.
 
 
 
