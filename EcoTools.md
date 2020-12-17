@@ -1,4 +1,5 @@
-> Contents
+This page describes the general information about tools available on EcoPortal:
+
 > 1. [Browse](#browse) 
 > 2. [Search](#search) 
 > 3. [Mappings](#mappings)  
