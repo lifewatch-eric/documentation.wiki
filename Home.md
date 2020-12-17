@@ -27,7 +27,7 @@ Welcome to EcoPortal documentation wiki.
     </td>
   </tr>
   <tr>
-    <th>Create and Edit Semantic<br\>Resources with VocBench </th>
+    <th>Creating and Editing Semantic Resources</th>
     <th>DOI Service</th>
     <th>Developer</th>
   </tr>
