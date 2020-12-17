@@ -55,7 +55,34 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 
 ## Team
 
-Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+<table>
+  <tr>
+    <td align="center">
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.jpg" alt="About-EcoPortal" width="150"/>
+    </td>
+    <td align="center">
+      <h3>Nicola Fiore</h3>
+      <p>Service Centre ICT Coordinator<p/>
+      <p>Service Centre - LifeWatch ERIC<p/>
+      <address>
+       <a href="nicola.fiore@lifewatch.eu">nicola.fiore@lifewatch.eu</a>
+      </address>
+    </td>
+    <td align="center">
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/ilaria-rosati.jpg" alt="About-EcoPortal" width="150"/>
+    </td>
+    <td align="center">
+      <h3>Ilaria Rosati</h3>
+      <p>Data Manager - LifeWatch Italy<p/>
+      <p>Research Institute on Terrestrial Ecosystems - National Research CouncilC<p/>
+      <p>Research Council</p>
+      <address>
+       <a href="ilaria.rosati@cnr.it">ilaria.rosati@cnr.it</a>
+      </address>
+    </td>
+  </tr>
+  <tr>
+</table>
 
 
 
