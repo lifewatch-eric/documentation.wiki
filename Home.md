@@ -1,9 +1,9 @@
 # EcoPortal Help Desk Documentation
 Welcome to EcoPortal documentation wiki.
 
-| Italic             |  Block letters |
-:-------------------------:|:-------------------------:
-![](assets/img/About EcoPortal.png)  |  ![](outputs/output_Biotouch/18-15_02-02-2018/Identification/BLOCK_LETTERS/BLOCK_LETTERS_movementPoints_cmc.png)
+| About EcoPortal           |  EcoTools |  Publishing Semantic Resources
+:-------------------------:|:-------------------------:|:-------------------------:
+<a href="https://github.com/lifewatch-eric/documentation/wiki/About-EcoPortal"><img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/About%20EcoPortal.png" alt="About-EcoPortal" width="200"/></a>  |  <a href="https://github.com/lifewatch-eric/documentation/wiki/EcoTools"><img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools.png" alt="EcoTools" width="200"/></a>  |  <a href="https://github.com/lifewatch-eric/documentation/wiki/Create-and-Edit-Semantic-Resources-with-VocBench"><img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/Publishing%20Semantic%20Resources.svg" alt="EcoTools" width="200"/></a>
 
 There are multiple sources for documentation :
 - [About EcoPortal](https://github.com/lifewatch-eric/documentation/wiki/About-EcoPortal)
