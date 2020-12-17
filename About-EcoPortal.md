@@ -57,8 +57,8 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 
 <table>
   <tr>
-    <td align="center">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.jpg" alt="About-EcoPortal" width="200" height="200"/>
+    <td align="center" width="200" height="200">
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.jpg" alt="fiore"/>
     </td>
     <td align="center" width="300" height="300">
       <h3>Nicola Fiore</h3>
@@ -68,8 +68,8 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
        <a href="mailto:nicola.fiore@lifewatch.eu">nicola.fiore@lifewatch.eu</a>
       </address>
     </td>
-    <td align="center">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/ilaria-rosati.jpg" alt="About-EcoPortal" width="200" height="200"/>
+    <td align="center" width="200" height="200">
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/ilaria-rosati.jpg" alt="rosati"/>
     </td>
     <td align="center" width="300" height="300">
       <h3>Ilaria Rosati</h3>
@@ -81,7 +81,30 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
       </address>
     </td>
   </tr>
-  <tr>
+   <tr>
+    <td align="center" width="200" height="200">
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/maria-rita-pasimeni.jpg" alt="pasimeni"/>
+    </td>
+    <td align="center" width="300" height="300">
+      <h3>Maria Rita Pasimeni</h3>
+      <p>Data Consultant - LifeWatch ERIC<p/>
+      <address>
+       <a href="mailto:mariarita.pasimeni@unisalento.it">mariarita.pasimeni@unisalento.it</a>
+      </address>
+    </td>
+    <td align="center" width="200" height="200">
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/claudio ruschi.jpg" alt="rosati"/>
+    </td>
+    <td align="center" width="300" height="300">
+      <h3>Claudio Cruschi</h3>
+      <p>Data Manager - LifeWatch Italy<p/>
+      <p>Research Institute on Terrestrial Ecosystems - National Research CouncilC<p/>
+      <p>Research Council</p>
+      <address>
+       <a href="mailto:ilaria.rosati@cnr.it">ilaria.rosati@cnr.it</a>
+      </address>
+    </td>
+  </tr>
 </table>
 
 
