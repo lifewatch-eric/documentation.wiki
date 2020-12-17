@@ -58,26 +58,26 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 <table>
   <tr>
     <td align="center">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.jpg" alt="About-EcoPortal" width="150"/>
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.jpg" alt="About-EcoPortal" width="200" height="200"/>
     </td>
-    <td align="center">
+    <td align="center" width="300" height="300">
       <h3>Nicola Fiore</h3>
       <p>Service Centre ICT Coordinator<p/>
       <p>Service Centre - LifeWatch ERIC<p/>
       <address>
-       <a href="nicola.fiore@lifewatch.eu">nicola.fiore@lifewatch.eu</a>
+       <a href="mailto:nicola.fiore@lifewatch.eu">nicola.fiore@lifewatch.eu</a>
       </address>
     </td>
     <td align="center">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/ilaria-rosati.jpg" alt="About-EcoPortal" width="150"/>
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/ilaria-rosati.jpg" alt="About-EcoPortal" width="200" height="200"/>
     </td>
-    <td align="center">
+    <td align="center" width="300" height="300">
       <h3>Ilaria Rosati</h3>
       <p>Data Manager - LifeWatch Italy<p/>
       <p>Research Institute on Terrestrial Ecosystems - National Research CouncilC<p/>
       <p>Research Council</p>
       <address>
-       <a href="ilaria.rosati@cnr.it">ilaria.rosati@cnr.it</a>
+       <a href="mailto:ilaria.rosati@cnr.it">ilaria.rosati@cnr.it</a>
       </address>
     </td>
   </tr>
