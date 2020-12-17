@@ -143,7 +143,10 @@ If you are describing an error, details of how the error occurred, including:
 - Exact steps to replicate the error
 - Full error message, if any
 
-You can use the [form](http://ecoportal.lifewatchitaly.eu/feedback?location=http%253A%252F%252Fecoportal.lifewatchitaly.eu%252F&pop=true) or email us at `service.centre@lifewatch.eu`
+You can use the [form](http://ecoportal.lifewatchitaly.eu/feedback?location=http%253A%252F%252Fecoportal.lifewatchitaly.eu%252F&pop=true) or email us at:
+<address>
+  <a href="mailto:service.centre@lifewatch.eu">service.centre@lifewatch.eu</a>
+</address>
 
 
 
