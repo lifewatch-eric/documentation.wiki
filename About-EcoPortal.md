@@ -58,7 +58,7 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 <table>
   <tr>
     <td align="center" width="200" height="200">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.jpg" alt="fiore"/>
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.png" alt="fiore"/>
     </td>
     <td align="center" width="300" height="300">
       <h3>Nicola Fiore</h3>
@@ -105,7 +105,7 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
   </tr>
   <tr>
     <td align="center" width="200" height="200">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/lucia-vaira.jpg" alt="vaira"/>
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/lucia-vaira.png" alt="vaira"/>
     </td>
     <td align="center" width="300" height="300">
       <h3>Lucia Vaira</h3>
@@ -120,7 +120,6 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
     <td align="center" width="300" height="300">
       <h3>Pierfrancesco Tommasino</h3>
       <p>Research fellow - LifeWatch ERIC<p/>
-      <p>Master's degree in computer science<p/>
       <address>
        <a href="mailto:tommasinofrancesco93@gmail.com">tommasinofrancesco93@gmail.com</a>
       </address>
@@ -151,18 +150,3 @@ You can use the [form](http://ecoportal.lifewatchitaly.eu/feedback?location=http
 
 
 ***
-
-<table>
-<tr>
-<td style="text-align: center;">
-<p style="text-align: center;"><img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.jpg" alt="fiore" /></p>
-<h3>Nicola Fiore</h3>
-<p>LifeWatch ERIC Service Centre ICT Coordinator</p>
-<address><a href="mailto:nicola.fiore@lifewatch.eu">nicola.fiore@lifewatch.eu</a></address></td>
-<td style="text-align: center;">
-<p style="text-align: center;"><img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/ilaria-rosati.jpg" alt="rosati" /></p>
-<h3>Ilaria Rosati</h3>
-<p>Data Manager at Research Institute on Terrestrial Ecosystems, National Research Council</p>
-<address><a href="mailto:ilaria.rosati@cnr.it">ilaria.rosati@cnr.it</a></address></td>
-</tr>
-</table>
