@@ -93,15 +93,36 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
       </address>
     </td>
     <td align="center" width="200" height="200">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/claudio ruschi.jpg" alt="rosati"/>
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/claudio-cruschi.jpg" alt="cruschi"/>
     </td>
     <td align="center" width="300" height="300">
       <h3>Claudio Cruschi</h3>
-      <p>Data Manager - LifeWatch Italy<p/>
-      <p>Research Institute on Terrestrial Ecosystems - National Research CouncilC<p/>
-      <p>Research Council</p>
+      <p>Senior Software Engineer Consultant<p/>
       <address>
-       <a href="mailto:ilaria.rosati@cnr.it">ilaria.rosati@cnr.it</a>
+       <a href="mailto:c.cruschi@elif.it">c.cruschi@elif.it</a>
+      </address>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="200" height="200">
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/lucia-vaira.jpg" alt="vaira"/>
+    </td>
+    <td align="center" width="300" height="300">
+      <h3>Lucia Vaira</h3>
+      <p>Data Consultant - LifeWatch ERIC<p/>
+      <address>
+       <a href="mailto:lucia.vaira@lifewatch.eu">lucia.vaira@lifewatch.eu</a>
+      </address>
+    </td>
+    <td align="center" width="200" height="200">
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/pierfrancesco-tommasino.jpg" alt="tommasino"/>
+    </td>
+    <td align="center" width="300" height="300">
+      <h3>Pierfrancesco Tommasino</h3>
+      <p>Research fellow - LifeWatch ERIC<p/>
+      <p>Master's degree in computer science<p/>
+      <address>
+       <a href="mailto:tommasinofrancesco93@gmail.com">tommasinofrancesco93@gmail.com</a>
       </address>
     </td>
   </tr>
