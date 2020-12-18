@@ -86,7 +86,7 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 
    Enter text and find terms across multiple terminologies that contain this text. The names, ids, synonyms, properties for a term are searched for matches to the entered text, and the best match (only) from each semantic resources is displayed.
 
-   **To find a term in any semantic resources** enter the name of the term in the search box and simply hit the **Search button**. The system looks for matches in the term name, synonyms, term ids, and in property values. You can filter the returned values by semantic resource or by the type of match by selecting one of the filter links in the output table. If you want to search only in a **subset of semantic resources** you can specify the desired semantic resources in the Semantic Resources box. (Note that it is no faster to search a subset than to search all semantic resources.) Simply type the ontology name or acronym to choose the desired semantic resource. You can also select a set of semantic resources from a list of all semantic resources using the “select from list” link.
+   **To find a term in any semantic resources** enter the name of the term in the search box and simply hit the **Search button**. The system looks for matches in the term name, synonyms, term ids, and in property values. You can filter the returned values by semantic resource or by the type of match by selecting one of the filter links in the output table. If you want to search only in a **subset of semantic resources** you can specify the desired semantic resources in the Semantic Resources box. (Note that it is no faster to search a subset than to search all semantic resources.) Simply type the semantic resource name or acronym to choose the desired semantic resource. You can also select a set of semantic resources from a list of all semantic resources using the “select from list” link.
 
    Note that, for performance reasons, only the top 100 matches (that is, matched semantic resources) are returned. If one or more semantic resources are specified in the Semantic Resource box, all matches are returned.
 To search programmatically see our [Search REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_search).
@@ -97,11 +97,11 @@ To search programmatically see our [Search REST API documentation](http://ecopor
 
 * ### Resource Index
 
-   The resource index is a pre-calculated set of annotations of selected biomedical resources. We have used the Annotator web service to annotate these resources with all terms in all ontologies in EcoPortal. To retrieve records annotated with a specific ontology term, select the term in the search box and press the "Search" button.
+   The resource index is a pre-calculated set of annotations of selected biomedical resources. We have used the Annotator web service to annotate these resources with all terms in all ontologies in EcoPortal. To retrieve records annotated with a specific semantic resource term, select the term in the search box and press the "Search" button.
 
    **To access annotations for resources programmatically**, please see our [Resource Index REST API documentation](https://www.bioontology.org/wiki/Resource_Index_REST_Web_Service_User_Guide#Resources_Service).
 
-   Further information on ontology-based search and mining of biomedical resources is available in:
+   Further information on semantic resource-based search and mining of biomedical resources is available in:
    - [Jonquet et al Web Semant. 2011 Sep 1](https://www.ncbi.nlm.nih.gov/pubmed/21918645);
    - [LePendu et al J Biomed Inform. 2011 Dec](https://www.ncbi.nlm.nih.gov/pubmed/21550421);
    - [Liu et al J Am Med Inform Assoc. 2012 Apr 11](https://www.ncbi.nlm.nih.gov/pubmed/22494789)
@@ -136,7 +136,7 @@ To search programmatically see our [Search REST API documentation](http://ecopor
       * **NLM UMLS (MRMAP)**: Mappings between terms from the UMLS MRMAP.RRF data.  These mappings are represented by the mapping relationship `skos:closeMatch`.
 
     * [The Open Biological and Biomedical Ontologies (OBO)](http://obofoundry.org/)
-      * **OBO xref**: Mappings between ontology terms related by an OBO xref property. These mappings are represented by the mapping relationship `skos:relatedMatch`. See also, [OBO mappings](http://obofoundry.org/index.cgi?show=mappings).
+      * **OBO xref**: Mappings between semantic resource terms related by an OBO xref property. These mappings are represented by the mapping relationship `skos:relatedMatch`. See also, [OBO mappings](http://obofoundry.org/index.cgi?show=mappings).
 
   <a name="mappingrelationships"/>
 
@@ -177,7 +177,22 @@ To search programmatically see our [Search REST API documentation](http://ecopor
 
 * ### Recommender
 
-   Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+   The Recommender takes as input a text or a list of keywords and suggests appropriate ontologies for it.
+   The semantic resource ranking algorithm used by the Recommender evaluates the adequacy of each semantic resource to the input using a combination of four evaluation criteria:
+    * **Coverage**: At what extent the semantic resource represents the input? The Recommender invokes the NCBO Annotator service to obtain all the annotations for the input and then uses those annotations to compute a coverage score for each semantic resource.
+    * **Acceptance**: How well-known and trusted is the semantic resource by the ecological community? The number of visits to the ontology page in BioPortal and the presence or absence of the semantic resource in UMLS are used to compute an acceptance score for each semantic resource.
+    * **Detail of knowledge**: What is the level of detail provided by the semantic resource for the input data? It is computed using the number of definitions, synonyms and properties of the semantic resource classes that cover the input data.
+    * **Specialization**: How specialized is the semantic resource to the input data’s domain? It is calculated using the number and type of the annotations done with the semantic resource and the position of each annotated class in the semantic resource hierarchy. The result is normalized by the size of the semantic resource, in order to identify small ontologies that are specialized to the input data.
+
+For each of these four criteria, a score is computed. Then, the scores obtained are weighted and aggregated into a final score for the semantic resource. The default weights used to aggregate the scores can be changed at the advanced options section.
+
+Note that besides the semantic resources output, which returns a ranked list of semantic resources, the Recommender also has an semantic resource sets output, which allows to find those semantic resource sets that improve the coverage provided by individual semantic resources.
+
+To retrieve semantic resource recommendations programmatically, please see our [Ontology Recommender REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_recommender).
+
+To cite the NCBO Ontology Recommender, please use:  
+[Martínez-Romero, M., Jonquet, C., O’Connor, M. J., Graybeal, J., Pazos, A., Musen, M. A. (2017). NCBO Ontology Recommender 2.0: An Enhanced Approach For Biomedical Ontology Recommendation. Journal of Biomedical Semantics, 8(21), 1-22](https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0128-y)
+
 
 ***
 
