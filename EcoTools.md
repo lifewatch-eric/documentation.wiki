@@ -228,18 +228,21 @@ In addition to the direct matches, the user may **expand the set of matches** by
   VocBench business and data access layers are realized by [Semantic Turkey](http://semanticturkey.uniroma2.it/), an open-source platform for Knowledge Acquisition and Management realized by the [ART Research Group](http://art.uniroma2.it/) at the [University of Rome Tor Vergata](http://www.uniroma2.it/).
 EcoPortal uses Vocbench as an editor for its resources with a customized version (v.8.0.2-beta.0).
 
-  The VOcBench tool is present in the portal within the NavBar "Tool" menu.
+  The `VocBench tool` is present in the portal within the NavBar "Tool" menu.
+
+  The official documentation of VocBench can be consulted at the following [link](http://vocbench.uniroma2.it/doc/).
+
   > Note: At this moment it is not possible to make a single registration on EcoPortal and VocBench for now you have to register for both services. Improvement in [OntoPortal3.0](https://ontoportal.org/ontoportal-virtual-appliance-release-3-0-is-here/).
 
   <a name="loginvb"/>
 
   * ### Login VocBench
 
-      Login VocBench: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
+      Login VocBench: [link](http://vocbench.lifewatchitaly.eu/)
 
    <a name="registrationvb"/>
 
    * ### Registration VocBench
 
-       Registration VocBench: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
+       Registration VocBench: [link](https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0)
 
