@@ -60,6 +60,8 @@ All information available through the EcoPortal Web site is also available throu
 
 Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
+***
+
 <a name="browse"/>
 
 * ### Browse 
@@ -76,6 +78,7 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 
   To access semantic resources programmatically, see our [Resources REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints) (then look under Media Types).
 
+***
 
 <a name="search"/>
 
@@ -87,6 +90,8 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 
    Note that, for performance reasons, only the top 100 matches (that is, matched semantic resources) are returned. If one or more semantic resources are specified in the Semantic Resource box, all matches are returned.
 To search programmatically see our [Search REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_search).
+
+***
 
 <a name="resourceindex"/>
 
@@ -102,6 +107,8 @@ To search programmatically see our [Search REST API documentation](http://ecopor
    - [Liu et al J Am Med Inform Assoc. 2012 Apr 11](https://www.ncbi.nlm.nih.gov/pubmed/22494789)
 
    If you know of a publicly available ecological resource that you would like to see in the Resource Index please send a request to include it to service.centre@lifewatch.eu .
+
+***
 
 <a name="mappings"/>
 
@@ -143,10 +150,28 @@ To search programmatically see our [Search REST API documentation](http://ecopor
       * **Definition** (from [RDFS](https://www.w3.org/TR/2000/CR-rdf-schema-20000327/#s2.3.4)): The property `rdfs:seeAlso` specifies a resource that might provide additional information about the subject resource.
 
     * **related match**:[skos:relatedMatch](https://www.w3.org/2004/02/skos/core#relatedMatch)
-      * **Definition** (from [SKOS-REFERENCE](https://www.w3.org/TR/skos-reference/#mapping)): The property `skos:relatedMatch` is used to state an associative mapping link between two concepts; skos:relatedMatch is a sub-property of skos:mappingRelation.
+      * **Definition** (from [SKOS-REFERENCE](https://www.w3.org/TR/skos-reference/#mapping)): The property `skos:relatedMatch` is used to state an associative mapping link between two concepts; `skos:relatedMatch` is a sub-property of `skos:mappingRelation`.
       * **Symmetry**: `skos:relatedMatch` is an instance of `owl:SymmetricProperty`; for bidirectional mappings between `<conceptA>` and `<conceptB>` that are `rdf:type skos:Concept`:
 
+       > `<conceptA> skos:relatedMatch <conceptB> .`  
+       > `<conceptB> skos:relatedMatch <conceptA> .`
 
+    * **close match:**:[skos:closeMatch](https://www.w3.org/2004/02/skos#closeMatch)
+      * **Definition** (from [SKOS-REFERENCE](https://www.w3.org/TR/skos-reference/#mapping)): The property `skos:closeMatch` is used to link two concepts that are sufficiently similar that they can be used interchangeably in some information retrieval applications. In order to avoid the possibility of "compound errors" when combining mappings across more than two concept schemes, `skos:closeMatch` is not declared to be a transitive property. The `skos:closeMatch` is a sub-property of `skos:mappingRelation`.
+      * **Symmetry**: `skos:closeMatch` is an instance of `owl:SymmetricProperty`; for bidirectional mappings between `<conceptA>` and `<conceptB>` that are `rdf:type skos:Concept`:
+
+       > `<conceptA> skos:closeMatch <conceptB> .`  
+       > `<conceptB> skos:closeMatch <conceptA> .`
+
+    * **exact match:**:[skos:exactMatch](https://www.w3.org/2004/02/skos#exactMatch)
+      * **Definition** (from [SKOS-REFERENCE](https://www.w3.org/TR/skos-reference/#mapping)): The property `skos:exactMatch` is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications. The `skos:exactMatch` it is a sub-property of `skos:closeMatch` and, in addition, it is an instance of `owl:TransitiveProperty`. Also, `skos:exactMatch` is disjoint with each of the properties `skos:relatedMatch`, `skos:broadMatch` and `skos:narrowMatch`.
+      * **Symmetry**: `skos:exactMatch` is an instance of owl:SymmetricProperty; for bidirectional mappings between `<conceptA>` and `<conceptB>` that are `rdf:type skos:Concept`:
+
+       > `<conceptA> skos:exactMatch <conceptB> .`  
+       > `<conceptB> skos:exactMatch <conceptA> .`
+
+
+***
 
 <a name="recommender"/>
 
@@ -154,17 +179,23 @@ To search programmatically see our [Search REST API documentation](http://ecopor
 
    Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
+***
+
 <a name="annotator"/>
 
 * ### Annotator
 
    Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
 
+***
+
 <a name="projects"/>
 
 * ### Projects
 
    Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+***
 
 <a name="vocbench"/>
 
