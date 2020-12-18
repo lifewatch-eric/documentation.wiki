@@ -202,8 +202,10 @@ To search programmatically see our [Search REST API documentation](http://ecopor
 
    To **generate annotations** for text, simply enter text in the box and press the submit button. The system matches words in the text to terms in semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and ids.
 In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF) the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. You use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match.
-To generate annotations programmatically see the [REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator).
-Further information about the workings of the Annotator is available at [Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14](https://www.ncbi.nlm.nih.gov/pubmed/19761568) 
+
+   To generate annotations programmatically see the [REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator).
+
+   Further information about the workings of the Annotator is available at [Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14](https://www.ncbi.nlm.nih.gov/pubmed/19761568) 
 
 
 ***
@@ -212,23 +214,32 @@ Further information about the workings of the Annotator is available at [Shah et
 
 * ### Projects
 
-   Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+   This page shows selected projects which make use of EcoPortal technology. To add your project to this list press the "Create New Project" button. You must be logged in to EcoPortal to create a new project. 
 
 ***
 
 <a name="vocbench"/>
 
 - ### Vocbench
-  We use a custom implementation of VocBench v.8.0.2-beta.0
+  Vocbench is a web-based, multilingual, collaborative development platform for managing [OWL](https://www.w3.org/TR/owl2-overview/) ontologies, [SKOS](https://www.w3.org/TR/skos-reference/)(/[XL](https://www.w3.org/TR/skos-reference/skos-xl.html)) thesauri, [Ontolex-lemon](https://www.w3.org/2016/05/ontolex/) lexicons and generic RDF datasets.
+
+  Designed to meet the needs of semantic web and linked data environments, VocBench development has also been driven by the feedback gathered from a [community of users](http://vocbench.uniroma2.it/support/community.jsf) made of public organizations, companies and independent users looking for open source solutions for maintaining their ontologies, thesauri, code lists and authority resources.
+
+  VocBench business and data access layers are realized by [Semantic Turkey](http://semanticturkey.uniroma2.it/), an open-source platform for Knowledge Acquisition and Management realized by the [ART Research Group](http://art.uniroma2.it/) at the [University of Rome Tor Vergata](http://www.uniroma2.it/).
+EcoPortal uses Vocbench as an editor for its resources with a customized version (v.8.0.2-beta.0).
+
+  The VOcBench tool is present in the portal within the NavBar "Tool" menu.
+  > Note: At this moment it is not possible to make a single registration on EcoPortal and VocBench for now you have to register for both services. Improvement in [OntoPortal3.0](https://ontoportal.org/ontoportal-virtual-appliance-release-3-0-is-here/).
+
   <a name="loginvb"/>
 
   * ### Login VocBench
 
-    Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+      Login VocBench: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
 
    <a name="registrationvb"/>
 
    * ### Registration VocBench
 
-     Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+       Registration VocBench: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
 
