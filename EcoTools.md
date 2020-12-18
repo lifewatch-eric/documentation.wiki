@@ -35,7 +35,7 @@ This page describes the general information about tools available on EcoPortal:
  * [browse a selection of projects](#projects) that use EcoPortal resources
  * [create and edit semantic resources](#vocbench) with Vocbench Editor
 
-All information available through the EcoPortal Web site is also available through the EcoPortal Web service REST API. Please see REST API documentation for more information.
+All information available through the EcoPortal Web site is also available through the [EcoPortal Web service REST API](./../Developer). Please see [REST API documentation](./../Developer) for more information.
 
 
 
