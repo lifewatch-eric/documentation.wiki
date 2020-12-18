@@ -1,14 +1,51 @@
 This page describes the general information about tools available on EcoPortal:
+# ECOPORTAL UI CONTENTS
 
-> 1. [Browse](#browse) 
-> 2. [Search](#search) 
-> 3. [Mappings](#mappings)  
->   3.1 [Mapping Sources](#mappingsources)  
->   3.2 [Mapping Relationship](#mappingrelationships)   
-> 4. [Recommender](#recommender) 
-> 5. [Annotator](#annotator) 
-> 6. [Projects](#projects) 
-> 7. [Vocbench](#vocbench)
+***
+
+- [Home Page](#homepage)  
+- [Login](#login)
+  * [Registration](#registration)  
+- [Tools](#tools)
+  * [Admin (administrators only)](#admin) 
+  * [Browse](#browse) 
+  * [Search](#search) 
+  * [Mappings](#mappings) 
+  * [Recommender](#recommender) 
+  * [Annotator](#annotator) 
+  * [Projects](#projects) 
+  * [Vocbench](#vocbench)
+
+
+***
+
+<a name="homepage"/>
+
+## Home Page
+
+Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+![EcoPortal](https://github.com/tommasinopierfrancesco/example_documentation/blob/main/EcoPortal.png)
+
+
+***
+
+<a name="login"/>
+
+## Login
+Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+<a name="registration"/>
+
+* ### Registration
+
+   Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+
+<a name="tools"/>
+
+
+***
+
+
 
 
 ***
