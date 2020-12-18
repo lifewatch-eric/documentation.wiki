@@ -81,31 +81,63 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 
 * ### Search
 
-   Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+   Enter text and find terms across multiple terminologies that contain this text. The names, ids, synonyms, properties for a term are searched for matches to the entered text, and the best match (only) from each semantic resources is displayed.
+
+   **To find a term in any semantic resources** enter the name of the term in the search box and simply hit the **Search button**. The system looks for matches in the term name, synonyms, term ids, and in property values. You can filter the returned values by semantic resource or by the type of match by selecting one of the filter links in the output table. If you want to search only in a **subset of semantic resources** you can specify the desired semantic resources in the Semantic Resources box. (Note that it is no faster to search a subset than to search all semantic resources.) Simply type the ontology name or acronym to choose the desired semantic resource. You can also select a set of semantic resources from a list of all semantic resources using the “select from list” link.
+
+   Note that, for performance reasons, only the top 100 matches (that is, matched semantic resources) are returned. If one or more semantic resources are specified in the Semantic Resource box, all matches are returned.
+To search programmatically see our [Search REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_search).
 
 <a name="resourceindex"/>
 
 * ### Resource Index
 
-   Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+   The resource index is a pre-calculated set of annotations of selected biomedical resources. We have used the Annotator web service to annotate these resources with all terms in all ontologies in EcoPortal. To retrieve records annotated with a specific ontology term, select the term in the search box and press the "Search" button.
+
+   **To access annotations for resources programmatically**, please see our [Resource Index REST API documentation](https://www.bioontology.org/wiki/Resource_Index_REST_Web_Service_User_Guide#Resources_Service).
+
+   Further information on ontology-based search and mining of biomedical resources is available in:
+   - [Jonquet et al Web Semant. 2011 Sep 1](https://www.ncbi.nlm.nih.gov/pubmed/21918645);
+   - [LePendu et al J Biomed Inform. 2011 Dec](https://www.ncbi.nlm.nih.gov/pubmed/21550421);
+   - [Liu et al J Am Med Inform Assoc. 2012 Apr 11](https://www.ncbi.nlm.nih.gov/pubmed/22494789)
+
+   If you know of a publicly available ecological resource that you would like to see in the Resource Index please send a request to include it to service.centre@lifewatch.eu .
 
 <a name="mappings"/>
 
 * ### Mappings
 
-   Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+   Mappings are associations between two or more terms in different semantic resources. This association typically, but not always, represents a degree of similarity between the terms. The author of the mapping defines the semantics of a particular mapping. It is also usual for a mapping to be bi-directional, but again, this is not required.  
+
+   To **browse mappings** for an semantic resource, select the semantic resource from the drop-down list. You will then see a table showing all semantic resources for which at least one mapping exists between that semantic resource and the semantic resource you selected. Select an semantic resource from this table to browse the mappings between the two semantic resources.
+
+   **To access mappings programmatically**, please see our [Mappings REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#Mapping).
+
+   The following subsections show the mapping sources and common relationships in EcoPortal, with examples of different mappings already existing in EcoPortal.
+
 
   <a name="mappingsources"/>
 
   * ### Mapping Sources
   
-    Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    * [The National Center for Biomedical Ontology (NCBO)](https://www.bioontology.org/)
+      * **NCBO lexical mapping (loom)**: Mappings were generated by the **LOOM algorithm** automatically based on close lexical match between preferred names of terms or a preferred name and a synonym. The lexical match involves removing white-space and punctuation from labels. Any labels with no more than 3 characters are excluded. These mappings are represented by the mapping relationship `skos:closeMatch`.
+      * **NCBO Identical URI (loom)**: Mapping for terms with the same URI from different ontologies. These mappings are represented by the mapping relationship `skos:exactMatch`.
+
+    * [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/)
+      * **NLM UMLS (CUI):**: Mappings between terms from different ontologies that were  created automatically, linking terms with the same UMLS concept unique identifier (CUI). The CUIs are assigned to terms in the UMLS by editors at the NLM. These mappings are represented by the mapping relationship `skos:closeMatch`.
+      * **NLM UMLS (MRMAP)**: Mappings between terms from the UMLS MRMAP.RRF data.  These mappings are represented by the mapping relationship `skos:closeMatch`.
+
+    * [The Open Biological and Biomedical Ontologies (OBO)](http://obofoundry.org/)
+      * **OBO xref**: Mappings between ontology terms related by an OBO xref property. These mappings are represented by the mapping relationship `skos:relatedMatch`. See also, [OBO mappings](http://obofoundry.org/index.cgi?show=mappings).
 
   <a name="mappingrelationships"/>
 
   * ### Mapping Relationships
 
-    Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+    There are mappings of the following types in EcoPortal:
+
+
 
 <a name="recommender"/>
 
