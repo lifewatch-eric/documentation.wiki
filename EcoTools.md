@@ -136,6 +136,15 @@ To search programmatically see our [Search REST API documentation](http://ecopor
   * ### Mapping Relationships
 
     There are mappings of the following types in EcoPortal:
+    * **identical**, the same:[owl:sameAs](https://www.w3.org/2002/07/owl#sameAs/)
+      * **Definition** (from [OWL](https://www.w3.org/TR/owl-ref/#sameAs-def)): `owl:sameAs` is used to state that two URI references refer to the same individual
+
+    * **related** (but not necessarily similar):[rdfs:seeAlso](https://www.w3.org/2000/01/rdf-schema#seeAlso)
+      * **Definition** (from [RDFS](https://www.w3.org/TR/2000/CR-rdf-schema-20000327/#s2.3.4)): The property `rdfs:seeAlso` specifies a resource that might provide additional information about the subject resource.
+
+    * **related match**:[skos:relatedMatch](https://www.w3.org/2004/02/skos/core#relatedMatch)
+      * **Definition** (from [SKOS-REFERENCE](https://www.w3.org/TR/skos-reference/#mapping)): The property `skos:relatedMatch` is used to state an associative mapping link between two concepts; skos:relatedMatch is a sub-property of skos:mappingRelation.
+      * **Symmetry**: `skos:relatedMatch` is an instance of `owl:SymmetricProperty`; for bidirectional mappings between `<conceptA>` and `<conceptB>` that are `rdf:type skos:Concept`:
 
 
 
