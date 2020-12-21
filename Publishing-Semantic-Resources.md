@@ -45,3 +45,18 @@ This page describes how to publish Semantic Resources within EcoPortal:
 
    To begin this process, click on the plus sign to the right of the Submissions header on the Summary page. This gives you a chance to update the metadata for the submission, and change the way it is uploaded to EcoPortal (manually from a local file, or automatically from a URL).
 
+<a name="updatemetadata"/>
+
+* ## Updating metadata for your submission
+
+   If you just want to change the metadata for your semantic resource's latest submission, use the Submissions edit (pencil) icon to the right of the Submissions header on the Summary page. Although the UI implies the new semantic resource will be downloaded, this should not occur if you do not change the download settings; only your metadata changes will be saved.
+
+<a name="updatesettings"/>
+
+* ## Updating Semantic Resource settings
+
+   To change the settings for the semantic resource—this includes things like name, administrators, viewing restrictions, categories, and whether the semantic resource is a View of another semantic resource—click on the edit (pencil) icon to the far right of the semantic resource name (at the top of the page).
+Note that you can not change the semantic resource acronym, because EcoPortal uses this as a primary key and identifier for the semantic resource. If you want your semantic resource to have another acronym, you would need to resubmit it as a new semantic resource, using the new acronym, and then ask us to delete or deprecate the previous semantic resource.
+
+
+
