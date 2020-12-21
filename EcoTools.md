@@ -7,7 +7,7 @@
 >   * [Browse](#browse) 
 >     * [Viewing and editing Mappings](#vieweditmappings)  
 >     * [Viewing and editing notes](#vieweditnotes)  
->     * [Visualizing concepts and Mappings](#vieweditconcepts)  
+>     * [Visualizing concepts and Mappings](#viewconceptsmappings)  
 >   * [Search](#search) 
 >   * [Mappings](#mappings) 
 >     * [Mapping Sources](#mappingsources)  
@@ -57,19 +57,18 @@ All information available through the EcoPortal Web site is also available throu
 
 ***
 
-## Tools
+# Tools
 
 This page describes the general information about tools available on EcoPortal:
 
-***
 
 <a name="browse"/>
 
-* ### Browse 
+* ## Browse 
 
    Browse our library of ecological semantic resources and submit your own semantic resource. This page displays some summary information about each semantic resource. More detailed summary information is available on the semantic resource summary page for each semantic resource. You can reach this page by clicking on the semantic resource name link.
 
-   To find a particular semantic resource quickly, begin typing the semantic resource name or abbreviation in the “Filter by Text” field. You can also narrow the list of semantic resource shown by selecting a specific “category” (a domain) or a “group” to which the semantic resource belongs. To **submit an semantic resource** press the “Submit New Ontology” button. You must be logged in to EcoPortal to submit an semantic resource. You can subscribe **to receive RSS updates** when any semantic resource in the system changes by clicking the subscribe link. You can subscribe to updates for a particular semantic resource from the summary page for that semantic resource. To go to the summary page click on the semantic resource name link.
+   To find a particular semantic resource quickly, begin typing the semantic resource name or abbreviation in the “Filter by Text” field. You can also narrow the list of semantic resources shown by selecting a specific “category” (a domain) or a “group” to which the semantic resource belongs. To **submit a semantic resource** press the “Submit New Ontology” button. You must be logged in to EcoPortal to submit a semantic resource. You can subscribe **to receive RSS updates** when any semantic resource in the system changes by clicking the subscribe link. You can subscribe to updates for a particular semantic resource from the summary page for that semantic resource. To go to the summary page click on the semantic resource name link.
 
   Some submitters want to control who can browse the terms in their semantic resources. These semantic resources are marked with visibility “Private” or “Licensed”. To browse the terms in these semantic resources you must be both
    - [logged](#loginecoportal) in to EcoPortal 
@@ -83,38 +82,39 @@ This page describes the general information about tools available on EcoPortal:
 
    * ### Viewing and editing Mappings
 
-     Login EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
+     To view all mappings for a semantic resource, choose the semantic resource from the Browse page and then select "Mappings" from the drop-down list.
+To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Mappings" tab in the right-hand panel.
+
 
    <a name="vieweditnotes"/>
 
    * ### Viewing and editing notes
 
-     Registration EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/accounts/new)
+     To view all notes for an semantic resource, choose the semantic resource from the Browse page and then select "Notes" from the drop-down list.
+To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Notes" tab in the right-hand panel.
 
-   <a name="vieweditconcepts"/>
+   <a name="viewconceptsmappings"/>
 
    * ### Visualizing concepts and Mappings
 
-     Registration EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/accounts/new)
+     With the EcoPortal user interface, you can visualize ontology concepts and their mappings with other ontologies.
 
-***
 
 <a name="search"/>
 
-* ### Search
+* ## Search
 
-   Enter text and find terms across multiple terminologies that contain this text. The names, ids, synonyms, properties for a term are searched for matches to the entered text, and the best match (only) from each semantic resources is displayed.
+   Enter text and find terms across multiple terminologies that contain this text. The names, ids, synonyms, properties for a term are searched for matches to the entered text, and the best match (only) from each semantic resource is displayed.
 
    **To find a term in any semantic resources** enter the name of the term in the search box and simply hit the **Search button**. The system looks for matches in the term name, synonyms, term ids, and in property values. You can filter the returned values by semantic resource or by the type of match by selecting one of the filter links in the output table. If you want to search only in a **subset of semantic resources** you can specify the desired semantic resources in the Semantic Resources box. (Note that it is no faster to search a subset than to search all semantic resources.) Simply type the semantic resource name or acronym to choose the desired semantic resource. You can also select a set of semantic resources from a list of all semantic resources using the “select from list” link.
 
    Note that, for performance reasons, only the top 100 matches (that is, matched semantic resources) are returned. If one or more semantic resources are specified in the Semantic Resource box, all matches are returned.
 To search programmatically see our [Search REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_search).
 
-***
 
 <a name="resourceindex"/>
 
-* ### Resource Index
+* ## Resource Index
 
    The resource index is a pre-calculated set of annotations of selected biomedical resources. We have used the Annotator web service to annotate these resources with all terms in all semantic resources in EcoPortal. To retrieve records annotated with a specific semantic resource term, select the term in the search box and press the "Search" button.
 
@@ -127,11 +127,10 @@ To search programmatically see our [Search REST API documentation](http://ecopor
 
    If you know of a publicly available ecological resource that you would like to see in the Resource Index please send a request to include it to service.centre@lifewatch.eu .
 
-***
 
 <a name="mappings"/>
 
-* ### Mappings
+* ## Mappings
 
    Mappings are associations between two or more terms in different semantic resources. This association typically, but not always, represents a degree of similarity between the terms. The author of the mapping defines the semantics of a particular mapping. It is also usual for a mapping to be bi-directional, but again, this is not required.  
 
@@ -190,11 +189,10 @@ To search programmatically see our [Search REST API documentation](http://ecopor
        > `<conceptB> skos:exactMatch <conceptA> .`
 
 
-***
 
 <a name="recommender"/>
 
-* ### Recommender
+* ## Recommender
 
    The Recommender takes as input a text or a list of keywords and suggests appropriate semantic resources for it.
    The semantic resource ranking algorithm used by the Recommender evaluates the adequacy of each semantic resource to the input using a combination of four evaluation criteria:
@@ -213,11 +211,10 @@ To search programmatically see our [Search REST API documentation](http://ecopor
 [Martínez-Romero, M., Jonquet, C., O’Connor, M. J., Graybeal, J., Pazos, A., Musen, M. A. (2017). NCBO Ontology Recommender 2.0: An Enhanced Approach For Biomedical Ontology Recommendation. Journal of Biomedical Semantics, 8(21), 1-22](https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0128-y)
 
 
-***
 
 <a name="annotator"/>
 
-* ### Annotator
+* ## Annotator
 
    To **generate annotations** for text, simply enter text in the box and press the submit button. The system matches words in the text to terms in semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and ids.
 In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF) the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. You use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match.
@@ -227,19 +224,17 @@ In addition to the direct matches, the user may **expand the set of matches** by
    Further information about the workings of the Annotator is available at [Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14](https://www.ncbi.nlm.nih.gov/pubmed/19761568) 
 
 
-***
 
 <a name="projects"/>
 
-* ### Projects
+* ## Projects
 
    This page shows selected projects which make use of EcoPortal technology. To add your project to this list press the "Create New Project" button. You must be logged in to EcoPortal to create a new project. 
 
-***
 
 <a name="vocbench"/>
 
-- ### Vocbench
+- ## Vocbench
   Vocbench is a web-based, multilingual, collaborative development platform for managing [OWL](https://www.w3.org/TR/owl2-overview/) ontologies, [SKOS](https://www.w3.org/TR/skos-reference/)(/[XL](https://www.w3.org/TR/skos-reference/skos-xl.html)) thesauri, [Ontolex-lemon](https://www.w3.org/2016/05/ontolex/) lexicons and generic RDF datasets.
 
   Designed to meet the needs of semantic web and linked data environments, VocBench development has also been driven by the feedback gathered from a [community of users](http://vocbench.uniroma2.it/support/community.jsf) made of public organizations, companies and independent users looking for open source solutions for maintaining their ontologies, thesauri, code lists and authority resources.
