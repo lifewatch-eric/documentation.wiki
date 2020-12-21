@@ -127,7 +127,6 @@ To view the notes for a particular term, navigate to the semantic resource and t
    <a name="viewconceptsmappings"/>
 
    * ## Viewing concepts and Mappings
-
      
      To get started, open the **Details** page for a concept, and click the **Visualization** tab. This opens the Visualization panel and displays the [Path to Root](#display) which contains the concept and all parent concepts, up to and including the root concept.
      You can also display the `Term Neighbourhood` which contains the immediate parent and children of the current concept, or the` Mappings Neighbourhood `which contains the mappings for the current concept. To do this, click the drop-down arrow in the top-left portion of the Visualization panel, and select `Term Neighbourhood` or `Mappings Neighbourhood`. From here, you can drag concepts around the screen to optimize viewing. You can also display mappings, other concepts, and adjust the style of visualization used.
@@ -158,9 +157,23 @@ Please note that the undo and redo tools do not work with the check box-style fi
       * ## Viewing information about a concept or relationship
         You can click a concept to display detailed information about it and the semantic resource it resides in.
 You can also hover over a line to [determine the type of relationship](#adjustdisplayedge) between two concepts.
-        
 
+   <a name="searchconcepts"/>
 
+   * ## Searching for concepts
+     When working with visualization, you can search for a concept that is displayed in the graph. To do this, open the **Node Utilities** section of the tools menu and paste or type the characters or full name you’d like to locate in the visualization. Click the **Locate Node** button. EcoPortal briefly highlights the matching concepts using an animated blue circle.
+
+   <a name="displayconcepts"/>
+
+   * ## Displaying other concepts
+     Once you have visualized a concept, you can expand the visualization to include the child or mapped concepts from any item. To do this, click the light-blue arrow beneath the desired concept and then select:
+
+     1. **Expand Concepts**: This option displays the children of the concept, if applicable.
+     2. **Expand Mappings**: This option displays any mappings related to the concept, if applicable.
+     3. **Refocus Node**: This will regenerate the visualization using the selected concept as the focus. All other nodes will be removed.
+     4. **Dim Node**: This option greys out the concept. For more information, see [Removing a mapping or concept from a visualization](#removeconceptvisualization).
+
+     This makes it possible to visualize multiple ontologies at once and see the relationships between them. To make it easier to see relationships, EcoPortal uses [colors to identify semantic resources](Link to Controlling the display of concepts and ontologies). However, depending on how many ontologies you are working with, some colors may be duplicated. Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains options for[ working with Expansion Sets] (Link to  Working with node expansions) so that you can easily reduce or increase the complexity of a visualization without having to manually adjust the display of multiple nodes.
 
 <a name="search"/>
 
