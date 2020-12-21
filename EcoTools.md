@@ -97,7 +97,10 @@ To view the notes for a particular term, navigate to the semantic resource and t
 
    * ### Visualizing concepts and Mappings
 
-     With the EcoPortal user interface, you can visualize ontology concepts and their mappings with other ontologies.
+     With the EcoPortal user interface, you can visualize semantic resource concepts and their mappings with other semantic resources.
+    > Note: This section contains information on all the functions concerning visualization (Classes> Visualization). It must be updated in the hypothesis that the migration to OntoPortal 3.0 is carried out. 
+
+
 
 
 <a name="search"/>
