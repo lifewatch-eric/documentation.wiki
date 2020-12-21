@@ -94,7 +94,7 @@ This page describes the general information about tools available on EcoPortal:
 
    <a name="vieweditmappings"/>
 
-   * ### Viewing and editing Mappings
+   * ## Viewing and editing Mappings
 
      To view all mappings for a semantic resource, choose the semantic resource from the Browse page and then select "Mappings" from the drop-down list.
 To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Mappings" tab in the right-hand panel.
@@ -102,7 +102,7 @@ To view the notes for a particular term, navigate to the semantic resource and t
 
    <a name="vieweditnotes"/>
 
-   * ### Viewing and editing notes
+   * ## Viewing and editing notes
 
      To view all notes for a semantic resource, choose the semantic resource from the Browse page and then select "Notes" from the drop-down list.
 To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Notes" tab in the right-hand panel.
@@ -112,9 +112,11 @@ To view the notes for a particular term, navigate to the semantic resource and t
 
    <a name="displayconceptsmappings"/>
 
-   * ### How EcoPortal displays concepts and mappings
+   * ## How EcoPortal displays concepts and mappings
 
      EcoPortal displays semantic resources as a graph: semantic resource concepts are represented by nodes in the graph, and the relationships among concepts are displayed as edges between the nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, depending on the construction of your semantic resource, EcoPortal can [display other types of relationships](#adjustdisplayedge). The concept that you use to start a visualization is highlighted with a black border.
+     
+     <a name="display"/>
 
      ![display concepts and mappings](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/displaysconceptsmappings.png)  
 
@@ -124,11 +126,40 @@ To view the notes for a particular term, navigate to the semantic resource and t
 
    <a name="viewconceptsmappings"/>
 
-   * ### Viewing concepts and Mappings
+   * ## Viewing concepts and Mappings
 
      
-     To get started, open the **Details** page for a concept, and click the **Visualization** tab. This opens the Visualization panel and displays the Path to Root which contains the concept and all parent concepts, up to and including the root concept.
+     To get started, open the **Details** page for a concept, and click the **Visualization** tab. This opens the Visualization panel and displays the [Path to Root](#display) which contains the concept and all parent concepts, up to and including the root concept.
      You can also display the `Term Neighbourhood` which contains the immediate parent and children of the current concept, or the` Mappings Neighbourhood `which contains the mappings for the current concept. To do this, click the drop-down arrow in the top-left portion of the Visualization panel, and select `Term Neighbourhood` or `Mappings Neighbourhood`. From here, you can drag concepts around the screen to optimize viewing. You can also display mappings, other concepts, and adjust the style of visualization used.
+
+     ![viewconceptmapping](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/viewconceptmapping.png)  
+
+     When visualizing a semantic resource, you can display a menu of tools that allow you to work with and customize your visualization. To open the tools menu, click Menu in the upper-right corner of your visualization.
+
+     1. **Layout**:  This tool allows you to control the [layout of the visualization](#layouts).
+     2. **Node Utilities**: This tool allows you to [search for a concept](#searchconcepts) in your visualization or [add a concept by its EcoPortal identifier](#addconceptvisualization).
+     3. **Sharing**: This option allows you to export a visualization for [sharing with others](#sharesave), or import a visualization that someone sent you.
+     4. **Edge Types Displayed**: This option displays a list of all the [different concept relationships in your visualization](#adjustdisplayedge). It also allows you to change the colors of the lines used for each relationship, and dim (grey out) or remove the concepts associated with certain types of relationships. 
+     5. **Semantic resources and Concepts Displayed**: This option displays a [list of all the concepts and semantics resources](#controldisplayconcepts) displayed in your visualization. It also allows you to dim (grey out) or remove the concepts or ontologies displayed.
+     6. **Node Expansions Displayed**: This option displays a [list of Expansion Sets](#worknodeexpansions)—groupings of concepts that you added to the visualization at a specific moment in time. It allows you to dim (grey out) or remove the concepts or semantic resources displayed without having to select one concept at a time.
+     7. **Minimap**: This displays a small overview of your visualization and is handy when you are working with many concepts, especially if they scroll off the screen. You can drag the grey box to focus your visualization on a particular area of interest.
+
+
+      <a name="undoingredoingactions"/>
+
+      * ## Undoing and redoing actions
+
+        EcoPortal provides a few options for backing out of or reapplying a change to a visualization. To move back or forward one step, click the large back or forward arrow in the top-left portion of the Visualization panel. To go back or forward several steps, click the small arrow to display a drop-down list of previously performed or previously undone actions.
+Please note that the undo and redo tools do not work with the check box-style filters in the tools menu. However, undo/redo will work if you have removed a concept, ontology, or node expansion from the tools menu. In addition, the tools do not work with color changes, nor with layout changes that are not followed by the addition or removal of a node---this way, moving a single node repeatedly won't make a long and useless undo list.
+
+
+      <a name="viewinformationconcept"/>
+
+      * ## Viewing information about a concept or relationship
+        You can click a concept to display detailed information about it and the semantic resource it resides in.
+You can also hover over a line to [determine the type of relationship](#adjustdisplayedge) between two concepts.
+        
+
 
 
 <a name="search"/>
