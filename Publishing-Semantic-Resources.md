@@ -25,13 +25,13 @@ This page describes how to publish Semantic Resources within EcoPortal:
     - http://ecoportal.lifewatchitaly.eu/ontologies
 
    … and click the "Submit New Ontology" button.  
-   In the resulting form, you’ll be asked to fill out some metadata about your ontology, e.g., name, acronym, etc. If you do not want the public to see your ontology, you can specify it as private, then indicate what accounts should have access to it.
+   In the resulting form, you’ll be asked to fill out some metadata about your semantic resource, e.g., name, acronym, etc. If you do not want the public to see your semantic resource, you can specify it as private, then indicate what accounts should have access to it.
 
-   Once you’ve filled out the form, click the "Create ontology" button. This will create the ontology summary page for your ontology. Note that so far you are only describing the ontology in general terms, not submitting a specific file.
+   Once you’ve filled out the form, click the "Create ontology" button. This will create the semantic resource summary page for your semantic resource. Note that so far you are only describing the semantic resource in general terms, not submitting a specific file.
 
-  Finally on the summary page, you can click the "Add submission” link. This new submission form is where you’ll be able to specify your ontology file, as well as things like the description of this update, the version number, and so on.
+  Finally on the summary page, you can click the "Add submission” link. This new submission form is where you’ll be able to specify your semantic resource file, as well as things like the description of this update, the version number, and so on.
 
-  Once you have created the ontology submission, usually right away you can access its basic information and possibly its classes, if there are not too many of them. More detailed indexing takes place asynchronously, often scheduled at night. All of that should be finished by the next day (Pacific Time); if not, send an email to the support list.
+  Once you have created the semantic resource submission, usually right away you can access its basic information and possibly its classes, if there are not too many of them. More detailed indexing takes place asynchronously, often scheduled at night. All of that should be finished by the next day (Pacific Time); if not, send an email to the support list.
 
 <a name="updateresource"/>
 
@@ -41,7 +41,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
 
    If the original submission was set to automatically update from a source URL, you can learn the source URL using the Submissions edit icon (pencil icon to the right of the Submissions header on the Summary page). EcoPortal examines the content at this URL nightly, and re-submits the content if it has changed in any way (determined by the checksum). If the updated submission does not parse, the semantic resource manager(s) should be notified via email.
 
-   If the original submission was not set to automatically update, or if you want to update the semantic resource immediately, you can upload the semantic resource directly from your computer. This will begin the upload process immediately, and schedule the semantic resource to be parsed shortly thereafter. (After the successful submission, don't forget to re-enter the URL and setting for the automatic update process, if you want that to be enabled.) Usually semantic resource parsing is complete within a few minutes to an hour, except for large ontologies; semantic resource indexing and automatic mappings occur overnight (Pacific Time).
+   If the original submission was not set to automatically update, or if you want to update the semantic resource immediately, you can upload the semantic resource directly from your computer. This will begin the upload process immediately, and schedule the semantic resource to be parsed shortly thereafter. (After the successful submission, don't forget to re-enter the URL and setting for the automatic update process, if you want that to be enabled.) Usually semantic resource parsing is complete within a few minutes to an hour, except for large semantic resources; semantic resource indexing and automatic mappings occur overnight (Pacific Time).
 
    To begin this process, click on the plus sign to the right of the Submissions header on the Summary page. This gives you a chance to update the metadata for the submission, and change the way it is uploaded to EcoPortal (manually from a local file, or automatically from a URL).
 
