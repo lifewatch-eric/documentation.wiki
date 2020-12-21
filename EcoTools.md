@@ -185,12 +185,12 @@ You can also hover over a line to [determine the type of relationship](#adjustdi
       <a name="removeconceptvisualization"/>
 
       * ## Removing a concept from a visualization
-        If a concept is no longer of interest to you, you can grey out the concept (or all concepts in a specific ontology) or entirely remove it from the visualization. There are two ways to do this. If you want to grey out a single concept, you can click the light-blue arrow beneath any concept in visualization and select Dim Node. If you want to grey out multiple concepts, remove one or more concepts, or if you want to redisplay a greyed out concept, open the [Semantic resources and Concepts Displayed](#controldisplayconcepts) section of the tools menu.
+        If a concept is no longer of interest to you, you can grey out the concept (or all concepts in a specific semantic resource) or entirely remove it from the visualization. There are two ways to do this. If you want to grey out a single concept, you can click the light-blue arrow beneath any concept in visualization and select Dim Node. If you want to grey out multiple concepts, remove one or more concepts, or if you want to redisplay a greyed out concept, open the [Semantic resources and Concepts Displayed](#controldisplayconcepts) section of the tools menu.
 
    <a name="changedisplayconcepts"/>
 
    * ## Changing how concepts are displayed
-     When visualizing ontology information, you can adjust how concepts are displayed from the tools menu. To open the tools menu, click Menu in the upper-right corner of your visualization.
+     When visualizing semantic resource information, you can adjust how concepts are displayed from the tools menu. To open the tools menu, click Menu in the upper-right corner of your visualization.
 
 
       <a name="layouts"/>
@@ -217,7 +217,7 @@ You can also hover over a line to [determine the type of relationship](#adjustdi
       <a name="controldisplayconcepts"/>
 
       * ## Controlling the display of concepts and semantic resources
-        You can grey out multiple concepts or remove one or more concepts from a visualization. To do this, open the Semantic resources and Concepts Displayed section of the tools menu. This section displays all the ontologies used in your visualization: each concept displayed is listed under the name of its ontology. When working with large numbers of concepts, use the **Plus (+)** and **Minus (-)** icons to expand or condense each ontology.
+        You can grey out multiple concepts or remove one or more concepts from a visualization. To do this, open the Semantic resources and Concepts Displayed section of the tools menu. This section displays all the semantic resources used in your visualization: each concept displayed is listed under the name of its semantic resource. When working with large numbers of concepts, use the **Plus (+)** and **Minus (-)** icons to expand or condense each semantic resource.
 
         To grey out an item, clear the check box. That item will be greyed out in your visualization. To redisplay a greyed out concept or semantic resource, reselect the check box.
 If you would like to remove the item fully, after clearing the check box, click the **X** in the upper-right corner of the Semantic resources and Concepts Displayed section of the tools menu. This removes the concepts from the visualization—you can use the Undo tool to revert this change.
@@ -241,7 +241,7 @@ To view the Expansion Sets in your visualization, open the **Node Expansions Dis
    * ## Viewing an overview of the mappings to a Semantic Resource
 
      You can visualize a summary of semantic resources mapped to a specified semantic resource by clicking the **Mappings** tab from the EcoPortal Home page.
-Ontology nodes are displayed as two circles, with the inner circle representing the number of concepts mapped to the central semantic resource, and the outer circle representing the total number of concepts. You can use the slider to control the display of mapped semantic resources based on the total number of mapped nodes. You can hover over a node to display key information about the semantic resource, including the percentage of the semantic resource that is mapped with the specified ontology on the Mappings page.
+Semantic resource nodes are displayed as two circles, with the inner circle representing the number of concepts mapped to the central semantic resource, and the outer circle representing the total number of concepts. You can use the slider to control the display of mapped semantic resources based on the total number of mapped nodes. You can hover over a node to display key information about the semantic resource, including the percentage of the semantic resource that is mapped with the specified semantic resource on the Mappings page.
 
      
 
