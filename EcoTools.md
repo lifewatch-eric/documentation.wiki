@@ -217,7 +217,7 @@ You can also hover over a line to [determine the type of relationship](#adjustdi
       <a name="controldisplayconcepts"/>
 
       * ## Controlling the display of concepts and semantic resources
-        You can grey out multiple concepts or remove one or more concepts from a visualization. To do this, open the Semantic resources and Concepts Displayed section of the tools menu. This section displays all the ontologies used in your visualization: each concept displayed is listed under the name of its ontology. When working with large numbers of concepts, use the** Plus (+)** and **Minus (-)** icons to expand or condense each ontology.
+        You can grey out multiple concepts or remove one or more concepts from a visualization. To do this, open the Semantic resources and Concepts Displayed section of the tools menu. This section displays all the ontologies used in your visualization: each concept displayed is listed under the name of its ontology. When working with large numbers of concepts, use the **Plus (+)** and **Minus (-)** icons to expand or condense each ontology.
 
         To grey out an item, clear the check box. That item will be greyed out in your visualization. To redisplay a greyed out concept or semantic resource, reselect the check box.
 If you would like to remove the item fully, after clearing the check box, click the **X** in the upper-right corner of the Semantic resources and Concepts Displayed section of the tools menu. This removes the concepts from the visualization—you can use the Undo tool to revert this change.
@@ -230,6 +230,20 @@ If you would like to remove the item fully, after clearing the check box, click 
         Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains filtering options for working with Expansion Sets so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
 To view the Expansion Sets in your visualization, open the **Node Expansions Displayed section** of the tools menu. This section displays all the Expansion Sets generated as you work with your visualization. Under each set is a list of all the concepts affected by that change: use the **Plus (+)** and **Minus (-)** icons to expand or condense each set. To grey out a concept or an entire Expansion Set, clear the desired check box. To redisplay a greyed out item, reselect the check box.
 
+   <a name="sharesave"/>
+
+   * ## Sharing and saving visualizations
+     
+     EcoPortal provides two options for sharing or saving a fully-formed visualization: you can send a digital image (screenshot) to anyone with a computer, or you can export a visualization to another EcoPortal user. To take a screenshot, click the **Screenshot** button in the upper-right corner of your visualization. You will be presented with options to save the image to your computer. To export a visualization to another EcoPortal user, open the Sharing section of the tools menu. Click the **Export** button and copy the specially-formatted text. You can then paste the text into an email. To import a visualization, open the **Sharing** section of the tools menu. Click the Import button, paste the specially-formatted text and click **Apply**. The visualization will load in EcoPortal where you can view it as is or start manipulating it.
+
+   <a name="viewmappings"/>
+
+   * ## Viewing an overview of the mappings to a Semantic Resource
+
+     You can visualize a summary of semantic resources mapped to a specified semantic resource by clicking the **Mappings** tab from the EcoPortal Home page.
+Ontology nodes are displayed as two circles, with the inner circle representing the number of concepts mapped to the central semantic resource, and the outer circle representing the total number of concepts. You can use the slider to control the display of mapped semantic resources based on the total number of mapped nodes. You can hover over a node to display key information about the semantic resource, including the percentage of the semantic resource that is mapped with the specified ontology on the Mappings page.
+
+     
 
 
 <a name="search"/>
