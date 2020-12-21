@@ -24,7 +24,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
    Once you have an account and are logged in, navigate to the Browse page:
     - http://ecoportal.lifewatchitaly.eu/ontologies
 
-   … and click the "Submit New Ontology" button.  
+   … and click the "[Submit New Ontology](http://ecoportal.lifewatchitaly.eu/ontologies/new)" button.  
    In the resulting form, you’ll be asked to fill out some metadata about your semantic resource, e.g., name, acronym, etc. If you do not want the public to see your semantic resource, you can specify it as private, then indicate what accounts should have access to it.
 
    Once you’ve filled out the form, click the "Create ontology" button. This will create the semantic resource summary page for your semantic resource. Note that so far you are only describing the semantic resource in general terms, not submitting a specific file.
