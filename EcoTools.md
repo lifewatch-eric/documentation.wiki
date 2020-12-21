@@ -114,21 +114,21 @@ To view the notes for a particular term, navigate to the semantic resource and t
 
    * ### How EcoPortal displays concepts and mappings
 
-     EcoPortal displays semantic resources as a graph: semantic resource concepts are represented by nodes in the graph, and the relationships among concepts are displayed as edges between the nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, depending on the construction of your semantic resource, EcoPortal can [display other types of relationships](#TODO-Adjusting). The concept that you use to start a visualization is highlighted with a black border.
+     EcoPortal displays semantic resources as a graph: semantic resource concepts are represented by nodes in the graph, and the relationships among concepts are displayed as edges between the nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, depending on the construction of your semantic resource, EcoPortal can [display other types of relationships](#adjustdisplayedge). The concept that you use to start a visualization is highlighted with a black border.
 
      ![display concepts and mappings](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/displaysconceptsmappings.png)  
 
-     You can visualize any semantic resource by opening the semantic resource’s Summary page and clicking Classes. This displays details about the top-level concept in the semantic resource. From here, you can [view concepts and mappings](#viewconceptsmappings).
+     You can visualize any semantic resource by opening the semantic resource’s Summary page and clicking **Classes**. This displays details about the top-level concept in the semantic resource. From here, you can [view concepts and mappings](#viewconceptsmappings).
 
-     You can also [visualize a summary of semantic resources mapped to a specified semantic resource](#TODO-Viewing an overview) by clicking the Mappings tab from the EcoPortal Home page.
+     You can also [visualize a summary of semantic resources mapped to a specified semantic resource](#controldisplayconcepts) by clicking the **Mappings** tab from the EcoPortal Home page.
 
    <a name="viewconceptsmappings"/>
 
    * ### Viewing concepts and Mappings
 
      
-     To get started, open the Details page for a concept, and click the Visualization tab. This opens the Visualization panel and displays the Path to Root which contains the concept and all parent concepts, up to and including the root concept.
-     You can also display the Term Neighbourhood which contains the immediate parent and children of the current concept, or the Mappings Neighbourhood which contains the mappings for the current concept. To do this, click the drop-down arrow in the top-left portion of the Visualization panel, and select Term Neighbourhood or Mappings Neighbourhood. From here, you can drag concepts around the screen to optimize viewing. You can also display mappings, other concepts, and adjust the style of visualization used.
+     To get started, open the **Details** page for a concept, and click the **Visualization** tab. This opens the Visualization panel and displays the Path to Root which contains the concept and all parent concepts, up to and including the root concept.
+     You can also display the `Term Neighbourhood` which contains the immediate parent and children of the current concept, or the` Mappings Neighbourhood `which contains the mappings for the current concept. To do this, click the drop-down arrow in the top-left portion of the Visualization panel, and select `Term Neighbourhood` or `Mappings Neighbourhood`. From here, you can drag concepts around the screen to optimize viewing. You can also display mappings, other concepts, and adjust the style of visualization used.
 
 
 <a name="search"/>
