@@ -1,1 +1,1 @@
-Sidebar
+### [EcoPortal Help Desk](https://github.com/lifewatch-eric/documentation/wiki)
