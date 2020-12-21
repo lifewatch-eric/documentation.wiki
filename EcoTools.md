@@ -139,7 +139,7 @@ To view the notes for a particular term, navigate to the semantic resource and t
      2. **Node Utilities**: This tool allows you to [search for a concept](#searchconcepts) in your visualization or [add a concept by its EcoPortal identifier](#addconceptvisualization).
      3. **Sharing**: This option allows you to export a visualization for [sharing with others](#sharesave), or import a visualization that someone sent you.
      4. **Edge Types Displayed**: This option displays a list of all the [different concept relationships in your visualization](#adjustdisplayedge). It also allows you to change the colors of the lines used for each relationship, and dim (grey out) or remove the concepts associated with certain types of relationships. 
-     5. **Semantic resources and Concepts Displayed**: This option displays a [list of all the concepts and semantics resources](#controldisplayconcepts) displayed in your visualization. It also allows you to dim (grey out) or remove the concepts or ontologies displayed.
+     5. **Semantic resources and Concepts Displayed**: This option displays a [list of all the concepts and semantics resources](#controldisplayconcepts) displayed in your visualization. It also allows you to dim (grey out) or remove the concepts or semantic resources displayed.
      6. **Node Expansions Displayed**: This option displays a [list of Expansion Sets](#worknodeexpansions)—groupings of concepts that you added to the visualization at a specific moment in time. It allows you to dim (grey out) or remove the concepts or semantic resources displayed without having to select one concept at a time.
      7. **Minimap**: This displays a small overview of your visualization and is handy when you are working with many concepts, especially if they scroll off the screen. You can drag the grey box to focus your visualization on a particular area of interest.
 
@@ -149,7 +149,7 @@ To view the notes for a particular term, navigate to the semantic resource and t
       * ## Undoing and redoing actions
 
         EcoPortal provides a few options for backing out of or reapplying a change to a visualization. To move back or forward one step, click the large back or forward arrow in the top-left portion of the Visualization panel. To go back or forward several steps, click the small arrow to display a drop-down list of previously performed or previously undone actions.
-Please note that the undo and redo tools do not work with the check box-style filters in the tools menu. However, undo/redo will work if you have removed a concept, ontology, or node expansion from the tools menu. In addition, the tools do not work with color changes, nor with layout changes that are not followed by the addition or removal of a node---this way, moving a single node repeatedly won't make a long and useless undo list.
+Please note that the undo and redo tools do not work with the check box-style filters in the tools menu. However, undo/redo will work if you have removed a concept, semantic resource, or node expansion from the tools menu. In addition, the tools do not work with color changes, nor with layout changes that are not followed by the addition or removal of a node---this way, moving a single node repeatedly won't make a long and useless undo list.
 
 
       <a name="viewinformationconcept"/>
@@ -173,7 +173,64 @@ You can also hover over a line to [determine the type of relationship](#adjustdi
      3. **Refocus Node**: This will regenerate the visualization using the selected concept as the focus. All other nodes will be removed.
      4. **Dim Node**: This option greys out the concept. For more information, see [Removing a mapping or concept from a visualization](#removeconceptvisualization).
 
-     This makes it possible to visualize multiple ontologies at once and see the relationships between them. To make it easier to see relationships, EcoPortal uses [colors to identify semantic resources](Link to Controlling the display of concepts and ontologies). However, depending on how many ontologies you are working with, some colors may be duplicated. Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains options for[ working with Expansion Sets] (Link to  Working with node expansions) so that you can easily reduce or increase the complexity of a visualization without having to manually adjust the display of multiple nodes.
+     This makes it possible to visualize multiple semantic resources at once and see the relationships between them. To make it easier to see relationships, EcoPortal uses [colors to identify semantic resources](#controldisplayconcepts). However, depending on how many semantic resources you are working with, some colors may be duplicated. Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains options for [working with Expansion Sets] (#worknodeexpansion) so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
+
+
+      <a name="addconceptvisualization"/>
+
+      * ## Adding a concept to a visualization using its unique ID
+        Every concept stored in the system has a unique ID associated with it. This ID is a uniform resource identifier (URI) that looks like a Website address. You can find this ID by viewing the details associated with any concept.
+
+
+      <a name="removeconceptvisualization"/>
+
+      * ## Removing a concept from a visualization
+        If a concept is no longer of interest to you, you can grey out the concept (or all concepts in a specific ontology) or entirely remove it from the visualization. There are two ways to do this. If you want to grey out a single concept, you can click the light-blue arrow beneath any concept in visualization and select Dim Node. If you want to grey out multiple concepts, remove one or more concepts, or if you want to redisplay a greyed out concept, open the [Semantic resources and Concepts Displayed](#controldisplayconcepts) section of the tools menu.
+
+   <a name="changedisplayconcepts"/>
+
+   * ## Changing how concepts are displayed
+     When visualizing ontology information, you can adjust how concepts are displayed from the tools menu. To open the tools menu, click Menu in the upper-right corner of your visualization.
+
+
+      <a name="layouts"/>
+
+      * ## Layouts
+        You can adjust the style of graph used to optimize the display of your visualization and to make it easier to view related information. The Layouts portion of the tools menu displays six different layouts:
+
+     1. **Center Layout**: This layout centers the concept that you used to start the visualization and positions all other concepts around it.
+     2. **Circle Layout**:  This layout displays the concepts in a circle.
+     3. **Vertical Layout**: This layout displays the concepts and child/parent relationships organized vertically.
+     4. **Horizontal Layout**: This layout displays the concepts and child/parent relationships organized horizontally.
+     5. **Force-Directed Layout**: This layout positions the concepts so that all the edges are of more or less equal length and with as few crossing edges as possible. Use the Force-Directed Layout when working with clusters of data to optimize the display of related groups of information.
+     6. **Radial Layout**: This layout displays the concepts outwards radially according to their hierarchy in the tree.
+
+
+      <a name="adjustdisplayedge"/>
+
+      * ## Adjusting the display of edges between concepts
+        The relationships among concepts are displayed as edges between nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, EcoPortal will display any other types of relationships defined by the semantic resource. If desired, you can change the colors used by the various types of edges. You can also temporarily filter (remove) certain edge types from your visualization: this may be useful when working with a complex visualization.
+        To change the color of an edge type, open the **Edge Types Displayed** section of the tools menu. This section displays all the different edge types used in your visualization. Click the line associated with the desired edge and a color pallet will open where you can select a new color. Once you have selected a color, click the Choose button at the bottom of the palette and the color will be applied to the visualization.
+        To filter an edge type in your visualization, open the **Edge Types Displayed** section of the tools menu and clear the desired check box. This will remove all lines associated with that type of edge from the visualization. To add them back in, reselect the check box.
+
+
+      <a name="controldisplayconcepts"/>
+
+      * ## Controlling the display of concepts and semantic resources
+        You can grey out multiple concepts or remove one or more concepts from a visualization. To do this, open the Semantic resources and Concepts Displayed section of the tools menu. This section displays all the ontologies used in your visualization: each concept displayed is listed under the name of its ontology. When working with large numbers of concepts, use the** Plus (+)** and **Minus (-)** icons to expand or condense each ontology.
+
+        To grey out an item, clear the check box. That item will be greyed out in your visualization. To redisplay a greyed out concept or semantic resource, reselect the check box.
+If you would like to remove the item fully, after clearing the check box, click the **X** in the upper-right corner of the Semantic resources and Concepts Displayed section of the tools menu. This removes the concepts from the visualization—you can use the Undo tool to revert this change.
+
+
+      <a name="worknodeexpansion"/>
+
+      * ## Working with node expansions
+
+        Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains filtering options for working with Expansion Sets so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
+To view the Expansion Sets in your visualization, open the **Node Expansions Displayed section** of the tools menu. This section displays all the Expansion Sets generated as you work with your visualization. Under each set is a list of all the concepts affected by that change: use the **Plus (+)** and **Minus (-)** icons to expand or condense each set. To grey out a concept or an entire Expansion Set, clear the desired check box. To redisplay a greyed out item, reselect the check box.
+
+
 
 <a name="search"/>
 
@@ -278,7 +335,7 @@ To search programmatically see our [Search REST API documentation](http://ecopor
 
    For each of these four criteria, a score is computed. Then, the scores obtained are weighted and aggregated into a final score for the semantic resource. The default weights used to aggregate the scores can be changed at the advanced options section.
 
-   Note that besides the semantic resources output, which returns a ranked list of semantic resources, the Recommender also has an semantic resource sets output, which allows to find those semantic resource sets that improve the coverage provided by individual semantic resources.
+   Note that besides the output of the semantic resource, which returns a ranked list of semantic resources, the Recommender also has an semantic resource sets output, which allows to find those semantic resource sets that improve the coverage provided by individual semantic resources.
 
    To retrieve semantic resource recommendations programmatically, please see our [Ontology Recommender REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_recommender).
 
