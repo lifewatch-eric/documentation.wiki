@@ -8,7 +8,20 @@
 >     * [Viewing and editing Mappings](#vieweditmappings)  
 >     * [Viewing and editing notes](#vieweditnotes)  
 >     * [How EcoPortal displays concepts and mappings](#displayconceptsmappings) 
->     * [Visualizing concepts and Mappings](#viewconceptsmappings)  
+>     * [Viewing concepts and Mappings](#viewconceptsmappings)
+>       * [Undoing and redoing actions](#undoingredoingactions)
+>       * [Viewing information about a concept or relationship](#viewinformationconcept)
+>     * [Searching for concepts](#searchconcepts)
+>     * [Displaying other concepts](#displayconcepts)  
+>       * [Adding a concept to a visualization using its unique ID](#addconceptvisualization)
+>       * [Removing a concept from a visualization](#removeconceptvisualization)
+>     * [Changing how concepts are displayed](#changedisplayconcepts)
+>       * [Layouts](#layouts)
+>       * [Adjusting the display of edges between concepts](#adjustdisplayedge)
+>       * [Controlling the display of concepts and semantic resources](#controldisplayconcepts)
+>       * [Working with node expansions](#worknodeexpansion)
+>     * [Sharing and saving visualizations](#sharesave)  
+>     * [Viewing an overview of the mappings to an semantic resource](#viewmappings)  
 >   * [Search](#search) 
 >   * [Mappings](#mappings) 
 >     * [Mapping Sources](#mappingsources)  
@@ -101,13 +114,21 @@ To view the notes for a particular term, navigate to the semantic resource and t
 
    * ### How EcoPortal displays concepts and mappings
 
-     EcoPortal displays semantic resources as a graph: semantic resource concepts are represented by nodes in the graph, and the relationships among concepts are displayed as edges between the nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, depending on the construction of your semantic resource, EcoPortal can display other types of relationships. The concept that you use to start a visualization is highlighted with a black border.
+     EcoPortal displays semantic resources as a graph: semantic resource concepts are represented by nodes in the graph, and the relationships among concepts are displayed as edges between the nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, depending on the construction of your semantic resource, EcoPortal can [display other types of relationships](#TODO-Adjusting). The concept that you use to start a visualization is highlighted with a black border.
+
+     ![display concepts and mappings](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/displaysconceptsmappings.png)  
+
+     You can visualize any semantic resource by opening the semantic resource’s Summary page and clicking Classes. This displays details about the top-level concept in the semantic resource. From here, you can [view concepts and mappings](#viewconceptsmappings).
+
+     You can also [visualize a summary of semantic resources mapped to a specified semantic resource](#TODO-Viewing an overview) by clicking the Mappings tab from the EcoPortal Home page.
 
    <a name="viewconceptsmappings"/>
 
-   * ### Visualizing concepts and Mappings
+   * ### Viewing concepts and Mappings
 
-     With EcoPortal, you can visualize semantic resource concepts and their mappings with other semantic resources. To view a larger version of any of the images in this document, click the desired image.
+     
+     To get started, open the Details page for a concept, and click the Visualization tab. This opens the Visualization panel and displays the Path to Root which contains the concept and all parent concepts, up to and including the root concept.
+     You can also display the Term Neighbourhood which contains the immediate parent and children of the current concept, or the Mappings Neighbourhood which contains the mappings for the current concept. To do this, click the drop-down arrow in the top-left portion of the Visualization panel, and select Term Neighbourhood or Mappings Neighbourhood. From here, you can drag concepts around the screen to optimize viewing. You can also display mappings, other concepts, and adjust the style of visualization used.
 
 
 <a name="search"/>
