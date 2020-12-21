@@ -7,6 +7,7 @@
 >   * [Browse](#browse) 
 >     * [Viewing and editing Mappings](#vieweditmappings)  
 >     * [Viewing and editing notes](#vieweditnotes)  
+>     * [How EcoPortal displays concepts and mappings](#displayconceptsmappings) 
 >     * [Visualizing concepts and Mappings](#viewconceptsmappings)  
 >   * [Search](#search) 
 >   * [Mappings](#mappings) 
@@ -90,17 +91,23 @@ To view the notes for a particular term, navigate to the semantic resource and t
 
    * ### Viewing and editing notes
 
-     To view all notes for an semantic resource, choose the semantic resource from the Browse page and then select "Notes" from the drop-down list.
+     To view all notes for a semantic resource, choose the semantic resource from the Browse page and then select "Notes" from the drop-down list.
 To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Notes" tab in the right-hand panel.
+
+
+       > Note: This section contains information on all the functions concerning visualization (Classes> Visualization). It must be updated in the hypothesis that the migration to OntoPortal 3.0 is carried out. 
+
+   <a name="displayconceptsmappings"/>
+
+   * ### How EcoPortal displays concepts and mappings
+
+     EcoPortal displays semantic resources as a graph: semantic resource concepts are represented by nodes in the graph, and the relationships among concepts are displayed as edges between the nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, depending on the construction of your semantic resource, EcoPortal can display other types of relationships. The concept that you use to start a visualization is highlighted with a black border.
 
    <a name="viewconceptsmappings"/>
 
    * ### Visualizing concepts and Mappings
 
-     With the EcoPortal user interface, you can visualize semantic resource concepts and their mappings with other semantic resources.
-    > Note: This section contains information on all the functions concerning visualization (Classes> Visualization). It must be updated in the hypothesis that the migration to OntoPortal 3.0 is carried out. 
-
-
+     With EcoPortal, you can visualize semantic resource concepts and their mappings with other semantic resources. To view a larger version of any of the images in this document, click the desired image.
 
 
 <a name="search"/>
