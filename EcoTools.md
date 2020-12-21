@@ -5,6 +5,9 @@
 >   * [Registration EcoPortal](#registrationecoportal)
 > - [Tools](#tools)
 >   * [Browse](#browse) 
+>     * [Viewing and editing Mappings](#vieweditmappings)  
+>     * [Viewing and editing notes](#vieweditnotes)  
+>     * [Visualizing concepts and Mappings](#vieweditconcepts)  
 >   * [Search](#search) 
 >   * [Mappings](#mappings) 
 >     * [Mapping Sources](#mappingsources)  
@@ -75,6 +78,24 @@ This page describes the general information about tools available on EcoPortal:
   For **private semantic resources**, the semantic resource submitter directly controls access to the semantic resource. Please contact the submitter to gain access to a private semantic resource. Contact information for the semantic resource is available on the semantic resource summary page. For **licensed semantic resource**, the submitter indirectly controls access to the semantic resource. When you attempt to access a licensed semantic resource, the system will prompt you to enter the license information required by the submitter. When you have entered the required information, the system will allow you to access the semantic resource. In addition, there are **"summary only" semantic resources**. The terms for these semantic resources are not available in EcoPortal at all. Please contact the semantic resource submitter for more information about these semantic resources.
 
   To access semantic resources programmatically, see our [Resources REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints) (then look under Media Types).
+
+   <a name="vieweditmappings"/>
+
+   * ### Viewing and editing Mappings
+
+     Login EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
+
+   <a name="vieweditnotes"/>
+
+   * ### Viewing and editing notes
+
+     Registration EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/accounts/new)
+
+   <a name="vieweditconcepts"/>
+
+   * ### Visualizing concepts and Mappings
+
+     Registration EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/accounts/new)
 
 ***
 
