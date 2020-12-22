@@ -14,7 +14,7 @@ Documentation about how to use the EcoPortal REST API to access information is a
    <a name="apikey"/>
 
    ## Getting an API key
-     Use of the EcoPortal REST API requires an API key. To retrieve your API key, log into your account on the EcoPortal website. Your API key will be listed in plain text on your account page.
+     Use of the EcoPortal REST API requires an API key. To retrieve your API key, [log into your account](http://ecoportal.lifewatchitaly.eu/account) on the EcoPortal website. Your API key will be listed in plain text on your account page.
 
      If you don't have an account, you'll need to [create one](./ecotools#registration).
 
