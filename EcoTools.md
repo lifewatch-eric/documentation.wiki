@@ -56,13 +56,13 @@ All information available through the EcoPortal Web site is also available throu
 
 <a name="loginecoportal"/>
 
-* ## Login
+* ## Login EcoPortal
 
   Login EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
 
 <a name="registrationecoportal"/>
 
-* ## Registration
+* ## Registration EcoPortal
 
    Registration EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/accounts/new)
 
