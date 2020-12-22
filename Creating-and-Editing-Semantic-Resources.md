@@ -68,12 +68,23 @@ The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the 
         The **warning sign** on the right of the widget associated with the **OntoPortal Deployer** indicates the necessity of further configuration. A click on the **Configure** button reveals a dialog for editing the chosen configuration. Hereafter, we assume the use of the configuration for EcoPortal, which consists of several fields:
 
           - **API Base URL**: The base URL of the OntoPortal REST API. If this parameter is omitted, then the deployer defaults to the official base URL of EcoPortal: http://ecoportal.lifewatchitaly.eu:8080/.
-          - **API key (mandatory)**:
-          - **a**:
-          - **a**:
-          - **a**:
-          - **a**:
-          - **a**:
-          - **a**:
+          - **API key (mandatory)**: the API key that will be used to authorize the ontology submission. A user’s API key can be found in the user’s account page
+          - **Acronym (mandatory)**: the acronym that identifies the ontology for which the submission is being made
+          - **Description**: a textual description of the ontology
+          - **Version**:  the version of the ontology
+          - **Format (mandatory)**: the format of the ontology (either OWL or SKOS)
+          - **Status (mandatory)**: the status of the ontology (either `alpha, beta, production, retired`)
+          - **Release Date (mandatory)**:  the release date of the ontology, formatted as `yyyy-mm-dd`
+          - **Contacts (mandatory)**: at least one contact for the ontology. Additional contacts can be added by clicking on the plus button on right. Each contact shall be formatted as **name (email)**, such as Mario Bianchi (mario.bianchi@example.org)
+          - **Homepage**: the address of the main web page of the ontology
+          - **Documentation**: the address of a web page providing documentation for the ontology
+          - **Publications (mandatory)**: the address of a web page listing publications for the ontology
+          - **Creators (mandatory)**: The main researchers involved in producing the data, or the authors of the publication, in priority order. It is required at least one creator.
+          - **Titles (mandatory)**: At least one name or title by which the resource is known.
+          - **Publisher (mandatory)**: The name of the entity that holds, archives, publishes prints, distributes, releases, issues, or produces the resource.
+          - **Publication year (mandatory)**: The year when the data was or will be made publicly available.
+          - **Resource type (mandatory)**: A description of the resource. The format is open, but the preferred format is
+a single term of some detail.
+          - **Resource type general(mandatory)**: The general type of a resource.
 
 
