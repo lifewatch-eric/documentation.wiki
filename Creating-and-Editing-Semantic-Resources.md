@@ -59,4 +59,21 @@ The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the 
 
         ![globaldatamanagement](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/globaldatamanagement.png)
 
+        The dropdown list near the **Configure** button enables to select a different configuration for the **OntoPortal Deployer**, as depicted in the figure below.
+
+        ![deployment](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/deployment.png)
+
+        Select the item labeled **EcoPortal** to enable the specific characteristics of the deployer (e.g. additional configuration parameters) dedicated to EcoPortal.
+
+        The **warning sign** on the right of the widget associated with the **OntoPortal Deployer** indicates the necessity of further configuration. A click on the **Configure** button reveals a dialog for editing the chosen configuration. Hereafter, we assume the use of the configuration for EcoPortal, which consists of several fields:
+
+          - **API Base URL**: The base URL of the OntoPortal REST API. If this parameter is omitted, then the deployer defaults to the official base URL of EcoPortal: http://ecoportal.lifewatchitaly.eu:8080/.
+          - **API key (mandatory)**:
+          - **a**:
+          - **a**:
+          - **a**:
+          - **a**:
+          - **a**:
+          - **a**:
+
 
