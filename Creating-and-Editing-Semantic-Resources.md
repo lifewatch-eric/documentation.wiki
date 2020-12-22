@@ -36,8 +36,8 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
  * ## Introduction
 
-   The OntoPortal Deployer is a [**deployer**](http://semanticturkey.uniroma2.it/doc/sys/deployer.jsf) for [VocBench 3](http://vocbench.uniroma2.it/) that allows for making ontology submissions (specifically OWL ontologies or SKOS thesauri) to OntoPortal catalogs, which are based on the software originally
-developed for BioPortal and its [RESTAPI](http://data.bioontology.org/documentation). The ontology being targeted shall already exist on the catalog and be already assigned an acronym, which will be used to identify the ontology in the configuration of the deployer. In addition to a configuration for generic [BioPortal](https://bioportal.bioontology.org/) catalogs, the deployer provides a dedicated configuration for [EcoPortal](http://ecoportal.lifewatchitaly.eu/) and its new mandatory metadata based on the [Data Cite Metadata Schema](https://doi.org/10.14454/7xq3-zf69).
+   The OntoPortal Deployer is a [**deployer**](http://semanticturkey.uniroma2.it/doc/sys/deployer.jsf) for [VocBench 3](http://vocbench.uniroma2.it/) that allows for making semantic resource submissions (specifically OWL ontologies or SKOS thesauri) to OntoPortal catalogs, which are based on the software originally
+developed for BioPortal and its [RESTAPI](http://data.bioontology.org/documentation). The semantic resource being targeted shall already exist on the catalog and be already assigned an acronym, which will be used to identify the semantic resource in the configuration of the deployer. In addition to a configuration for generic [BioPortal](https://bioportal.bioontology.org/) catalogs, the deployer provides a dedicated configuration for [EcoPortal](http://ecoportal.lifewatchitaly.eu/) and its new mandatory metadata based on the [Data Cite Metadata Schema](https://doi.org/10.14454/7xq3-zf69).
 The **OntoPortal Deployer** can be used in an **export configuration** whose target is a **triple store**: the **OntoPortal Deployer** directly consumes the RDF data being exported, without requiring that they are serialized beforehand into a byte sequence conforming to some format. Indeed, the serialization occurs internally as part of the implementation of the submission protocol. This makes a OntoPortal catalogs alike a triple store destination that accepts RDF data, differently from other destinations – say an FTP server – that accept, instead, some byte sequence (and thus require a **reformatting exporter** to serialize the RDF data).
 The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the version discussed in this document will make their way in the upcoming 9.0 release.
 
@@ -53,9 +53,9 @@ The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the 
       * ### Basic usage
 
         The **export data** panel makes it possible to define complex **export configurations**. The panel consists of three sections:
-          - Graphs to export: this section allows to select which named graphs will be exported. The default selection just contains the graph named after the project base URI, which contains the data being edited.
-          - Export transformations: this section allows for configuring a sequence of [**RDF Transformers**](http://semanticturkey.uniroma2.it/doc/sys/rdf_transformer.jsf), which can be used to manipulate the data being exported (e.g. filter out triples, add triples, replace triples, etc.)
-          - Deployment: this section allows to configure the destination of the data being exported and, optionally, transformed. The dropdown menu within the section heading should be used to choose whether the data will be saved to a file, exported to a triple store, or sent to a custom destination. As already discussed, the target of the **OntoPortal Deployer** is considered a triple store.
+          - **Graphs to export**: this section allows to select which named graphs will be exported. The default selection just contains the graph named after the project base URI, which contains the data being edited.
+          - **Export transformations**: this section allows for configuring a sequence of [**RDF Transformers**](http://semanticturkey.uniroma2.it/doc/sys/rdf_transformer.jsf), which can be used to manipulate the data being exported (e.g. filter out triples, add triples, replace triples, etc.)
+          - **Deployment**: this section allows to configure the destination of the data being exported and, optionally, transformed. The dropdown menu within the section heading should be used to choose whether the data will be saved to a file, exported to a triple store, or sent to a custom destination. As already discussed, the target of the **OntoPortal Deployer** is considered a triple store.
 
         ![globaldatamanagement](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/globaldatamanagement.png)
 
@@ -68,23 +68,27 @@ The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the 
         The **warning sign** on the right of the widget associated with the **OntoPortal Deployer** indicates the necessity of further configuration. A click on the **Configure** button reveals a dialog for editing the chosen configuration. Hereafter, we assume the use of the configuration for EcoPortal, which consists of several fields:
 
           - **API Base URL**: The base URL of the OntoPortal REST API. If this parameter is omitted, then the deployer defaults to the official base URL of EcoPortal: http://ecoportal.lifewatchitaly.eu:8080/.
-          - **API key (mandatory)**: the API key that will be used to authorize the ontology submission. A user’s API key can be found in the user’s account page
-          - **Acronym (mandatory)**: the acronym that identifies the ontology for which the submission is being made
-          - **Description**: a textual description of the ontology
-          - **Version**:  the version of the ontology
-          - **Format (mandatory)**: the format of the ontology (either OWL or SKOS)
-          - **Status (mandatory)**: the status of the ontology (either `alpha, beta, production, retired`)
-          - **Release Date (mandatory)**:  the release date of the ontology, formatted as `yyyy-mm-dd`
-          - **Contacts (mandatory)**: at least one contact for the ontology. Additional contacts can be added by clicking on the plus button on right. Each contact shall be formatted as **name (email)**, such as Mario Bianchi (mario.bianchi@example.org)
-          - **Homepage**: the address of the main web page of the ontology
-          - **Documentation**: the address of a web page providing documentation for the ontology
-          - **Publications (mandatory)**: the address of a web page listing publications for the ontology
+          - **API key (mandatory)**: the API key that will be used to authorize the semantic resource submission. A user’s API key can be found in the user’s account page.
+          - **Acronym (mandatory)**: the acronym that identifies the semantic resource for which the submission is being made.
+          - **Description**: a textual description of the semantic resource.
+          - **Version**:  the version of the semantic resource.
+          - **Format (mandatory)**: the format of the v (either OWL or SKOS).
+          - **Status (mandatory)**: the status of the semantic resource (either `alpha, beta, production, retired`).
+          - **Release Date (mandatory)**:  the release date of the semantic resource, formatted as `yyyy-mm-dd`.
+          - **Contacts (mandatory)**: at least one contact for the semantic resource. Additional contacts can be added by clicking on the plus button on right. Each contact shall be formatted as **name (email)**, such as Mario Bianchi (mario.bianchi@example.org).
+          - **Homepage**: the address of the main web page of the semantic resource.
+          - **Documentation**: the address of a web page providing documentation for the semantic resource.
+          - **Publications (mandatory)**: the address of a web page listing publications for the semantic resource.
           - **Creators (mandatory)**: The main researchers involved in producing the data, or the authors of the publication, in priority order. It is required at least one creator.
           - **Titles (mandatory)**: At least one name or title by which the resource is known.
           - **Publisher (mandatory)**: The name of the entity that holds, archives, publishes prints, distributes, releases, issues, or produces the resource.
           - **Publication year (mandatory)**: The year when the data was or will be made publicly available.
           - **Resource type (mandatory)**: A description of the resource. The format is open, but the preferred format is
 a single term of some detail.
-          - **Resource type general(mandatory)**: The general type of a resource.
+          - **Resource type general(mandatory)**: The general type of resource.
 
+        ![ecoportalmetadata](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/ecoportalmetadata.png)
+
+        The fields marked with an **asterisk (*) are mandatory**; all other fields are, instead, optional.
+Once the deployer has been configured, it is possible to click on the **Submit** button on the bottom of the **Export Data** panel to do the actual export, and thus make the semantic resource submission.
 
