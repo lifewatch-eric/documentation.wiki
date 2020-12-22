@@ -5,6 +5,7 @@
 > - [EcoPortal Deployer for VocBench 3](#ecoportaldeployervb)
 >    - [Introduction](#introduction)
 >    - [How to use](#howtouse)  
+>      * [Basic usage](#basicusage)
 >      * [Data transformation](#datatransformation)
 >      * [Warning](#warning)
 >      * [Versioning](#versioning)
@@ -44,5 +45,19 @@ The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the 
 <a name="howtouse"/>
 
   * ## How to use
-   The **OntoPortal Deployer** can be used when exporting data after selecting the [**Export Data**](http://vocbench.uniroma2.it/doc/user/global_data_management.jsf#export_data) item under the **Global Data Management** menu (in the top right corner of the user interface of VocBench 3).
+    The **OntoPortal Deployer** can be used when exporting data after selecting the [**Export Data**](http://vocbench.uniroma2.it/doc/user/global_data_management.jsf#export_data) item under the **Global Data Management** menu (in the top right corner of the user interface of VocBench 3).
+
+    ![howtouse](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/howtouse.png)
+
+      <a name="basicusage"/>
+
+      * ### Basic usage
+
+        The **export data** panel makes it possible to define complex **export configurations**. The panel consists of three sections:
+          - Graphs to export: this section allows to select which named graphs will be exported. The default selection just contains the graph named after the project base URI, which contains the data being edited.
+          - Export transformations: this section allows for configuring a sequence of [**RDF Transformers**](http://semanticturkey.uniroma2.it/doc/sys/rdf_transformer.jsf), which can be used to manipulate the data being exported (e.g. filter out triples, add triples, replace triples, etc.)
+          - Deployment: this section allows to configure the destination of the data being exported and, optionally, transformed. The dropdown menu within the section heading should be used to choose whether the data will be saved to a file, exported to a triple store, or sent to a custom destination. As already discussed, the target of the **OntoPortal Deployer** is considered a triple store.
+
+        ![globaldatamanagement](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/globaldatamanagement.png)
+
 
