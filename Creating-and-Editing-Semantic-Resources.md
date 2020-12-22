@@ -1,4 +1,3 @@
-# EcoPortal Deployer for VocBench 3
 ***
 > - [Create new semantic resource in VocBench](#createvocbench)
 > - [Update a new resource in ecoportal with VocBench](#updatevocbench)
