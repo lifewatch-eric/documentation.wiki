@@ -2,6 +2,7 @@
 
 > - [Programming with the EcoPortal API](#ecoportalapi)  
 >   * [Getting an API key](#apikey)  
+>   * [NCBO Widgets](#ncbowidgets)  
 
 ***
 
@@ -20,3 +21,7 @@ Documentation about how to use the EcoPortal REST API to access information is a
 
      If you don't have an account, you'll need to [create one](./ecotools#registrationecoportal).
 
+   <a name="ncbowidgets"/>
+
+   ## NCBO Widgets
+    NCBO widgets are the HTML or Javascript code that you can put on your Web site or Web form to use EcoPortal functionality there. Using NCBO Widgets is just one of the ways in which you can use the NCBO technology directly on your Web site or in your application.
