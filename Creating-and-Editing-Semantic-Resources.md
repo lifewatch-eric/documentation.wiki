@@ -15,7 +15,16 @@
 >      4. [Verification](#verification)
 > - [SKOS Support](#skossupport)
 >    - [Support for SKOS vocabularies in EcoPortal](#supportskosecoportal)
+>      * [Required SKOS constructs](#skosconstructs)
+>      * [Hierarchy in SKOS vocabularies](#skoshierarchy)
+>      * [Metrics data for SKOS vocabularies](#skosmetrics)
+>      * [SKOS-XL](#skosxl)
+>      * [SKOS mapping properties](#skosmapping)
 >    - [Example of valid SKOS](#examplevalidskos)
+>      * [Example header](#exampleheader)
+>      * [Example semantic resource description](#exampledescrption)
+>      * [Example term definitions](#exampledefinition)
+>      * [Closing XML](#closingxml)
   
  
 ***
