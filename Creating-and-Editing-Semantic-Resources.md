@@ -267,7 +267,7 @@ while you should receive a confirmation message.
       <a name="verification"/>
 
       * ### Verification
-        [Log in into EcoPortal](./../EcoTools#loginecoportal) and open the page of your target semantic resource.
+        [Log in into EcoPortal](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#loginecoportal) and open the page of your target semantic resource.
 
         ![verification.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/verification.png)
 
@@ -276,3 +276,13 @@ while you should receive a confirmation message.
         In some circumstances, the new submission may not be visible at all just inside the web page. In this case, we can verify that EcoPortal has received the submission by fetching the submissions using the **REST API**.
 
         To do so it is possible to several tools, including the [Postman app](https://www.postman.com/downloads/).
+
+        ![postmanrequest.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/postmanrequest.png)
+
+        Click on the plus button in the tab set on the right of the window to open a new tab for the request.
+       
+        ![postmanresponse.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/postmanresponse.png)
+
+        In the text field on the top write the following address: http://ecoportal.lifewatchitaly.eu:8080/ontologies/**TESTTHES**/submissions
+(replace the ontology acronym – **TESTTHES** – with your own - ontologies/**ACRONYM**/submissions)
+ 
