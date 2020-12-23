@@ -134,6 +134,7 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
 
           - A VocBench instance up and running
           - The following steps will be executed by the **administrator**. Alternatively, the **administrator** could create the test project and then the **project manager** could populate it and make the test submission.
+
           - An account on EcoPortal (the associated [**API key**](./../Developer#apikey) will be used in the configuration of the **OntoPortal Deployer**)
           - A private semantic resource that will be the target of the submissions (its acronym will be used in the configuration of the **OntoPortal Deployer**)
 
@@ -156,4 +157,31 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
 
         ![configurationproject](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/configurationproject.png)
 
+        The project should be created in a few instants. Then in the list of projects, there should be a new item for the (empty) project. The open folder indicates that the project is open, but it may be necessary to click on the radio button on the left to access the project.
        
+        ![openproject](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/openproject.png)
+
+        Subsequent steps require moving to the **Data** tab for editing and then exporting the data.  
+        In the **Scheme** tab, click on the create button to create a new `skos:ConceptScheme` ( []* ):
+       
+        ![schemetab](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/schemetab.png)
+
+        In the creation dialog, specify as label for the concept scheme being created “continents” in English and then click on the **Ok** button.
+       
+        ![newconceptscheme](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createconceptscheme.png)
+
+        Then select the newly created scheme:
+
+        ![selectconceptscheme](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/selectscheme.png)
+
+        In the Concept tab, click on the create button to create a new skos:Concept ( ()* ):
+        
+        ![concepttab](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/concepttab.png)
+
+        In the creation dialog, specify as label for the concept being created “Africa” in English and then click on the **Ok** button.
+        
+        ![createconcept](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createconcept.png)
+
+      
+
+
