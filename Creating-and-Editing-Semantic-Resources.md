@@ -206,19 +206,28 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
           - **API key (mandatory)**: [**your API key**](./../Developer#apikey)
           - **Acronym (mandatory)**: the acronym of your ontology on EcoPortal (E.g.: [FISHTRAITS](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS))
           - **Description**: A test thesaurus to experiment with EcoPortal
-          - **Version**:  (E.g.: 202017 - yyyymmdd)
+          - **Version**:  (recommended E.g.: 202017 - `yyyymmdd`)
           - **Format (mandatory)**: SKOS
           - **Status (mandatory)**: alpha
           - **Release Date (mandatory)**:  2020-11-16 (`yyyy-mm-dd`).
-          - **Contacts (mandatory)**: at least one contact for the semantic resource. Additional contacts can be added by clicking on the plus button on right. Each contact shall be formatted as **name (email)**, such as Mario Bianchi (mario.bianchi@example.org).
-          - **Homepage**: the address of the main web page of the semantic resource.
-          - **Documentation**: the address of a web page providing documentation for the semantic resource.
-          - **Publications (mandatory)**: the address of a web page listing publications for the semantic resource.
-          - **Creators (mandatory)**: The main researchers involved in producing the data, or the authors of the publication, in priority order. It is required at least one creator.
-          - **Titles (mandatory)**: At least one name or title by which the resource is known.
-          - **Publisher (mandatory)**: The name of the entity that holds, archives, publishes prints, distributes, releases, issues, or produces the resource.
-          - **Publication year (mandatory)**: The year when the data was or will be made publicly available.
-          - **Resource type (mandatory)**: A description of the resource. The format is open, but the preferred format is
-a single term of some detail.
-          - **Resource type general(mandatory)**: The general type of resource.
+          - **Contacts (mandatory)**:
+              - Mario Bianchi (mario.bianchi@example.org)
+              - Mario Rossi (mario.rossi@example.org)
+          - **Homepage**: `http://example.org/testhes/homepage`
+          - **Documentation**: `http://example.org/testhes/documentation`
+          - **Publications (mandatory)**: `http://example.org/testhes/publications`
+          - **Creators (mandatory)**:
+              - Mario Bianchi
+              - Mario Rossi
+          - **Titles (mandatory)**:
+              - Title: Test thesaurus  
+                Language: en-US (the language can be edited by clicking on the flag icon near each title)
+                Title type: Other
+              - Title: Tesauro di prova  
+                Language: it
+                Title type: TranslatedTitle
+          - **Publisher (mandatory)**: LifeWatch ERIC
+          - **Publication year (mandatory)**: 2020
+          - **Resource type (mandatory)**: Thesaurus
+          - **Resource type general(mandatory)**: Other
 
