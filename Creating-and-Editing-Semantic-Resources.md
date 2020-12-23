@@ -277,12 +277,23 @@ while you should receive a confirmation message.
 
         To do so it is possible to several tools, including the [Postman app](https://www.postman.com/downloads/).
 
+        Click on the plus button in the tab set on the right of the window to open a new tab for the request.
+
         ![postmanrequest.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/postmanrequest.png)
 
-        Click on the plus button in the tab set on the right of the window to open a new tab for the request.
+        In the text field on the top write the following address: http://ecoportal.lifewatchitaly.eu:8080/ontologies/TESTTHES/submissions
+(replace the ontology acronym – **TESTTHES** – with your own - ontologies/**ACRONYM**/submissions)
+
+        Then click on the inner tab labelled **Headers**, and add a header:
+
+          - **Key**: Authorization
+          - **Value**: apikey token=xxxxxxxx-xxxx-xxxx-xxxxxxxxxxx
+
+         Where the part underlined in green should be replaced with your own **API key (the same used inside VocBench)**. Then press the **Send** the button, to do the actual request.  
+         In the retuned **JSON** response, you should find an object describing the submission just done (note the name and email of the contacts).
+
        
         ![postmanresponse.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/postmanresponse.png)
 
-        In the text field on the top write the following address: http://ecoportal.lifewatchitaly.eu:8080/ontologies/**TESTTHES**/submissions
-(replace the ontology acronym – **TESTTHES** – with your own - ontologies/**ACRONYM**/submissions)
+        The contacts are returned in an arbitrary order, which may not match the one used in the [original request]( https://mailman.stanford.edu/pipermail/bioontology-support/2020-November/012122.html).
  
