@@ -242,4 +242,9 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
           - By double clicking on the field in Firefox
           - With a single click on the field in Chrome
 
+        The submitted [SKOS data](#skossupport) must use the property `skos:hasTopConcept` to relate a concept scheme to the roots of the concept tree. Unfortunately, VocBench 3 only uses its inverse property (`skos:topConceptOf`) to relate a concept to the schemes of which it is a top concept thereof.
 
+        It is possible to circumvent this problem by adding and **RDFTransformer** that generates the **inverse triple** on the fly during the export procedure.
+        On the section **Export transformations**, click on the plus button and then select the **SPARQL RDF Transformer**.
+
+        ![exporttransformation.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/exporttransformation.png)
