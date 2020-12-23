@@ -99,4 +99,24 @@ Once the deployer has been configured, it is possible to click on the **Submit**
 
       * ### Data transformation
         The submitted semantic resource must conform to any constraint imposed by EcoPortal. Concerning SKOS, the [documentation](#skossupport) requires (among other requirements):
+
+          - The use of the property `skos:hasTopConcept`.
+          - The use of plain (no- reified) **SKOS labels**.
+
+        The first requirement is not met by VocBench by default (since it uses the inverse property `skos:isTopConceptOf`): however, an **RDFTransformer** can be used to add the triple expressing the relation in the opposite direction. The second requirement can be met by using **SKOS** as lexicalization model. If a project uses **SKOS-XL**, it can be used a dedicated **RDFTrasformer** to generate the plain labels from the reified ones.
+
+      <a name="warning"/>
+
+      * ### Warning
+        The semantic resource submission may not immediately appear on the OntoPortal web application in the list of the semantic resource submissions.
+
+      <a name="versioning"/>
+
+      * ### Versioning
+        [Versioning](http://vocbench.uniroma2.it/doc/user/global_data_management.jsf#versioning) is another item in the **Global Data Management** menu that allows for saving a snapshot of the data being edited.
+
+        ![versioning](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/versioning.png)
+
+        The suggestion is not to export the CURRENT version that denotes the continually evolving data being edited in a project. Indeed, any submission should be done through the following procedure:
+
         
