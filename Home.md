@@ -33,7 +33,7 @@ Welcome to EcoPortal documentation wiki.
   </tr>
   <tr>
         <td width="200" height="200" align="center">
-        <a href="https://github.com/lifewatch-eric/documentation/wiki/Create-and-Edit-Semantic-Resources-with-VocBench">
+        <a href="https://github.com/lifewatch-eric/documentation/wiki/Creating-and-Editing-Semantic-Resources">
          <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/Create%20and%20Edit%20Semantic%20Resources.png" alt="About-EcoPortal" width="100"/>
         </a>
     </td>
