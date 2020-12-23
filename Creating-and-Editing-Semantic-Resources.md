@@ -13,6 +13,9 @@
 >      2. [Create a test project](#createtestproject)
 >      3. [Export data](#createtestproject)
 >      4. [Verification](#verification)
+> - [SKOS Support](#skossupport)
+>    - [Support for SKOS vocabularies in EcoPortal](#supportskosecoportal)
+>    - [Example of valid SKOS](#examplevalidskos)
   
  
 ***
@@ -92,3 +95,8 @@ a single term of some detail.
         The fields marked with an **asterisk (*) are mandatory**; all other fields are, instead, optional.
 Once the deployer has been configured, it is possible to click on the **Submit** button on the bottom of the **Export Data** panel to do the actual export, and thus make the semantic resource submission.
 
+      <a name="datatransformation"/>
+
+      * ### Data transformation
+        The submitted semantic resource must conform to any constraint imposed by EcoPortal. Concerning SKOS, the [documentation](#skossupport) requires (among other requirements):
+        
