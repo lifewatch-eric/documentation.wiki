@@ -289,11 +289,23 @@ while you should receive a confirmation message.
           - **Key**: Authorization
           - **Value**: apikey token=xxxxxxxx-xxxx-xxxx-xxxxxxxxxxx
 
-         Where the part underlined in green should be replaced with your own **API key (the same used inside VocBench)**. Then press the **Send** the button, to do the actual request.  
+         Where the part underlined in green should be replaced with your own **API key (the same used inside VocBench)**. Then press the **Send** button, to do the actual request.  
          In the retuned **JSON** response, you should find an object describing the submission just done (note the name and email of the contacts).
 
        
         ![postmanresponse.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/postmanresponse.png)
 
         The contacts are returned in an arbitrary order, which may not match the one used in the [original request]( https://mailman.stanford.edu/pipermail/bioontology-support/2020-November/012122.html).
- 
+
+
+<a name="skossupport"/>
+
+# SKOS Support
+
+<a name="supportskosecoportal"/>
+
+ * ## Support for SKOS vocabularies in EcoPortal
+
+<a name="examplevalidskos"/>
+
+ * ## Example of valid SKOS
