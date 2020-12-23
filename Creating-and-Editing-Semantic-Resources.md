@@ -202,7 +202,7 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
         ![testdeployment.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/testdeployment.png)
 
         Configure the **OntoPortal Deployer** with the following parameters:
-          - **API Base URL**: default: **http://ecoportal.lifewatchitaly.eu:8080/** 
+          - **API Base URL**: default if selected as **OntoPortal Deploy - EcoPortal**: **http://ecoportal.lifewatchitaly.eu:8080/** 
           - **API key (mandatory)**: [**your API key**](./../Developer#apikey)
           - **Acronym (mandatory)**: the acronym of your ontology on EcoPortal (E.g.: [FISHTRAITS](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS))
           - **Description**: A test thesaurus to experiment with EcoPortal
@@ -221,10 +221,10 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
               - Mario Rossi
           - **Titles (mandatory)**:
               - Title: Test thesaurus  
-                Language: en-US (the language can be edited by clicking on the flag icon near each title)
+                Language: en-US (the language can be edited by clicking on the flag icon near each title)  
                 Title type: Other
               - Title: Tesauro di prova  
-                Language: it
+                Language: it  
                 Title type: TranslatedTitle
           - **Publisher (mandatory)**: LifeWatch ERIC
           - **Publication year (mandatory)**: 2020
