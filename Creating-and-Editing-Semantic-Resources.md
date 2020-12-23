@@ -267,7 +267,7 @@ while you should receive a confirmation message.
       <a name="verification"/>
 
       * ### Verification
-        [Log in into EcoPortal](./../) and open the page of your target semantic resource.
+        [Log in into EcoPortal](./../EcoTools#loginecoportal) and open the page of your target semantic resource.
 
         ![verification.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/verification.png)
 
