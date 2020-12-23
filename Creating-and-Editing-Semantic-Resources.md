@@ -264,3 +264,15 @@ while you should receive a confirmation message.
 
         ![exportdata.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/exportdata.png)
 
+      <a name="verification"/>
+
+      * ### Verification
+        [Log in into EcoPortal](./../) and open the page of your target semantic resource.
+
+        ![verification.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/verification.png)
+
+        Submissions are handled asynchronously: at first, we might see that the submission is just Uploaded, but subsequently we should see that it is marked with `Parsed`, `Indexed`, `Metrics` and `Annotator`.
+
+        In some circumstances, the new submission may not be visible at all just inside the web page. In this case, we can verify that EcoPortal has received the submission by fetching the submissions using the **REST API**.
+
+        To do so it is possible to several tools, including the [Postman app](https://www.postman.com/downloads/).
