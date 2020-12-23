@@ -49,7 +49,7 @@ The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the 
   * ## How to use
     The **OntoPortal Deployer** can be used when exporting data after selecting the [**Export Data**](http://vocbench.uniroma2.it/doc/user/global_data_management.jsf#export_data) item under the **Global Data Management** menu (in the top right corner of the user interface of VocBench 3).
 
-    ![howtouse](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/howtouse.png)
+    ![howtouse.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/howtouse.png)
 
       <a name="basicusage"/>
 
@@ -60,11 +60,11 @@ The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the 
           - **Export transformations**: this section allows for configuring a sequence of [**RDF Transformers**](http://semanticturkey.uniroma2.it/doc/sys/rdf_transformer.jsf), which can be used to manipulate the data being exported (e.g. filter out triples, add triples, replace triples, etc.)
           - **Deployment**: this section allows to configure the destination of the data being exported and, optionally, transformed. The dropdown menu within the section heading should be used to choose whether the data will be saved to a file, exported to a triple store, or sent to a custom destination. As already discussed, the target of the **OntoPortal Deployer** is considered a triple store.
 
-        ![globaldatamanagement](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/globaldatamanagement.png)
+        ![globaldatamanagement.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/globaldatamanagement.png)
 
         The dropdown list near the **Configure** button enables to select a different configuration for the **OntoPortal Deployer**, as depicted in the figure below.
 
-        ![deployment](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/deployment.png)
+        ![deployment.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/deployment.png)
 
         Select the item labeled **EcoPortal** to enable the specific characteristics of the deployer (e.g. additional configuration parameters) dedicated to EcoPortal.
 
@@ -90,7 +90,7 @@ The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the 
 a single term of some detail.
           - **Resource type general(mandatory)**: The general type of resource.
 
-        ![ecoportalmetadata](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/ecoportalmetadata.png)
+        ![ecoportalmetadata.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/ecoportalmetadata.png)
 
         The fields marked with an **asterisk (*) are mandatory**; all other fields are, instead, optional.
 Once the deployer has been configured, it is possible to click on the **Submit** button on the bottom of the **Export Data** panel to do the actual export, and thus make the semantic resource submission.
@@ -115,7 +115,7 @@ Once the deployer has been configured, it is possible to click on the **Submit**
       * ### Versioning
         [Versioning](http://vocbench.uniroma2.it/doc/user/global_data_management.jsf#versioning) is another item in the **Global Data Management** menu that allows for saving a snapshot of the data being edited.
 
-        ![versioning](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/versioning.png)
+        ![versioning.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/versioning.png)
 
         The suggestion is not to export the **CURRENT** version that denotes the continually evolving data being edited in a project. Indeed, any submission should be done through the following procedure:
 
@@ -143,7 +143,7 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
       * ### Create a test project
         In the **Projects** tab, click on the **Create button**.
 
-        ![createtestproject](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createtestproject.png)
+        ![createtestproject.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createtestproject.png)
 
         In the create project panel, specify the following configuration:
         
@@ -154,20 +154,20 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
 
         Leaving the rest of the configuration to the default value, click on the **Create** button.
 
-        ![configurationproject](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/configurationproject.png)
+        ![configurationproject.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/configurationproject.png)
 
         The project should be created in a few instants. Then in the list of projects, there should be a new item for the (empty) project. The open folder indicates that the project is open, but it may be necessary to click on the radio button on the left to access the project.
        
-        ![openproject](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/openproject.png)
+        ![openproject.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/openproject.png)
 
         Subsequent steps require moving to the **Data** tab for editing and then exporting the data.  
         In the **Scheme** tab, click on the create button to create a new `skos:ConceptScheme` ( []* ):
        
-        ![schemetab](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/schemetab.png)
+        ![schemetab.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/schemetab.png)
 
         In the creation dialog, specify as label for the concept scheme being created “continents” in English and then click on the **Ok** button.
        
-        ![newconceptscheme](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createconceptscheme.png)
+        ![newconceptscheme.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createconceptscheme.png)
 
         Then select the newly created scheme:
 
@@ -175,11 +175,11 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
 
         In the **Concept** tab, click on the create button to create a new skos:Concept ( ()* ):
         
-        ![concepttab](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/concepttab.png)
+        ![concepttab.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/concepttab.png)
 
         In the creation dialog, specify as label for the concept being created “Africa” in English and then click on the **Ok** button.
         
-        ![createconcept](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createconcept.png)
+        ![createconcept.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createconcept.png)
 
         Do the same to create the following concepts:
  
@@ -190,7 +190,14 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
 
         At the end, the concept tree should contain a flat list of the five continents.
 
-        ![listconcept](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/listconcept.png)
-      
+        ![listconcept.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/listconcept.png)
 
+      <a name="exportdata"/>
+
+      * ### Export data
+        Under the **Global Data Menu** (top right corner of the user interface), select the menu item **Export Data**.
+
+        In the **Export Data** panel, select as deployment option **Deploy** to a triple store and then the **OntoPortal Deployer**, using the **EcoPortal** configuration.   
+
+        ![testdeployment.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/testdeployment.png)
 
