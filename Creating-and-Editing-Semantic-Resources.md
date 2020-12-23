@@ -11,7 +11,7 @@
 >    - [Test Procedure](#testprocedure)
 >      1. [Test prerequisite](#testprerequisite)
 >      2. [Create a test project](#createtestproject)
->      3. [Export data](#createtestproject)
+>      3. [Export data](#exportdata)
 >      4. [Verification](#verification)
 > - [SKOS Support](#skossupport)
 >    - [Support for SKOS vocabularies in EcoPortal](#supportskosecoportal)
@@ -200,4 +200,25 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
         In the **Export Data** panel, select as deployment option **Deploy** to a triple store and then the **OntoPortal Deployer**, using the **EcoPortal** configuration.   
 
         ![testdeployment.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/testdeployment.png)
+
+        Configure the **OntoPortal Deployer** with the following parameters:
+          - **API Base URL**: default: **http://ecoportal.lifewatchitaly.eu:8080/** 
+          - **API key (mandatory)**: [**your API key**](./../Developer#apikey)
+          - **Acronym (mandatory)**: the acronym of your ontology on EcoPortal (E.g.: [FISHTRAITS](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS))
+          - **Description**: A test thesaurus to experiment with EcoPortal
+          - **Version**:  (E.g.: 202017 - yyyymmdd)
+          - **Format (mandatory)**: SKOS
+          - **Status (mandatory)**: alpha
+          - **Release Date (mandatory)**:  2020-11-16 (`yyyy-mm-dd`).
+          - **Contacts (mandatory)**: at least one contact for the semantic resource. Additional contacts can be added by clicking on the plus button on right. Each contact shall be formatted as **name (email)**, such as Mario Bianchi (mario.bianchi@example.org).
+          - **Homepage**: the address of the main web page of the semantic resource.
+          - **Documentation**: the address of a web page providing documentation for the semantic resource.
+          - **Publications (mandatory)**: the address of a web page listing publications for the semantic resource.
+          - **Creators (mandatory)**: The main researchers involved in producing the data, or the authors of the publication, in priority order. It is required at least one creator.
+          - **Titles (mandatory)**: At least one name or title by which the resource is known.
+          - **Publisher (mandatory)**: The name of the entity that holds, archives, publishes prints, distributes, releases, issues, or produces the resource.
+          - **Publication year (mandatory)**: The year when the data was or will be made publicly available.
+          - **Resource type (mandatory)**: A description of the resource. The format is open, but the preferred format is
+a single term of some detail.
+          - **Resource type general(mandatory)**: The general type of resource.
 
