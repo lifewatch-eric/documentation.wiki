@@ -103,7 +103,7 @@ Once the deployer has been configured, it is possible to click on the **Submit**
           - The use of the property `skos:hasTopConcept`.
           - The use of plain (no- reified) **SKOS labels**.
 
-        The first requirement is not met by VocBench by default (since it uses the inverse property `skos:isTopConceptOf`): however, an **RDFTransformer** can be used to add the triple expressing the relation in the opposite direction. The second requirement can be met by using **SKOS** as lexicalization model. If a project uses **SKOS-XL**, it can be used a dedicated **RDFTrasformer** to generate the plain labels from the reified ones.
+        The first requirement is not met by VocBench by default (since it uses the inverse property `skos:isTopConceptOf`): however, an **RDFTransformer** can be used to add the triple expressing the relationship in the opposite direction. The second requirement can be met by using **SKOS** as lexicalization model. If a project uses **SKOS-XL**, it can be used a dedicated **RDFTrasformer** to generate the plain labels from the reified ones.
 
       <a name="warning"/>
 
@@ -134,4 +134,5 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
 
           - A VocBench instance up and running
           - The following steps will be executed by the **administrator**. Alternatively, the **administrator** could create the test project and then the **project manager** could populate it and make the test submission.
-          - An account on EcoPortal (the associated [**API key**]() will be used in the configuration of the EcoPortal Deployer)
+          - An account on EcoPortal (the associated [**API key**](./../Developer#apikey) will be used in the configuration of the **OntoPortal Deployer**)
+          - A private semantic resource that will be the target of the submissions (its acronym will be used in the configuration of the **OntoPortal Deployer**)
