@@ -202,7 +202,7 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
         ![testdeployment.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/testdeployment.png)
 
         Configure the **OntoPortal Deployer** with the following parameters:
-          - **API Base URL**: default if selected as **OntoPortal Deploy - EcoPortal**: **http://ecoportal.lifewatchitaly.eu:8080/** 
+          - **API Base URL**: **default** if selected as **OntoPortal Deploy - EcoPortal**: **http://ecoportal.lifewatchitaly.eu:8080/** 
           - **API key (mandatory)**: [**your API key**](./../Developer#apikey)
           - **Acronym (mandatory)**: the acronym of your ontology on EcoPortal (E.g.: [FISHTRAITS](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS))
           - **Description**: A test thesaurus to experiment with EcoPortal
@@ -230,4 +230,16 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
           - **Publication year (mandatory)**: 2020
           - **Resource type (mandatory)**: Thesaurus
           - **Resource type general(mandatory)**: Other
+
+        ![testecoportalmetadata.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/testecoportalmetadata.png)
+
+        The language tag of the titles can be chosen from a dialog containing the system languages:
+
+        ![valuelanguage.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/valuelanguage.png)
+
+        The field **Resource type** is an open enumeration, in the sense that the system provides a few suggested values, while the user is free to enter whatever string. The suggestions are shown inside a dropdown (or drop-up) list when types. Depending on the browser its possible to open this list without typing:
+
+          - By double clicking on the field in Firefox
+          - With a single click on the field in Chrome
+
 
