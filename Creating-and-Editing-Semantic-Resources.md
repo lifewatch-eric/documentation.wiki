@@ -259,7 +259,7 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
 
         ![configurationSPRQLupdate.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/configurationSPRQLupdate.png)
 
-        (note that the filter field can be enlarged by dragging the grabber on the bottom right corner of the text area). Click on the **Submit** button on the bottom of the **Export Data** panel to create the submission to **EcoPortal**. After a
+        (note that the **filter** field can be enlarged by dragging the grabber on the bottom right corner of the text area). Click on the **Submit** button on the bottom of the **Export Data** panel to create the submission to **EcoPortal**. After a
 while you should receive a confirmation message.
 
         ![exportdata.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/exportdata.png)
