@@ -123,4 +123,15 @@ Once the deployer has been configured, it is possible to click on the **Submit**
           - temporarily **switch** to the dumped data
           - make the submission using the already described export procedure: the field **version** in the configuration
 of the **OntoPortal Deployer** should match the version identifier of the data dump
-        
+
+<a name="testprocedure"/>
+
+  * ## Test Procedure
+
+      <a name="testprerequisite"/>
+
+      * ### Test prerequisite
+
+          - A VocBench instance up and running
+          - The following steps will be executed by the **administrator**. Alternatively, the **administrator** could create the test project and then the **project manager** could populate it and make the test submission.
+          - An account on EcoPortal (the associated [**API key**]() will be used in the configuration of the EcoPortal Deployer)
