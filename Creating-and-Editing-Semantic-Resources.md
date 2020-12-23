@@ -248,3 +248,13 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
         On the section **Export transformations**, click on the plus button and then select the **SPARQL RDF Transformer**.
 
         ![exporttransformation.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/exporttransformation.png)
+
+        Click on the **Configure** button and specify the following filter in the configuration dialog:
+        
+        >`INSERT {  `  
+`?s <http://www.w3.org/2004/02/skos/core#hasTopConcept> ?c  `  
+  `}WHERE {`  
+   `?c <http://www.w3.org/2004/02/skos/core#topConceptOf> ?s `  
+   `}`
+
+        ![configurationSPRQLupdate.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/configurationSPRQLupdate.png)
