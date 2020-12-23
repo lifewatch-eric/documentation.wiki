@@ -152,7 +152,6 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
           - Model: **SKOS**
           - Lexicalization Model: **SKOS**
 
-
         Leaving the rest of the configuration to the default value, click on the **Create** button.
 
         ![configurationproject](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/configurationproject.png)
@@ -174,7 +173,7 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
 
         ![selectconceptscheme](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/selectscheme.png)
 
-        In the Concept tab, click on the create button to create a new skos:Concept ( ()* ):
+        In the **Concept** tab, click on the create button to create a new skos:Concept ( ()* ):
         
         ![concepttab](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/concepttab.png)
 
@@ -182,6 +181,16 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
         
         ![createconcept](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createconcept.png)
 
+        Do the same to create the following concepts:
+ 
+          - America
+          - Asia
+          - Europe
+          - Oceania
+
+        At the end, the concept tree should contain a flat list of the five continents.
+
+        ![listconcept](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/listconcept.png)
       
 
 
