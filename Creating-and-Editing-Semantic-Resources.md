@@ -136,3 +136,24 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
           - The following steps will be executed by the **administrator**. Alternatively, the **administrator** could create the test project and then the **project manager** could populate it and make the test submission.
           - An account on EcoPortal (the associated [**API key**](./../Developer#apikey) will be used in the configuration of the **OntoPortal Deployer**)
           - A private semantic resource that will be the target of the submissions (its acronym will be used in the configuration of the **OntoPortal Deployer**)
+
+      <a name="createtestproject"/>
+
+      * ### Create a test project
+        In the **Projects** tab, click on the **Create button**.
+
+        ![createtestproject](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/createtestproject.png)
+
+        In the create project panel, specify the following configuration:
+        
+          - Project name: **TestThes**
+          - Base URI: `http://example.org/`
+          - Model: **SKOS**
+          - Lexicalization Model: **SKOS**
+
+
+        Leaving the rest of the configuration to the default value, click on the **Create** button.
+
+        ![configurationproject](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/configurationproject.png)
+
+       
