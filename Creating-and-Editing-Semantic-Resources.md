@@ -386,7 +386,8 @@ while you should receive a confirmation message.
 
    <a name="skosmapping"/>
 
-   * ### SKOS mapping properties
+   * ### SKOS mapping properties  
+     At this time, EcoPortal doesn't use **SKOS mapping properties**, i.e., `skos:*Match`, to populate the mapping repository. One-to-one mappings between **SKOS concepts** need to be uploaded separately via the EcoPortal REST API.
 
 
 <a name="examplevalidskos"/>
