@@ -397,24 +397,21 @@ while you should receive a confirmation message.
 
    <a name="exampleheader"/>
 
-   * ## Example header
+   * ### Example header  
+
 
    <a name="exampledescrption"/>
 
-   * ## Example semantic resource description
+   * ### Example semantic resource description  
+
 
    <a name="exampledefinition"/>
 
-   * ## Example term definitions
+   * ### Example term definitions  
+
 
    <a name="closingxml"/>
 
-   * ## Closing XML
+   * ### Closing XML
 
-
-
-
-
-
->      * [Closing XML](#closingxml)
    
