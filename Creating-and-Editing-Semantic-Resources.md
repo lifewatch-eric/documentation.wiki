@@ -401,25 +401,40 @@ while you should receive a confirmation message.
      The header shown here defines a few typical namespaces that may be useful.  
      The last namespace is the one that defines this **SKOS vocabulary**. Ideally, the **IRI** defining the myskosid namespace is the resolvable location of the **SKOS ontology**.  
 
-       > `<?xml version="1.0" encoding="UTF-8"?>`  
-          `<rdf:RDF`  
-          `   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"`    
-          `   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"`  
-          `   xmlns:skos="http://www.w3.org/2004/02/skos/core#"`  
-          `   xmlns:dct="http://purl.org/dc/terms/"`  
-          `   xmlns:myskosid="https://example.org/ontologies/myskosontology/"`  
-          `>`    
-
-<pre><code class="xml">&lt;xml version="1.0" encoding="UTF-8"?&gt;
-    &lt;rdf:RDF
-        &lt;givenName&gt;Emery&lt;/givenName&gt;
-        &lt;surName&gt;Boose&lt;/surName&gt;
-    &gt;
-</code></pre>
+     <pre><code class="xml">
+        &lt;xml version="1.0" encoding="UTF-8"?&gt;
+        &lt;rdf:RDF
+          xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+          xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+          xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+          xmlns:dct="http://purl.org/dc/terms/"
+          xmlns:myskosid="https://example.org/ontologies/myskosontology/"
+        &gt;
+     </code></pre>
 
    <a name="exampledescrption"/>
 
    * ### Example semantic resource description  
+     In the `rdf:type` item, this namespace is declared as the `ConceptScheme`. The `ConceptScheme` does not have to be the same as the namespace of the ontology.
+
+     Other metadata is provided as an example of good practices in ontology metadata. The `dct:creator` does not have to be an **ORCID ID**, but a unique identifier is an ideal way of naming a creator (whether individual or organization).
+
+     This semantic resource has only 2 concepts (to be defined below), hence only 2 `skos:hasTopConcept` declarations.  
+
+     <pre><code class="xml">
+        &lt;rdf:Description rdf:about="https://example.org/ontologies/myskosontology/"&gt;
+          &lt;rdfs:label xml:lang="en"&gt;Example SKOS ontology for EcoPortal&lt;/rdfs:label&gt;
+          &lt;rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#ConceptScheme"/&gt;
+          &lt;rdfs:comment xml:lang="en"&gt;Example created to simplify understanding and creation of a SKOS vocab for EcoPortal&lt;/rdfs:comment&gt;
+          &lt;dct:created rdf:datatype="http://www.w3.org/2001/XMLSchema#date"&gt;2020-09-16&lt;/dct:created&gt;
+          &lt;dct:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date"&gt;2020-09-16&lt;/dct:modified&gt;
+          &lt;dct:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/&gt;
+          &lt;dct:creator rdf:resource="https://orcid.org/0000-0001-6875-5360"/&gt;
+          &lt;skos:hasTopConcept rdf:resource="https://example.org/ontologies/myskosontology/fragmentid001"/&gt;
+          &lt;skos:hasTopConcept rdf:resource="https://example.org/ontologies/myskosontology/fragmentid002"/&gt;
+        &lt;/rdf:Description&gt;
+     </code></pre>
+
 
 
    <a name="exampledefinition"/>
