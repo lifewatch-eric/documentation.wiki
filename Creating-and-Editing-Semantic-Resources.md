@@ -464,8 +464,6 @@ while you should receive a confirmation message.
 
    * ### Closing XML
      Needed for a complete, parseable RDF file!
-     <pre><code class="xml">
-        &lt;/rdf:RDF&gt;
-     </code></pre>
+     >  `</rdf:RDF>`
 
    
