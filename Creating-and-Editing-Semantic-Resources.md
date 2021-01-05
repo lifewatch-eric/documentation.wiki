@@ -319,6 +319,42 @@ while you should receive a confirmation message.
    <a name="skosconstructs"/>
 
    * ### Required SKOS constructs
+     - **skos:Concept**: Concepts are the fundamental elements of **SKOS** vocabularies and are asserted using the `skos:Concept` class, e.g.:
+
+       > `<http://www.example.com/animals> rdf:type skos:Concept` 
+ 
+       In **SKOS vocabularies**, EcoPortal only treats the **SKOS** concept assertions as concepts to be displayed. If the vocabulary contains other assertions about other types of concepts, BioPortal will not treat these as concepts in any of its displays or features.
+
+       See the **W3C**'s **SKOS** System Primer and **SKOS Reference** for concept documentation and examples:
+    
+       - https://www.w3.org/TR/2009/NOTE-skos-primer-20090818/#secconcept
+       - https://www.w3.org/TR/skos-reference/#concepts               
+
+       **Note**:
+       >  Some **OWL** ontologies declare the **SKOS** namespace to facilitate minimal use of SKOS constructs for things like labels (e.g., `skos:prefLabel`, `skos:altLabel`) or mappings (e.g., `skos:exactMatch`, `skos:broaderMatch`). In these cases, the proper format for new ontology submissions is **OWL**, not **SKOS**.  
+
+     - **skos:ConceptScheme & skos:hasTopConcept**: For every semantic resource entry in EcoPortal, the application provides a tabbed interface with various views of the semantic resource data, e.g., a "**Classes**" tab with a tree structure to graphically depict the hierarchical collection of semantic resource classes.
+
+       In the case of SKOS vocabularies, BioPortal determines which concepts to display as roots in the concept tree by querying vocabulary content for occurrences of `skos:hasTopConcept` property assertions. Top concepts are the most general concepts contained in **SKOS** concept schemes (an aggregation of one or more **SKOS concepts**).
+
+       The following example, taken from the **SKOS** System Primer, shows how to define a concept scheme and link it to the most general concepts it contains:
+
+       > `@prefix skos: <http://www.w3.org/2004/02/skos/core#> .`  
+          `@prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .`  
+          `@prefix ex: <http://www.example.com/> .`  
+       >  
+       >  `ex:animalThesaurus rdf:type skos:ConceptScheme;`  
+          `skos:hasTopConcept ex:mammals;`  
+          `skos:hasTopConcept ex:fish.`    
+
+       **SKOS vocabularies** submitted to EcoPortal must contain a minimum of one concept scheme and top concept assertion. See the the **SKOS** System Primer and **SKOS** Reference for more documentation of concept schemes and top concepts:
+
+    
+       - https://www.w3.org/TR/2009/NOTE-skos-primer-20090818/#secscheme
+       - https://www.w3.org/TR/skos-reference/#schemes  
+
+       If your vocabulary declares more than one concept scheme, all of the top concepts will be aggregated and displayed as root level concepts. EcoPortal's user interface doesn't provide support for grouping top level concepts by concept scheme. It is recommended to declare a `owl:Ontology`, especially for metadata annotations.        
+
 
    <a name="skoshierarchy"/>
 
