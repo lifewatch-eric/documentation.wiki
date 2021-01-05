@@ -358,15 +358,31 @@ while you should receive a confirmation message.
 
    <a name="skoshierarchy"/>
 
-   * ### Hierarchy in SKOS vocabularies
+   * ### Hierarchy in SKOS vocabularies  
+
+     The only semantic relationship in **SKOS** vocabularies that EcoPortal uses to construct and display concept hierarchies is the `skos:broader` property.  
+
+       >  `ex:mammals rdf:type skos:Concept;`  
+          `skos:prefLabel "mammals"@en;`  
+          `skos:broader ex:animals.`  
+
+      Other properties used to denote hierarchical relationships like `skos:narrower`, `skos:broaderTransitive`, and `skos:narrowerTranstive`, are ignored.    
 
    <a name="skosmetrics"/>
 
-   * ### Metrics data for SKOS vocabularies
+   * ### Metrics data for SKOS vocabularies  
+
+     EcoPortal uses the [OWL API](https://owlcs.github.io/owlapi/) for parsing all ontology and vocabulary submissions, as well as for the calculation of metrics data. The [OWL API](https://owlcs.github.io/owlapi/) treats **SKOS vocabularies** as **RDF** files containing classes and instances. According to the **SKOS** Reference, concepts are instances of `owl:Class`, and thus are counted as instances (a.k.a. "individuals").
+
+     When viewing metrics tables in the BioPortal user interface, the value for the "**NUMBER OF INDIVIDUALS**" corresponds to the number of concepts in any given **SKOS vocabulary**.
+
+     ![metrics_Fish_Traits_thesaurus in EcoPortal](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/metrics_Fish_Traits_thesaurus.png)
 
    <a name="skosxl"/>
 
-   * ### SKOS-XL
+   * ### SKOS-XL  
+     Currently EcoPortal offers no support for the **[SKOS eXtension for Labels (SKOS-XL)](https://www.w3.org/TR/skos-reference/#xl)**. A suggested workaround for **SKOS vocabularies** that make use of **SKOS-XL**, is to dump the value of labels (i.e., `skosxl:literalForm` of `skosxl:*Label instances`) into the corresponding `skos:*Label` property.
+   
 
    <a name="skosmapping"/>
 
