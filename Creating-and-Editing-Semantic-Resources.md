@@ -313,9 +313,30 @@ while you should receive a confirmation message.
 
 <a name="supportskosecoportal"/>
 
- * ## Support for SKOS vocabularies in EcoPortal
+- ## Support for SKOS vocabularies in EcoPortal
    EcoPortal is a web-based portal for accessing and sharing semantic resources. The application accepts semantic resource submissions in OWL and OBO format, and SKOS vocabularies that contain particular constructs. This wiki page documents the minimum set of SKOS constructs that must be present in a SKOS vocabulary for EcoPortal to accept and handle the submission properly. Please note that the SKOS constructs described here are handled only for vocabularies that are identified as SKOS when they are submitted to EcooPortal. Vocabularies submitted as OWL or OBO formats are not examined for SKOS constructs.
+
+   <a name="skosconstructs"/>
+
+   * ### Required SKOS constructs
+
+   <a name="skoshierarchy"/>
+
+   * ### Hierarchy in SKOS vocabularies
+
+   <a name="skosmetrics"/>
+
+   * ### Metrics data for SKOS vocabularies
+
+   <a name="skosxl"/>
+
+   * ### SKOS-XL
+
+   <a name="skosmapping"/>
+
+   * ### SKOS mapping properties
+
 
 <a name="examplevalidskos"/>
 
- * ## Example of valid SKOS
+- ## Example of valid SKOS
