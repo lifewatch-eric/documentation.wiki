@@ -398,7 +398,24 @@ while you should receive a confirmation message.
    <a name="exampleheader"/>
 
    * ### Example header  
+     The header shown here defines a few typical namespaces that may be useful.  
+     The last namespace is the one that defines this **SKOS vocabulary**. Ideally, the **IRI** defining the myskosid namespace is the resolvable location of the **SKOS ontology**.  
 
+       > `<?xml version="1.0" encoding="UTF-8"?>`  
+          `<rdf:RDF`  
+          `   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"`    
+          `   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"`  
+          `   xmlns:skos="http://www.w3.org/2004/02/skos/core#"`  
+          `   xmlns:dct="http://purl.org/dc/terms/"`  
+          `   xmlns:myskosid="https://example.org/ontologies/myskosontology/"`  
+          `>`    
+
+<pre><code class="xml">&lt;xml version="1.0" encoding="UTF-8"?&gt;
+    &lt;rdf:RDF
+        &lt;givenName&gt;Emery&lt;/givenName&gt;
+        &lt;surName&gt;Boose&lt;/surName&gt;
+    &gt;
+</code></pre>
 
    <a name="exampledescrption"/>
 
