@@ -392,4 +392,29 @@ while you should receive a confirmation message.
 
 <a name="examplevalidskos"/>
 
-- ## Example of valid SKOS
+- ## Example of valid SKOS  
+  This example provides a simple illustration of the composition of a **SKOS** file that complies with the above constraints.
+
+   <a name="exampleheader"/>
+
+   * ## Example header
+
+   <a name="exampledescrption"/>
+
+   * ## Example semantic resource description
+
+   <a name="exampledefinition"/>
+
+   * ## Example term definitions
+
+   <a name="closingxml"/>
+
+   * ## Closing XML
+
+
+
+
+
+
+>      * [Closing XML](#closingxml)
+   
