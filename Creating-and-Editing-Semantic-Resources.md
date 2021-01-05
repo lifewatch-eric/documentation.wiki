@@ -436,14 +436,36 @@ while you should receive a confirmation message.
      </code></pre>
 
 
-
    <a name="exampledefinition"/>
 
    * ### Example term definitions  
+     This section shows the two concepts and a few typical annotations about those concepts. The first `rdf:Description` line of each group names the concept that is being defined in the indented lines following.
 
+     The `rdf:Type` and `skos:prefLabel` are required annotation content for EcoPortal to work effectively. Other items are optional.
+
+     The `skos:topConceptOf` is not strictly required for EcoPortal SKOS semantic resources, but provides useful contextualization if there is more than one `topConcept`.
+
+     <pre><code class="xml">
+        &lt;rdf:Description rdf:about="https://example.org/ontologies/myskosontology/fragmentid001""&gt;
+          &lt;rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/&gt;
+          &lt;skos:prefLabel xml:lang="en"&gt;First concept&lt;/skos:prefLabel&gt;
+          &lt;skos:definition xml:lang="en"&gt;The very first example provided as part of this semantic resource.&lt;/skos:definition&gt;
+          &lt;skos:topConceptOf rdf:resource="https://example.org/ontologies/myskosontology/"/&gt;
+        &lt;/rdf:Description&gt;
+        &lt;rdf:Description rdf:about="https://example.org/ontologies/myskosontology/fragmentid002""&gt;
+          &lt;rdf:type rdf:resource="http://www.w3.org/2004/02/skos/core#Concept"/&gt;
+          &lt;skos:prefLabel xml:lang="en"&gt;Second concept&lt;/skos:prefLabel&gt;
+          &lt;skos:definition xml:lang="en"&gt;The very first example provided as part of this semantic resource.&lt;/skos:definition&gt;
+          &lt;skos:topConceptOf rdf:resource="https://example.org/ontologies/myskosontology/"/&gt;
+        &lt;/rdf:Description&gt;
+     </code></pre>
 
    <a name="closingxml"/>
 
    * ### Closing XML
+     Needed for a complete, parseable RDF file!
+     <pre><code class="xml">
+        &lt;/rdf:RDF&gt;
+     </code></pre>
 
    
