@@ -42,9 +42,11 @@ Documentation about how to use the EcoPortal REST API to access information is a
        Use the Annotator Web service to identify ontology terms in textual data
 
        - **I have DATACITE abstracts and want to link information in the abstracts to my database of interest.**
-       Use the Annotator Web service. If your database of interest is included in the **NCBO Resource Index** you can search the database(s) for records that contain these terms. See http://www.bioontology.org/wiki/index.php/Resource_Index for more details on the Resource Index web service.
+       Use the Annotator Web service. If your database of interest is included in the **NCBO Resource Index** you can search the database(s) for records that contain these terms. See https://github.com/lifewatch-eric/documentation/wiki/EcoTools#resource-index for more details on the Resource Index web service.
 
        - **I have a web form with text fields I would like to populate with semantic resource terms, e.g. to select relevant terms from EcoPortal semantic resource**.
+       Use the Autocomplete widget. Select the "Get Code" button for the code and instructions on how to add this Javascript to your web form.
+
        - **I would like to add the graph display of my semantic resource on my web site.**
        - **I would like to get all terms from a semantic resource and re-format the data to use in my own system.**
        - **I need to navigate through a semantic resource and traverse the semantic resource hierarchy for my software application, how can I use the Web services to do this?**
