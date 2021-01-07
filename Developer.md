@@ -2,9 +2,8 @@
 
 > [Programming with the EcoPortal API](#ecoportalapi)
 >   - [Using NCBO Technology In Your Project](#Using_NCBO_Technology_In_Your_Project) 
->     * [Semantic resource Web Services](#typesncbowidgets)  
->     * [Annotator Web Service](#typesncbowidgets)  
->     * [Semantic resource](#typesncbowidgets)  
+>     * [Semantic resource Web Services](#semantic-resource-web-services)  
+>     * [Annotator Web Service](#annotator-web-service)  
 >   - [Getting an API key](#apikey)  
 >   - [NCBO Widgets](#ncbowidgets)  
 >     * [Types of NCBO Widgets and use cases](#typesncbowidgets)  
@@ -59,6 +58,16 @@ Documentation about how to use the EcoPortal REST API to access information is a
        - **How can I limit the selection of semantic resources used with the NCBO Annotator to a certain Category or Domain?**
        Use the List all semantic resources and Get Groups/Domains Web service to identify the group/domain of interest
 
+     * ## Semantic resource Web Services
+       All the content that the **NCBO EcoPortal** uses (and more!) is available via REST services. You can use the NCBO REST Services:
+
+          - to access all EcoPortal semantic resources, their different versions, and metadata for those versions
+          - to access information about any semantic resource concept in EcoPortal (its definition, synonyms, and other properties)
+          - to search across all semantic resources in EcoPortal
+          - to get hierarchy information for EcoPortal semantic resources (such as parents, children, or siblings of a class, roots or leaves of a class hierarchy)
+
+     * ## Annotator Web Service
+       A service that identifies mentions of ecological semantic resource concepts in text that users submit. You can use the annotator service to tag automatically any item of interest with terms from UMLS and EcoPortal semantic resources.
 
    <a name="apikey"/>
 
