@@ -48,9 +48,16 @@ Documentation about how to use the EcoPortal REST API to access information is a
        Use the Autocomplete widget. Select the "Get Code" button for the code and instructions on how to add this Javascript to your web form.
 
        - **I would like to add the graph display of my semantic resource on my web site.**
+       Use the Visualization widget for your semantic resource of interest from the widgets page. Select the "Get Code" button for the code and instructions on how to add this Javascript to your web form.
+
        - **I would like to get all terms from a semantic resource and re-format the data to use in my own system.**
+       Use the Get All Terms Web service to get all terms and properties for your ontology of interest.
+
        - **I need to navigate through a semantic resource and traverse the semantic resource hierarchy for my software application, how can I use the Web services to do this?**
+       Use the Get All terms Web service.
+
        - **How can I limit the selection of semantic resources used with the NCBO Annotator to a certain Category or Domain?**
+       Use the List all semantic resources and Get Groups/Domains Web service to identify the group/domain of interest
 
 
    <a name="apikey"/>
