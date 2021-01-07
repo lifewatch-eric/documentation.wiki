@@ -1,8 +1,21 @@
 ***
 
-> - [Programming with the EcoPortal API](#ecoportalapi)  
->   * [Getting an API key](#apikey)  
->   * [NCBO Widgets](#ncbowidgets)  
+> [Programming with the EcoPortal API](#ecoportalapi)  
+>   - [Getting an API key](#apikey)  
+>   - [NCBO Widgets](#ncbowidgets)  
+>     * [Types of NCBO Widgets and use cases](#typesncbowidgets)  
+>     * [How to use NCBO Widgets](#howtousencbowidgets)  
+>       * [Term-selection field on a form](#termselectionfield)  
+>         * [Hidden form elements auto-generated](#hiddenformelements)  
+>         * [Optional attributes](#optionalattributes)  
+>       * [Semantic resource search widget](#semanticresourcesearchwidget)  
+>       * [Semantic resource visualization widget](#semanticresourcevisualizationwidget) 
+>       * [NCBO Semantic resource Tree Widget](#ncbosemanticresourcetreewidget) 
+>         * [Description](#description)
+>         * [Location](#location)   
+>         * [Setup](#setup)
+>         * [Callbacks and Event Triggers](#callbacksandeventtriggers)   
+>         * [Public Methods](#publicmethods)
 
 ***
 
