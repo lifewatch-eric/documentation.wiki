@@ -228,6 +228,25 @@ Documentation about how to use the EcoPortal REST API to access information is a
          <a name="setup"/>
 
          * ### Setup
+           You will need to use jQuery to utilize the Tree Widget. If you aren't using jQuery already, you can add it as follows:  
+           `<script src="//ajax.googleapis.com/ajax/libs/jquery/1.10.2/jquery.min.js"></script>`
+
+           Create a div element to store the tree::  
+           `<div id="tree"></div>`
+
+           Initialize the tree:  
+           `var tree = $("#tree").NCBOTree({apikey: "YOUR_API_KEY",ontology: "FISHTRAITS"});`
+
+           The div you created should now contain a tree showing the roots of the FISHTRAITS semantic resource. Additional setup options:
+             - **autoclose**: Close other branches of the tree when expanding a new one
+             - **treeClass**: Class to identify the tree with
+             - **autocompleteClass**: Class to identify the autocomplete (search) input with
+             - **width**: Set the width of the tree and autocomplete input
+             - **startingClass**: Start with this class selected (and expanded to) in the tree
+             - **startingRoot**: Start with this class as the only root displayed in the tree. This allows you to display a sub-tree or branch of your choosing.
+             - **ncboAPIURL**: Use a different NCBO REST instance (not normally used)
+             - **ncboUIURL**: Use a different NCBO UI instance (not normally used)
+
          
          <a name="callbacksandeventtriggers"/>
 
