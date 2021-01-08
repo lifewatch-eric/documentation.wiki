@@ -163,6 +163,38 @@ Documentation about how to use the EcoPortal REST API to access information is a
        <a name="semanticresourcesearchwidget"/>
 
        * ### Semantic resource search widget
+         To add a search widget to your HTML page that searches a specific ontology, do the following:
+           - Download the [quick_jump.js](http://bioportal.bioontology.org/javascripts/widgets/quick_jump.js) file and put it on your server
+           - Copy the code below and paste it to your HTML page.  
+
+             <pre><code class="xml">
+              &lt;div id="bp_quick_jump"&gt;&lt;/div&gt;
+              &lt;script type="text/javascript"&gt;
+                var BP_ontology_id = "FISHTRAITS";
+              &lt;/div&gt;
+              &lt;script src="quick_jump.js" type="text/javascript" charset="utf-8"&gt;&lt;/script&gt;
+             </code></pre>
+
+           - **Note**: If you would like to use Quick Jump across multiple semantic resources:
+             - You can enter a comma-separated list of semantic resource ids:
+               `var BP_ontology_id = "FISHTRAITS,ENVTHES";`
+             - You cans set the variable to 'all' to search all ontologies in EcoPortal:
+               `var BP_ontology_id = "all";`
+           - In the code that you just pasted, make sure to change the path to the quick_jump.js file to point to the location where you put the file (relative to your HTML file). For example, if you put the **quick_jump.js** file in the same directory as your HTML file, this is the code you would use:
+             
+             <pre><code class="xml">
+              &lt;script type="text/javascript"&gt;
+                var BP_ontology_id = "FISHTRAITS";
+              &lt;/div&gt;
+              &lt;script src="quick_jump.js" type="text/javascript" charset="utf-8"&gt;&lt;/script&gt;
+             </code></pre>
+
+           - To limit the term lookup to a particular branch of a semantic resource, include the following Javascript in your page (replace conceptid with the id for the term which you would like to use as the root of your branch):  
+             `var BP_search_branch = "{class_id}";`
+
+           - To display definitions with the list of terms that are returned, include the following Javascript in your page:  
+             `var BP_include_definitions = true;`
+
 
        <a name="semanticresourcevisualizationwidget"/>
 
