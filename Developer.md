@@ -212,9 +212,31 @@ Documentation about how to use the EcoPortal REST API to access information is a
          <a name="description"/>
 
          * ### Description
+           The Semantic Resource Tree widget is an embeddable Flex application that allows a user to interact with a tree browser for semantic resources. The widget can be configured to display a list of all the ontologies in EcoPortal, allowing the user to select which one to view, or can be setup to view a particular ontology. Additionally, there are several Javascript helper functions for the widget, allowing it to be utilized as a fully functional component in other applications.
          
          <a name="location"/>
 
          * ### Location
+           Add the following files to use the widget:
+             - http://ecoportal.lifewatchitaly.eu/widgets/jquery.ncbo.tree.css
+             - http://ecoportal.lifewatchitaly.eu/widgets/jquery.ncbo.tree-2.0.2.js  
+ 
+           Or the minified versions:    
+             - http://ecoportal.lifewatchitaly.eu/widgets/minified/jquery.ncbo.tree.min.css
+             - http://ecoportal.lifewatchitaly.eu/widgets/minified/jquery.ncbo.tree-2.0.2.min.js
+         
+         <a name="setup"/>
+
+         * ### Setup
+         
+         <a name="callbacksandeventtriggers"/>
+
+         * ### Callbacks and Event Triggers
+         
+         <a name="publicmethods"/>
+
+         * ### Public Methods
+
+
 
 
