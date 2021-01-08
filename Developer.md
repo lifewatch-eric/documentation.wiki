@@ -200,6 +200,7 @@ Documentation about how to use the EcoPortal REST API to access information is a
 
        * ### Semantic resource visualization widget
          To add a widget visualizing your ontology to your HTML page, simple copy the code from the Ontology Widget page for your semantic resource of interest. Here is a sample:
+
          <pre><code class="xml">
                   &lt;iframe src="http://ecoportal.lifewatchitaly.eu/widgets/visualization/?ontology=FISHTRAITS&class=SELECT_CLASS&apikey=YOUR_API_KEY"frameborder="0"&gt;
                   &lt;/iframe&gt;
@@ -251,6 +252,17 @@ Documentation about how to use the EcoPortal REST API to access information is a
          <a name="callbacksandeventtriggers"/>
 
          * ### Callbacks and Event Triggers
+           You can interact programmatically with the tree using JavaScript and jQuery. Callbacks can be passed when setting up the tree:  
+
+           `var tree = $("#tree").NCBOTree({apikey: "YOUR_API_KEY",ontology: "FISHTRAITS", afterSelect: function(event, classId, prefLabel, selectedNode){console.log(classId);}});`
+
+           The following are the available callbacks with their arguments:
+             - beforeExpand, arg: expandedNode
+             - beforeExpand, arg: expandedNode
+             - beforeExpand, arg: expandedNode
+             - beforeExpand, arg: expandedNode
+             - beforeExpand, arg: expandedNode
+             - **ncboUIURL**: Use a different NCBO UI instance (not normally used)
          
          <a name="publicmethods"/>
 
