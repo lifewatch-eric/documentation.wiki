@@ -257,17 +257,39 @@ Documentation about how to use the EcoPortal REST API to access information is a
            `var tree = $("#tree").NCBOTree({apikey: "YOUR_API_KEY",ontology: "FISHTRAITS", afterSelect: function(event, classId, prefLabel, selectedNode){console.log(classId);}});`
 
            The following are the available callbacks with their arguments:
-             - beforeExpand, arg: expandedNode
-             - beforeExpand, arg: expandedNode
-             - beforeExpand, arg: expandedNode
-             - beforeExpand, arg: expandedNode
-             - beforeExpand, arg: expandedNode
-             - **ncboUIURL**: Use a different NCBO UI instance (not normally used)
+             - **beforeExpand**, arg: expandedNode
+             - **afterExpand**, arg: expandedNode
+             - **afterExpandError**, arg: expandedNode
+             - **afterSelect**, arg: classId, prefLabel, selectedNode
+             - **afterJumpToClass**, arg: classId
+
+            You can also listen to these as **jQuery** events:  
+
+            `tree.on("afterSelect", function(event, classId, prefLabel, selectedNode){console.log(classId);}`
+
+           Here are the events with their arguments:
+             - **beforeExpand**, arg: event,expandedNode
+             - **afterExpand**, arg: event,expandedNode
+             - **afterExpandError**, arg: event,expandedNode
+             - **afterSelect**, arg: event,classId, prefLabel, selectedNode
+             - **afterJumpToClass**, arg: event,classId
          
          <a name="publicmethods"/>
 
          * ### Public Methods
+           There are a variety of methods you can call on the object returned when calling **NCBOTree**(). They can be used to get information about the state of the tree or to programmatically interact with it.
 
+           `var tree = $("#tree").data("NCBOTree");`  
+           OR  
+           `var tree = $("#tree")[0].NCBOTree;`  
+           OR  
+           `var tree = document.getElementById("tree").NCBOTree;`  
+
+           Once you have the tree instance, you can call the following methods:
+             - **tree.selectedClass()**: Returns an object that represents the currently-selected class. The object includes attributes for `id`, `prefLabel`, and `URL`. URL is the REST location of the class, and performing and HTTP GET on that URL will provide a `JSON` representation of the class.
+             - **tree.selectClass(classId)**:, Activates the class in the tree with the matching URI (classId). This will only work if the class is already visible.
+             - **tree.jumpToClass(classId)**: Replaces the current tree with a version that is expanded with a path from the root to the given class. This method is triggered when selecting a class from the search field. The provided class will be selected in the tree when the tree returns.
+             - **tree.changeOntology(ontologyAcronym)**: Replaces the current tree with the roots from the given semantic resource.
 
 
 
