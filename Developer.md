@@ -87,4 +87,34 @@ Documentation about how to use the EcoPortal REST API to access information is a
      <a name="typesncbowidgets"/>
 
      * ## Types of NCBO Widgets and use cases
+       - **[Term-selection field on a form](#termselectionfield)**: You can add a text field to your Web form that will let users enter a term from a controlled vocabulary (e.g., terms from a single semantic resource)
+          - **Example use case**: Suppose you are running a tissue microarray database and users upload sample descriptions to your database using a web form. There is usually a field for the user to enter the diagnosis for the tissue sample that she is entering. Usually, this field is a text-box or a drop down menu populated with a list of controlled terms. The free text-box is prone to errors, the drop-down gets too unwieldy with large terminologies. Using the NCBO term-selection widget to have users easily select a term from an ontology or controlled vocabulary (such as the NCI Thesaurus) to fill in the field. For example, when the user starts typing "fish", the term "fish traits" pops up.
+          - **What does the term-selection field get you**:
+              - Look-ahead so that you don't need to type the whole term
+              - Controlled vocabulary provides consistency of the way different users use the term 
+              - When a new version of your controlled vocabulary becomes available in EcoPortal, the widget will automatically use that new version.  
+
+       - **[Semantic resource search widget](#semanticresourcesearchwidget)**: You can add to your Web site a search box that searches a specific EcoPortal ontology. When the user selects the term of interest (with the help of the look-ahead feature), he can jump to the EcoPortal page for the corresponding concept in EcoPortal.
+       - **[Semantic resource visualization widget](#semanticresourcevisualizationwidget)**: You can put a widget on your Web site that visualizes your entire semantic resource of interest, or some part of it, as on the ["Visualize" tab in EcoPortal](http://ecoportal.lifewatchitaly.eu/ontologies/STY/?p=classes&conceptid=http%3A%2F%2Fpurl.bioontology.org%2Fontology%2FSTY%2FT071#visualization).
+       - **[NCBO Ontology Tree Widget](#ncbosemanticresourcetreewidget)**: You can put a widget on your Web site that displays the semantic resource tree, or some part of it, as on the ["Visualize" tab in BioPortal](http://ecoportal.lifewatchitaly.eu/ontologies/STY/?p=classes&conceptid=http%3A%2F%2Fpurl.bioontology.org%2Fontology%2FSTY%2FT071#visualization).
+
+     <a name="howtousencbowidgets"/>
+
+     * ## How to use NCBO Widgets
+       The easiest way to add any NCBO widget to your HTML page or Web form is by following these steps:
+          - Find your ontology of interest in the list of [EcoPortal semantic resources](http://ecoportal.lifewatchitaly.eu/ontologies) (e.g., Fish Traits Thesaurus)
+          - Click on the semantic resource name to get to the page with [Details for that semantic resource](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS) (e.g., the Details for Fish Traits Thesaurus)
+          - On the Semantic resource Details page, go to Semantic resource Widgets tab
+          - Select the widget you want
+          - Click the button below the widgets to get instructions for the specific widget  
+
+       <a name="termselectionfield"/>
+
+       * ### Term-selection field on a form
+         To add a field to your form that lets the user fetch a term from your semantic resource of interest, do the following:
+            - Download the [form_complete.js](http://ecoportal.lifewatchitaly.eu/javascripts/widgets/form_complete.js) file and put it on your server
+            - in the header for the page where you want the form field, include the form_complete.js file
+            - On your form, for the fields where you want to use the term-selection widget, specify the field's class in the following format: `bp_form_complete-{semantic_resource_acronym_list}-{value}`
+
+
 
