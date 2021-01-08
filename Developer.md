@@ -198,7 +198,12 @@ Documentation about how to use the EcoPortal REST API to access information is a
 
        <a name="semanticresourcevisualizationwidget"/>
 
-       * ### Semantic resource visualization widge
+       * ### Semantic resource visualization widget
+         To add a widget visualizing your ontology to your HTML page, simple copy the code from the Ontology Widget page for your semantic resource of interest. Here is a sample:
+         <pre><code class="xml">
+                  &lt;iframe src="http://ecoportal.lifewatchitaly.eu/widgets/visualization/?ontology=FISHTRAITS&class=SELECT_CLASS&apikey=YOUR_API_KEY"frameborder="0"&gt;
+                  &lt;/iframe&gt;
+         </code></pre>
 
        <a name="ncbosemanticresourcetreewidget"/>
 
