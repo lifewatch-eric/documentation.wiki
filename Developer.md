@@ -125,41 +125,59 @@ Documentation about how to use the EcoPortal REST API to access information is a
               - `shortid `:  put the short id of the term, as used in EcoPortal (e.g., [TODO](rename local name));
               - `name ` : put the preferred name of the term (e.g., "Trait");
 
-       <a name="hiddenformelements"/>
+         <a name="hiddenformelements"/>
 
-       * **Hidden form elements auto-generated**
-         In addition to the input element you defined, there are four hidden form elements that are created and then set when a user selects a term from the list. For example, if you create a field with this code:
+         * **Hidden form elements auto-generated**
+           In addition to the input element you defined, there are four hidden form elements that are created and then set when a user selects a term from the list. For example, if you create a field with this code:
 
-         <code class="xml">
-          &lt;input type="text" name="a" class="bp_form_complete-all-uri" size="100"/&gt;
-         </code>
+           <code class="xml">
+            &lt;input type="text" name="a" class="bp_form_complete-all-uri" size="100"/&gt;
+           </code>
 
-         The 'name' attribute is used to create the four following fields (note how the 'a' from the name attribute is appended to the id attribute):
+           The 'name' attribute is used to create the four following fields (note how the 'a' from the name attribute is appended to the id attribute):
 
-         <pre><code class="xml">
-          &lt;input type="hidden" id="a_ecoportal_preferred_name"&gt;
-          &lt;input type="hidden" id="a_ecoportal_concept_id"&gt;
-          &lt;input type="hidden" id="a_ecoportal_ontology_id"&gt;
-          &lt;input type="hidden" id="a_ecoportal_full_id"&gt;
-         </code></pre>
+           <pre><code class="xml">
+            &lt;input type="hidden" id="a_ecoportal_preferred_name"&gt;
+            &lt;input type="hidden" id="a_ecoportal_concept_id"&gt;
+            &lt;input type="hidden" id="a_ecoportal_ontology_id"&gt;
+            &lt;input type="hidden" id="a_ecoportal_full_id"&gt;
+           </code></pre>
 
-       <a name="optionalattributes"/>
+         <a name="optionalattributes"/>
 
-       * **Optional attributes**
-         - **Include term definitions**. Use `data-bp_include_definitions="true"`. This will display definitions with the list of terms that are returned. For example, use this code to display search results for 'heart' terms, with definitions, in the FISHTRAITS Thesaurus. 
-           `<input type="text" name="m" data-bp_include_definitions="true" class="bp_form_complete-FISHTRAITS-name"/>   `
-         - **Limit lookup to terms below a root term**. Use data-bp_search_branch="{class_id}" (replace {class_id} with the class id for the term to use as the branch root). For example, use this code to limit the search for 'FISH' to terms within the 'Fish Trait' branch of the FISHTRAITS Thesaurus.
-           `<input type="text" name="n" data-bp_search_branch="Fish Trait" class="bp_form_complete-FISHTRAITS-name"/>  `
-         - **Object types:**
-           - **Search 'class' and 'property' objects**. Use `data-bp_objecttypes="class,property"`. For example, use this code to search for 'function' among both 'class' and 'property' objects from the "Adverse Event Reporting Ontology".
-             `<input type="text" name="o" data-bp_objecttypes="class,property" class="bp_form_complete-AERO-uri"/>`
-           - **Search only 'property' objects**. Use data-bp_objecttypes="property". For example, use this code to search for 'function' among only 'property' objects from the "Adverse Event Reporting Ontology".
-             `<input type="text" name="p" data-bp_objecttypes="property" class="bp_form_complete-AERO-uri"/>`
-           - **Search 'class' and 'individual' objects**.  Use `data-bp_objecttypes="class,individual"`. For example, use this code to search for 'seizure' among 'class' and 'individual' objects from the "Adverse Event Reporting Ontology".
-             `<input type="text" name="q" data-bp_objecttypes="class,individual" class="bp_form_complete-AERO-uri"/>`
-           - **Only search 'individual' objects**. Use `data-bp_objecttypes="individual"`. For example, use this code to this search for 'seizure' only among 'individual' objects from the "Adverse Event Reporting Ontology".
-              `<input type="text" name="r" data-bp_objecttypes="individual" class="bp_form_complete-AERO-uri"/>`
+         * **Optional attributes**
+           - **Include term definitions**. Use `data-bp_include_definitions="true"`. This will display definitions with the list of terms that are returned. For example, use this code to display search results for 'heart' terms, with definitions, in the FISHTRAITS Thesaurus. 
+             `<input type="text" name="m" data-bp_include_definitions="true" class="bp_form_complete-FISHTRAITS-name"/>   `
+           - **Limit lookup to terms below a root term**. Use data-bp_search_branch="{class_id}" (replace {class_id} with the class id for the term to use as the branch root). For example, use this code to limit the search for 'FISH' to terms within the 'Fish Trait' branch of the FISHTRAITS Thesaurus.
+             `<input type="text" name="n" data-bp_search_branch="Fish Trait" class="bp_form_complete-FISHTRAITS-name"/>  `
+           - **Object types:**
+             - **Search 'class' and 'property' objects**. Use `data-bp_objecttypes="class,property"`. For example, use this code to search for 'function' among both 'class' and 'property' objects from the "Adverse Event Reporting Ontology".
+               `<input type="text" name="o" data-bp_objecttypes="class,property" class="bp_form_complete-AERO-uri"/>`
+             - **Search only 'property' objects**. Use data-bp_objecttypes="property". For example, use this code to search for 'function' among only 'property' objects from the "Adverse Event Reporting Ontology".
+               `<input type="text" name="p" data-bp_objecttypes="property" class="bp_form_complete-AERO-uri"/>`
+             - **Search 'class' and 'individual' objects**.  Use `data-bp_objecttypes="class,individual"`. For example, use this code to search for 'seizure' among 'class' and 'individual' objects from the "Adverse Event Reporting Ontology".
+               `<input type="text" name="q" data-bp_objecttypes="class,individual" class="bp_form_complete-AERO-uri"/>`
+             - **Only search 'individual' objects**. Use `data-bp_objecttypes="individual"`. For example, use this code to this search for 'seizure' only among 'individual' objects from the "Adverse Event Reporting Ontology".
+                `<input type="text" name="r" data-bp_objecttypes="individual" class="bp_form_complete-AERO-uri"/>`
 
+       <a name="semanticresourcesearchwidget"/>
 
+       * ### Semantic resource search widget
+
+       <a name="semanticresourcevisualizationwidget"/>
+
+       * ### Semantic resource visualization widge
+
+       <a name="ncbosemanticresourcetreewidget"/>
+
+       * ### NCBO Semantic resource Tree Widget
+         
+         <a name="description"/>
+
+         * ### Description
+         
+         <a name="location"/>
+
+         * ### Location
 
 
