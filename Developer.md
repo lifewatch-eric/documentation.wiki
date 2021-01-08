@@ -115,6 +115,22 @@ Documentation about how to use the EcoPortal REST API to access information is a
             - Download the [form_complete.js](http://ecoportal.lifewatchitaly.eu/javascripts/widgets/form_complete.js) file and put it on your server
             - in the header for the page where you want the form field, include the form_complete.js file
             - On your form, for the fields where you want to use the term-selection widget, specify the field's class in the following format: `bp_form_complete-{semantic_resource_acronym_list}-{value}`
+              - For example, `bp_form_complete-FISHTRAITS-uri` will use FISH TRAITS Thesaurus (ontology acronym is FISHTRAITS) and will put the term URI in the field after the user selects the term from the pull-down list
+              - **Note**: In addition to single ontology ids, you can use a list:  
+              `bp_form_complete-FISHTRAITS, ENVTHES-uri`
+              - **OR** use 'all' to search across all EcoPortal semantic resource:  
+              `bp_form_complete-all-uri`  
+            - You can use the following parameters to select which value will be placed into the user-visible input field:
+              - `uri` : put the complete URI of the term (e.g., [TODO](rename baseURI));
+              - `shortid `:  put the short id of the term, as used in EcoPortal (e.g., [TODO](rename local name));
+              - `name ` : put the preferred name of the term (e.g., "Trait");
 
+       <a name="hiddenformelements"/>
 
+       * **Hidden form elements auto-generated**
+       In addition to the input element you defined, there are four hidden form elements that are created and then set when a user selects a term from the list. For example, if you create a field with this code:
+
+       <a name="optionalattributes"/>
+
+       * **Optional attributes**
 
