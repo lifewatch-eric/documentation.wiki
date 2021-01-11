@@ -4,6 +4,12 @@ This page describes how to publish Semantic Resources within EcoPortal:
 > - [How to publish?](#how)  
 >   * [Submitting a Semantic Resource](#submitresource)  
 >     * [EcoPortal Metadata](#ecoportalmetadata)  
+>       1. [Requirements](#requirements)  
+>       2. [Architecture](#architecture)  
+>       3. [Customizing metadata](#customizing-metadata)  
+>       4. [Open questions and general notes](#open-questions-and-general-notes)  
+>       5. [
+Implementation Details (of interest to EcoPortal developers only)](#TODO) 
 >   * [Updating existing Semantic Resource](#updateresource)  
 >   * [Updating Metadata for your submission](#updatemetadata)   
 >   * [Update Semantic Resource settings](#updatesettings)
@@ -26,13 +32,29 @@ This page describes how to publish Semantic Resources within EcoPortal:
     - http://ecoportal.lifewatchitaly.eu/ontologies
 
    … and click the "[Submit New Ontology](http://ecoportal.lifewatchitaly.eu/ontologies/new)" button.  
-   In the resulting form, you’ll be asked to fill out some metadata about your semantic resource, e.g., name, acronym, etc. If you do not want the public to see your semantic resource, you can specify it as private, then indicate what accounts should have access to it.
+   In the resulting form, you’ll be asked to fill out some [metadata](#ecoportalmetadata) about your semantic resource, e.g., name, acronym, etc. If you do not want the public to see your semantic resource, you can specify it as private, then indicate what accounts should have access to it.
 
    Once you’ve filled out the form, click the "Create ontology" button. This will create the semantic resource summary page for your semantic resource. Note that so far you are only describing the semantic resource in general terms, not submitting a specific file.
 
   Finally on the summary page, you can click the "Add submission” link. This new submission form is where you’ll be able to specify your semantic resource file, as well as things like the description of this update, the version number, and so on.
 
   Once you have created the semantic resource submission, usually right away you can access its basic information and possibly its classes, if there are not too many of them. More detailed indexing takes place asynchronously, often scheduled at night. All of that should be finished by the next day (Pacific Time); if not, send an email to the support list.
+
+
+  <a name="ecoportalmetadata"/>
+
+  * ## EcoPortal Metadata
+    This document outlines the design of the metadata representation in EcoPortal. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.
+
+    We plan to upload the EcoPortal Metadata semantic resource, which represents all the types of metadata and their features, to EcoPortal.
+
+    1. ### Requirements
+
+    2. ### Architecture
+
+    3. ### Customizing metadata
+
+    4. ### Open questions and general notes
 
 <a name="updateresource"/>
 
