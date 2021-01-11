@@ -3,6 +3,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
 
 > - [How to publish?](#how)  
 >   * [Submitting a Semantic Resource](#submitresource)  
+>     * [EcoPortal Metadata](#ecoportalmetadata)  
 >   * [Updating existing Semantic Resource](#updateresource)  
 >   * [Updating Metadata for your submission](#updatemetadata)   
 >   * [Update Semantic Resource settings](#updatesettings)
