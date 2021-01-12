@@ -177,6 +177,20 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
 
 
     2. ### Architecture
+       We describe the types of metadata that **EcoPortal** has and the representation of this metadata in the **BioPortal Metadata ontology**. This ontology contains classes corresponding to the description of ontology metadata, mappings, reviews, marginal notes, projects, and users. The classes define specific properties for each type of metadata and the links between them.
+
+       The concrete metadata that users contribute to **EcoPortal** is represented in the **BioPortal Metadata Knowledge Base**. This knowledge base does not define any classes, it simply imports the **BioPortal Metadata Ontology**. The knowledge base contains instances of the classes defined in that ontology. When a service or another API call requests metadata information, the implementation queries the **BioPortal Metadata Knowledge Base** for the corresponding instance information.
+
+       We process the **BioPortal Metadata ontology** in exactly the same way as we process all other ontologies in **EcoPortal**: it is represented in the EcoPortal index, users can comment on it and reference it. The **BioPortal Metadata Knowledge Base** is also an **OWL ontology**, but it has a special status and EcoPortal user interface does not directly display it in EcoPortal. Instead, it queries it whenever it needs to access any metadata
+
+       The **BioPortal Metadata Ontology** imports three other OWL ontologies:
+
+       1. The **Ontology Metadata Vocabulary (OMV)** describes most of the metadata for ontologies themselves (e.g., domain, author, version number, ontology language, etc.)
+       2. The **Protégé Changes ontology** provides the definitions for generic annotations (the Annotation class) and ontology components that they annotate.
+       3. The **Mappings ontology** provides vocabulary for describing one-to-one mappings between concepts and corresponding metadata
+
+       The **BioPortal Metadata ontology**, by importing these three ontologies, can use all the classes and definitions from there and extend these definitions. The specific metadata is represented as instances of corresponding classes.
+
 
     3. ### Customizing metadata
 
