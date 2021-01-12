@@ -145,7 +145,7 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
                - Given a tab-delimited file with mappings (source semantic resource id, source concept id, target semantic resource id, target concept id, mapping type) + provenance data, create the mappings
              - **search mappings**:
                - find mappings by specific author and/or algorithm
-               - grouped by ontology
+               - grouped by semantic resource
                - essentially a query to restrict mappings by any piece of metadata about them
              - possibly additional aggregated data that is required to present the tag cloud on the semantic resource metadata page
 
@@ -156,9 +156,24 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
            - create a new mapping and attach it to the current version of the concept
 
          * **Views**
+           - each view is itself an ontology and can have metadata, be explorable, etc.
+           - a view is defined on a specific version of an ontology
+           - there is a notion of a "virtual view" (cf. "virtual semantic resource"): for example, a view of Liver-related concepts in FMA created for a particular purpose
+             - each virtual view will have at least one version but can have several
+             - a virtual view has some metadata attached to it (name, contact, etc.)
+             - each version of the view also has its own metadata (inherited from semantic resource metadata, but with additional fields)
+           - we must be able to represent views on views
+           - we must be able to represent views that include more than one semantic resource
+
          * **Projects**
-
-
+           - get a list of projects
+           - for each project, get the property-value pairs:
+             - **name**
+             - **description**
+             - **people**
+             - **institution**
+             - **homepage**
+           - project-specific page
 
 
     2. ### Architecture
