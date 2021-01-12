@@ -53,7 +53,7 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
          - the **functional requirements** are the set of calls from the user-interface (and web services) that metadata must support;
          - the **architectural requirements** address the structure and evolution of metadata.  
 
-       **Functional requirements** include support for all the current functionality for the metadata use in EcooPortal and the future use that we are envisioning in various scenarios and use cases. Specific details on functional requirements are outlined here. The following are the architectural requirements:
+       **Functional requirements** include support for all the current functionality for the metadata use in EcoPortal and the future use that we are envisioning in various scenarios and use cases. Specific details on functional requirements are outlined here. The following are the architectural requirements:
         
          - Represent metadata as semantic resource instances
          - Download metadata (and its various subsets) in RDF
@@ -86,6 +86,30 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
              - **author**
              - **uploaded on**
              - **url**
+
+         * **Semantic resources metadata**
+           - display property-value pairs for the core metadata properties
+           - get a list of all views for the semantic resource
+             - for each view, get the summary properties, such as description, version number, status, url
+           - get a list of all versions for the semantic resource
+             - for each version, get the summary properties, such as description, version number, status, url
+
+         * **Submitting a new version of an semantic resources**
+           - get a list of core properties and their ranges (the range determines the UI widget) in order
+           - create a new metadata instance describing this semantic resource version and set property values
+
+         * **Submitting a new ontology**
+         * **Accessing the metrics of an semantic resources version**
+         * **Search**
+         * **Recent items**
+         * **Reviews**
+         * **Notes**
+         * **Proposals**
+         * **All mappings**
+         * **Mappings for a concept**
+         * **Views**
+         * **Projects**
+
 
 
 
