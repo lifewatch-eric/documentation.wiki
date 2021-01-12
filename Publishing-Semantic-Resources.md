@@ -49,6 +49,45 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
     We plan to upload the EcoPortal Metadata semantic resource, which represents all the types of metadata and their features, to EcoPortal.
 
     1. ### Requirements
+       We discuss two types of requirements for handling metadata in EcoPortal:
+         - the **functional requirements** are the set of calls from the user-interface (and web services) that metadata must support;
+         - the **architectural requirements** address the structure and evolution of metadata.  
+
+       **Functional requirements** include support for all the current functionality for the metadata use in EcooPortal and the future use that we are envisioning in various scenarios and use cases. Specific details on functional requirements are outlined here. The following are the architectural requirements:
+        
+         - Represent metadata as semantic resource instances
+         - Download metadata (and its various subsets) in RDF
+         - Be able to update the metadata semantic resources “on the fly”
+         - Incremental updates, such as adding new properties, should be a simple “swap” of the metadata schema (the metadata semantic resource), without having to change any of the instances
+         - Be flexible about which properties show up on the semantic resource metadata page and on the columns in the table on the “**Browse**” page (The metadata semantic resource itself will define the set of these metadata features. Thus, other groups that wish to install EcoPortal locally will need to customize only the metadata semantic resource in order to custom-tailor their installations.)
+
+       * ### Types of metadata in EcoPortal
+         We represent the following types of metadata in EcoPortal:
+           1. **Semantic resource metadata** (e.g., the ontology domain and coverage, provenance information, version information, additional references);
+           2. **Semantic resource metrics** (mostly computable metrics such as the number of classes, etc.)
+           3. **Mappings** between concepts in different Semantic resources;
+           4. **Marginal notes** on concepts and mappings in the Semantic resources containing users’ comments, questions, and discussions;
+           5. **Projects** that use Semantic resources in EcoPortal
+           6. EcoPortal **Users**
+
+       * ### Glossary
+         - **Virtual semantic resources**: the list of semantic resources in the repository, with one entry per each “logical” semantic resource. Basically, the list that appears on the “**Browse**” page in EcoPortal.
+         - **Core metadata properties**: metadata properties that appear on the "Semantic resources metadata” page. Not all properties associated with the semantic resource will generally appear there, as there are many minor ones that we don’t always want to display. 
+         - **Summary metadata properties**: metadata properties that appear in the columns of the table on the “Browse” page and in the columns for versions and views on the metadata page for each semantic resources.
+
+       * ### Functional Requirements
+         Metadata drives much of the EcoPortal user interface, with the exception of the display of the semantic resources themselves. The list below is not exhaustive and we expect it to grow. However, it does cover major categories of requirements and some details on each. In the section on Implementation Details, we provide details on the implementation for all these calls.
+
+         * **Browse semantic resources**
+           - get all virtual semantic resources
+           - for each virtual semantic resources, get the summary properties to fill in the rest of the table:
+             - **name**
+             - **version**
+             - **author**
+             - **uploaded on**
+             - **url**
+
+
 
     2. ### Architecture
 
