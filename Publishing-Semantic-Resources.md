@@ -142,14 +142,19 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
              - remove all mappings for a semantic resource (or all mappings between two semantic resources) -- to enable update of mappings when semantic resource evolves
                - optional parameter: restricted to mappings created by a specific user and/or algorithm
              - **process bulk mappings**:
-               - Given a tab-delimited file with mappings (source ontology id, source concept id, target ontology id, target concept id, mapping type) + provenance data, create the mappings
+               - Given a tab-delimited file with mappings (source semantic resource id, source concept id, target semantic resource id, target concept id, mapping type) + provenance data, create the mappings
              - **search mappings**:
                - find mappings by specific author and/or algorithm
                - grouped by ontology
                - essentially a query to restrict mappings by any piece of metadata about them
-             - possibly additional aggregated data that is required to present the tag cloud on the ontology metadata page
+             - possibly additional aggregated data that is required to present the tag cloud on the semantic resource metadata page
 
          * **Mappings for a concept**
+           - for each concept, given its URL (real or virtual?), get all mappings associated with this concept:
+             - mappings attached directly to the current version of this concept
+             - mappings attached to earlier versions
+           - create a new mapping and attach it to the current version of the concept
+
          * **Views**
          * **Projects**
 
