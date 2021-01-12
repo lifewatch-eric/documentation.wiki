@@ -98,8 +98,11 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
            - get a list of core properties and their ranges (the range determines the UI widget) in order
            - create a new metadata instance describing this semantic resource version and set property values
 
-         * **Submitting a new ontology**
-         * **Accessing the metrics of an semantic resources version**
+         * **Accessing the metrics of a semantic resources version**
+           - get all available metrics for a specific semantic resource version
+           - the metrics should be computed when the semantic resource is loaded into BioPortal
+           - Specific metrics are described on the [Semantic resource Metrics](#TODO) page
+
          * **Search**
          * **Recent items**
          * **Reviews**
