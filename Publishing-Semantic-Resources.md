@@ -101,14 +101,54 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
          * **Accessing the metrics of a semantic resources version**
            - get all available metrics for a specific semantic resource version
            - the metrics should be computed when the semantic resource is loaded into BioPortal
-           - Specific metrics are described on the [Semantic resource Metrics](#TODO) page
+           - Specific metrics are described on the [Semantic resource Metrics](#TODOinEcoTools-SottosezioneBrowse) page
 
          * **Search**
+           Get a list of virtual semantic resources to provide filters for search
+
          * **Recent items**
-         * **Reviews**
+           - provide the list of recent semantic resource uploads
+           - provide the list of recent marginal notes, mappings, projects
+
          * **Notes**
+           - for each concept, given its URL (real or virtual?), get all marginal notes associated with this concept:
+             - marginal notes attached directly to the current version of this concept
+             - marginal notes attached to earlier versions
+           - the number of marginal notes for a semantic resource over a period of time?
+           - the marginal notes created by a particular user
+           - the marginal notes of a particular type (e.g., new term proposals)
+           - any combination of the above (e.g., new term proposals from a user X)
+           - Create a marginal note and associate it with a version of a concept
+
          * **Proposals**
+           Proposals are a special kind of notes. Through proposals, the members of the community communicate with semantic resource developers, making suggestions for changes. The community here can be the ecological-semantic resource community at large, the users of the ontology, or a distributed community of semantic resource developers who use the notes capability to reach consensus.
+
+           The main type of the proposal in the Ecoportal context is the proposal to add a new term. Annotators often need new terms and the notes can serve as an issue tracker, of sorts. The new term proposal is usually attached to the class in the hierarchy that would become its superclass (as in "Add a new term here". When creating a proposals users must be able to:
+
+             - get an id for the new term right away so that they can use this id in their annotations.
+             - specify some information for the new term, such as:
+               - **preferred name**
+               - **synonyms**
+               - **definition**
+               - **superclass** for the new term (by default, the class to which the proposal is attached)
+               - **contact information** (for contact during the curation process)
+               - **comment**
+
          * **All mappings**
+           Each of the service should return both the full id and the short id of the mapped concepts and we should probably provide the lookup capability by both types of ids (but definitely by the full id):
+
+             - for each virtual semantic resource, get the number of mappings to and from that semantic resource
+             - for each semantic resource, get all the mappings (grouped by target semantic resource)
+             - remove all mappings for a semantic resource (or all mappings between two semantic resources) -- to enable update of mappings when semantic resource evolves
+               - optional parameter: restricted to mappings created by a specific user and/or algorithm
+             - **process bulk mappings**:
+               - Given a tab-delimited file with mappings (source ontology id, source concept id, target ontology id, target concept id, mapping type) + provenance data, create the mappings
+             - **search mappings**:
+               - find mappings by specific author and/or algorithm
+               - grouped by ontology
+               - essentially a query to restrict mappings by any piece of metadata about them
+             - possibly additional aggregated data that is required to present the tag cloud on the ontology metadata page
+
          * **Mappings for a concept**
          * **Views**
          * **Projects**
