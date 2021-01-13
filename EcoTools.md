@@ -309,8 +309,8 @@ Semantic resource nodes are displayed as two circles, with the inner circle repr
       * ## Accessing metrics
         EcoPortal users will be able to access semantic resource metrics in two ways:
 
-          - through the EcoPortal user interface, as part of the Ontology Details tab 
-          - through a dedicated **REST** service that returns a `MetricsBean`
+          - through the EcoPortal user interface, as part of the [Semantic resource Details tab](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS) 
+          - through a dedicated **REST** service that returns a **JSON**
 
       * ## REST service access
         Applications can use the following **REST** service to access metrics information for a specific semantic resource version.  
@@ -350,6 +350,10 @@ Semantic resource nodes are displayed as two circles, with the inner circle repr
          }
         }
         ```
+
+        If a given semantic resource has more than 200 classes identified for any single metric, then that metric will provide a parsable error message in place of the class list. Two statuses are available:
+          - **limitpassed**: signifies that the 200 class limit was reached and passed, presents this error followed by the total number of classes in the semantic resource that matches this metric.
+          - **alltriggered**: Every class in the semantic resource matched this metric. 
      
 <a name="search"/>
 
