@@ -352,6 +352,12 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
 
            The 
 
+           * **The class changes:Annotation**  
+             Instances
+
+           * **The class changes:Annotation**  
+             Instances
+
          * **Representing Metrics**  
 
            The 
