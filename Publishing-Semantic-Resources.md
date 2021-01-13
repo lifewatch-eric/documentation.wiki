@@ -216,80 +216,118 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
            * **Full list of properties for instances of OMV:Ontology**  
              Here is the full list of properties for instances of the class `OMV:Ontology`. It includes the properties that are added in the **BioPortal metadata ontology**, in addition to the ones that were inherited from OMV.
 
-               - designedForOntologyTask: a textual description of the task for which the semantic resource was designed
-               - endorsedBy: organizations that endorsed the semantic resource (e.g., caBIG, OBO Foundry, WHO, etc.)
-               - hasContributor: names of contributors to the semantic resource
-               - hasCreator: the creator of the semantic resource
-               - hasDomain: a category that describes the semantic resource, from a pre-defined list of categories (e.g., Anatomy, names of specific organisms, Diseases, etc.)
-               - hasFormalityLevel: is it a taxonomy, a formal ontology, etc.
-               - hasLicense: license under which the semantic resource is distributed
-               - hasOntologyLanguage: the language in which the semantic resource was developed
-               - usedOntologyEngineeringTool: the tool that was used to develop the semantic resource
-               - currentVersion: version number
-               - URI: the URI of the semantic resource
-               - acronym: the semantic resource acronym
-               - creationDate, modificationDate
-               - description: description of the semantic resource
-               - keyClasses: the list of key classes in the semantic resource
-               - keywords: the list of keywords describing the semantic resource
-               - name: name of the semantic resource
-               - status: alpha, pre-production. production, etc.
-               - hasContactEmail, hasContactEmail: contact information for the semantic resource authors (can be a mailing list)
-               - urlPublications: a link to the list of publications about the semantic resource
-               - urlHomepage: the homepage for the semantic resource (different from URI; this is a page intended for humans_
-               - synonymProperty: which property holds the synonyms for class names (default: [`skos:altLabel`](https://www.w3.org/2004/02/skos/core#altLabel))
-               - preferredNameProperty: which property holds the preferred names for classes (default: [`rdfs:label`](https://www.w3.org/2000/01/rdf-schema#label))
-               - documentationProperty: which property holds the class definitions (default: [`skos:definition`](https://www.w3.org/2004/02/skos/core#definition))
-               - authorProperty: which property holds the author of a class (default: [`dc:creator`](http://purl.org/dc/elements/1.1/creator))
+               - `designedForOntologyTask`: a textual description of the task for which the semantic resource was designed
+               - `endorsedBy`: organizations that endorsed the semantic resource (e.g., caBIG, OBO Foundry, WHO, etc.)
+               - `hasContributor`: names of contributors to the semantic resource
+               - `hasCreator`: the creator of the semantic resource
+               - `hasDomain`: a category that describes the semantic resource, from a pre-defined list of categories (e.g., Anatomy, names of specific organisms, Diseases, etc.)
+               - `hasFormalityLevel`: is it a taxonomy, a formal ontology, etc.
+               - `hasLicense`: license under which the semantic resource is distributed
+               - `hasOntologyLanguage`: the language in which the semantic resource was developed
+               - `usedOntologyEngineeringTool`: the tool that was used to develop the semantic resource
+               - `currentVersion`: version number
+               - `URI`: the URI of the semantic resource
+               - `acronym`: the semantic resource acronym
+               - `creationDate`, modificationDate
+               - `description`: description of the semantic resource
+               - `keyClasses`: the list of key classes in the semantic resource
+               - `keywords`: the list of keywords describing the semantic resource
+               - `name`: name of the semantic resource
+               - `status`: alpha, pre-production. production, etc.
+               - `hasContactEmail`, hasContactEmail: contact information for the semantic resource authors (can be a mailing list)
+               - `urlPublications`: a link to the list of publications about the semantic resource
+               - `urlHomepage`: the homepage for the semantic resource (different from URI; this is a page intended for humans_
+               - `synonymProperty`: which property holds the synonyms for class names (default: [`skos:altLabel`](https://www.w3.org/2004/02/skos/core#altLabel))
+               - `preferredNameProperty`: which property holds the preferred names for classes (default: [`rdfs:label`](https://www.w3.org/2000/01/rdf-schema#label))
+               - `documentationProperty`: which property holds the class definitions (default: [`skos:definition`](https://www.w3.org/2004/02/skos/core#definition))
+               - `authorProperty`: which property holds the author of a class (default: [`dc:creator`](http://purl.org/dc/elements/1.1/creator))
 
              Administration and maintenance in EcoPortal; database information for finding the semantic resource in EcoPortal. These properties are specific to the EcoPortal implementation:
 
-               - administeredBy: the EcoPortal user who administers the semantic resource
-               - codingScheme: used for UMLS terminologies
-               - fileNames: the name of the file for downloading the semantic resource
-               - filePath: the location of the file for downloading the semantic resource
-               - isFoundry: is the semantic resource pulled from the OBO Foundry site?
-               - oboFoundryID: the id of the semantic resource on the OBO Foundry site (used for OBO Pull)
-               - isManual: is semantic resource uploaded directly to EcoPortal or pulled from a different repository (such as OBO Foundry)
-               - isRemote: is the semantic resource uploaded to EcoPortal or did the authors provide only metadata, but not the semantic resource itself
-               - uploadDate: the date when the semantic resource was uploaded to EcoPortal
+               - `administeredBy`: the EcoPortal user who administers the semantic resource
+               - `codingScheme`: used for UMLS terminologies
+               - `fileNames`: the name of the file for downloading the semantic resource
+               - `filePath`: the location of the file for downloading the semantic resource
+               - `isFoundry`: is the semantic resource pulled from the OBO Foundry site?
+               - `oboFoundryID`: the id of the semantic resource on the OBO Foundry site (used for OBO Pull)
+               - `isManual`: is semantic resource uploaded directly to EcoPortal or pulled from a different repository (such as OBO Foundry)
+               - `isRemote`: is the semantic resource uploaded to EcoPortal or did the authors provide only metadata, but not the semantic resource itself
+               - `uploadDate`: the date when the semantic resource was uploaded to EcoPortal
 
              Properties for handling semantic resource versioning:  
 
-               - hasPriorVersion: a pointer to the earlier version of the semantic resource
-               - isVersionOfVirtualOntology: a pointer to the "virtual semantic resource" instance -- the container for all versions of the same semantic resource
-               - id: EcoPortal internal version number
+               - `hasPriorVersion`: a pointer to the earlier version of the semantic resource
+               - `isVersionOfVirtualOntology`: a pointer to the "virtual semantic resource" instance -- the container for all versions of the same semantic resource
+               - `id`: EcoPortal internal version number
 
            * **The class VirtualOntology**  
 
              A class **VirtualOntology** collects the information about each virtual semantic resource in the repository, all its versions and views. There is one instance of the **VirtualOntology** class for each virtual semantic resource in EcoPortal. Each such instance has the following properties:
 
-               - currentVersion (range: `OMV:Ontology`) is a pointer to the metadata describing the current version of the semantic resource;
-               - ontologyName (range: `String`) provides a name for the semantic resource (e.g., “FISHTRAITS Thesaurus"); we don’t technically have to have it as we can get it from the current version, but it may be useful to have it here for convenience (but need to remember to update it)
-               - virtualURI (range: `URI`) provide a virtual URI for this semantic resource; it could also be an semantic resource ID, as used in EcoPortal now
-               - hasView (range `OMV:Ontology`) provides a collection of instances of the `OMV:Ontology` class corresponding to the views of this virtual ontology
-               - hasVersion (range `OMV:Ontology`) provides a collection of instances of the `OMV:Ontology` class corresponding to the versions of this virtual semantic resource
+               - `currentVersion` (range: `OMV:Ontology`) is a pointer to the metadata describing the current version of the semantic resource;
+               - `ontologyName` (range: `String`) provides a name for the semantic resource (e.g., “FISHTRAITS Thesaurus"); we don’t technically have to have it as we can get it from the current version, but it may be useful to have it here for convenience (but need to remember to update it)
+               - `virtualURI` (range: `URI`) provide a virtual URI for this semantic resource; it could also be an semantic resource ID, as used in EcoPortal now
+               - `hasView` (range `OMV:Ontology`) provides a collection of instances of the `OMV:Ontology` class corresponding to the views of this virtual ontology
+               - `hasVersion` (range `OMV:Ontology`) provides a collection of instances of the `OMV:Ontology` class corresponding to the versions of this virtual semantic resource
 
            * **The class Project**  
 
              A class **Project** contains the information about each project. This information is represented as instances of the Project class. Each project has the following properties:
 
-               - projectName (range: `String`)
-               - description (range: `String`)
-               - institution (range: `String`)
-               - homepage (range: `URL`)
-               - administrator (range: `User`)
-               - hasContactInformation (range: `String`)
-               - usesOntologies (range: `VirtualOntology`)
+               - `projectName` (range: `String`)
+               - `description` (range: `String`)
+               - `institution` (range: `String`)
+               - `homepage` (range: `URL`)
+               - `administrator` (range: `User`)
+               - `hasContactInformation` (range: `String`)
+               - `usesOntologies` (range: `VirtualOntology`)
 
            * **The class BioPortalUser**  
 
              A class **BioPortalUser** extends the class `OMV:Person` and `foaf:Person`. In addition, each user has the following properties:
 
-               - userName (range: `String`)
-               - createdReviews (range: `Review`)
-               - createdMarginalNotes (range: `changes:Annotation`)
-               - createdMappings (range: `mappings:Mapping`)
+               - `userName` (range: `String`)
+               - `createdReviews` (range: `Review`)
+               - `createdMarginalNotes` (range: `changes:Annotation`)
+               - `createdMappings` (range: `mappings:Mapping`)
+
+         * **Representing marginal notes**  
+
+           **Marginal notes and ontology reviews** instances contain the content of the notes and reviews, their types, and the provenance information for them. **The Protégé Changes ontology** provides several key classes for representing semantic resource components and annotations and we extend these classes with several classes and properties relevant to EcoPortal. The classes and properties below describe annotations:
+
+           * **The class changes:AnnotatableThing**  
+             The class `changes:AnnotatableThing` represents anything that can be annotated, including ontology components, ontologies themselves, mappings, other annotations, etc. This class has the following key property:
+
+               - `changes:associatedAnnotations` (range: `changes:Annotation`) links to all annotations that are associates with this object
+
+               The subclasses of changes:AnnotatableThing:
+
+               - `changes:OntologyComponent` (represents classes and properties; we will use this class to encapsulate how we address individual classes and properties)
+               - the class `Ontology` added in the **BioPortal Metadata ontology** to represent semantic resource as a whole as a target of a review
+               - `changes:Annotation`, includes marginal notes and reviews.
+
+
+           * **The class changes:Annotation**  
+             Ci
+
+
+           * **The class changes:Proposal**  
+             Ci
+
+
+
+         * **Representing Mappings**  
+
+           The 
+
+         * **Representing Metrics**  
+
+           The 
+
+         * **Representing Views**  
+
+           The 
+
 
 
     3. ### Customizing metadata
