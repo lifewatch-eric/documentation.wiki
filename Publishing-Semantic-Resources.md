@@ -350,17 +350,45 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
 
          * **Representing Mappings**  
 
-           The 
+           The **Mappings ontology** represents different types of mappings and the corresponding metadata. More details on the mapping metadata in a separate document. We define the mapping semantic resource for EcoPortal to represent one-to-one mappings. This ontology has the key classes described below. 
 
-           * **The class changes:Annotation**  
-             Instances
+           * **The class mappings:One_to_one_mapping**  
+             A class `mappings:One_to_one_mapping` represents a mapping between any two concepts (usually, from different semantic resources) It has the following properties (all in the `mappings` namespace:
 
-           * **The class changes:Annotation**  
-             Instances
+               - `source` (range: `URL`)
+               - `target` (range: `URL`)
+               - `relation` (range: `URL`)
+               - `mapping_metadata` (range: `Mapping_Metadata`)
+
+               In practice, for each source and target, we will have a property for:
+
+               - virtual ontology id
+               - ontology version id
+               - full concept id
+
+               **Note:** Currently mappings are stored using the short id for the concept. We will need to replace the short ids with full ids when we store the mappings in the back end.
+
+           * **The class mappings:Mapping_Metadata**  
+             A class `mappings:Mapping_Metadata` represents the metadata about each mapping:
+
+               - `applicationContext` (range: `String`)
+               - `mappingSource` (range: `mappingSource`, a class with three subclasses algorithm, organization and application)
+                 - `algorithm` name, url, algorithm
+                 - `organization` name, url, contact info
+                 - `application` name, url, contact info
+               - `mappingType` (range: automatic or manual)
+               - `comment` (range: `String`)
+               - `date` (range: `date`)
+               - `dependency` (range: `One_to_one_mapping`)
+               - `externalReferences` (range: `String`)
+               - `submittedBy` (range: undefined)
+               - verified (range: undefined)  
+
+               Note that we change the range for `mappings:source` and `mappings:target` to be `changes:Ontology_Component`. Thus, we will re-use whatever solution we choose to represent targets of annotations. Because one can also add comments to mappings, we add `changes:AnnotatableThing` as another superclass of the class `One_To_One_Mapping`. Thus, One_To_One_Mapping now has `changes:associatedAnnotations` as one of its properties.             
 
          * **Representing Metrics**  
 
-           The 
+           Please refer to the [Semantic resource Metrics](#TODO-ecotools-browse) page for the details of metrics representation in EcoPortal. 
 
          * **Representing Views**  
 
