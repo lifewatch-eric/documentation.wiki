@@ -258,29 +258,51 @@ Semantic resource nodes are displayed as two circles, with the inner circle repr
      Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in **OBO** format). 
 
       * ## Statistical Metrics
-        We calculate the following statistics on each ontology in BioPortal:
+        We calculate the following statistics on each semantic resource in EcoPortal:
 
-       - **number of classes**: the number of named (not anonymous) classes in the semantic resource.
-       - **number of properties**: the number of properties or slots in the semantic resource.
-       - **number of individuals**: the number of individuals in the semantic resource.
-       - **maximum depth**: the maximum depth of the hierarchy tree.
-         - For OWL, RDFS, Protege, and RRF ontologies, we consider only the is-a relationship as a hierarchical relationship
-         - For OBO format ontologies, we consider the following relationships as hierarchical relationships: is-a, has-part, inverse of develops-from
-       - **average number of siblings**: the average number of siblings at one level in the tree.
-       - **maximum number of siblings**: the maximum number of siblings in the semantic resource.
+         - **number of classes**: the number of named (not anonymous) classes in the semantic resource.
+         - **number of properties**: the number of properties or slots in the semantic resource.
+         - **number of individuals**: the number of individuals in the semantic resource.
+         - **maximum depth**: the maximum depth of the hierarchy tree.
+           - For **OWL**, **RDFS**, **Protege**, and **RRF** ontologies, we consider only the `is-a` relationship as a hierarchical relationship
+           - For **OBO** format ontologies, we consider the following relationships as hierarchical relationships: `is-a`, `has-part`, `inverse` of `develops-from`
+         - **average number of siblings**: the average number of siblings at one level in the tree.
+         - **maximum number of siblings**: the maximum number of siblings in the semantic resource.
 
       * ## Quality-Control and Quality-Assurance Metrics
         We calculate the following metrics that may give some indication of the quality of the semantic resource and help semantic resource authors improve the quality. To improve their usefulness, we limit the size of lists for any one of these metrics to 200. Semantic resources with more than 200 classes in a category will still have the total number of classes in that category counted, but no list will be available.
 
-       - **classes with only one subclass**: a list of classes that have only one subclass in the is-a hierarchy. While technically there is no problem in having only one subclass, this situation often indicates that either the hierarchy is under-specified, or the distinction between the class and the subclass is not appropriate.
-       - **classes with more than 25 subclasses**: a list of classes that have more than direct subclasses. A class that has more than 25 subclasses is a candidate for additional distinctions and categorization are needed.
-       - **classes with no definition**: a list of classes that have no value for the definition property. For ontologies in **OBO** and **RRF** formats, the property for definition is part of the language. For **OWL** ontologies, the authors specify this property as part of the ontology metadata (the default is `skos:definition`).
+         - **classes with only one subclass**: a list of classes that have only one subclass in the is-a hierarchy. While technically there is no problem in having only one subclass, this situation often indicates that either the hierarchy is under-specified, or the distinction between the class and the subclass is not appropriate.
+         - **classes with more than 25 subclasses**: a list of classes that have more than direct subclasses. A class that has more than 25 subclasses is a candidate for additional distinctions and categorization are needed.
+         - **classes with no definition**: a list of classes that have no value for the definition property. For ontologies in **OBO** and **RRF** formats, the property for definition is part of the language. For **OWL** ontologies, the authors specify this property as part of the ontology metadata (the default is `skos:definition`).
 
       * ## Metrics computation and semantic resource metadata
-        s
+        When EcoPortal loads and parses a version of a semantic resource, it then starts a process that calculates the metrics and stores the values as part of the metadata about that semantic resource version.  
+        Metric generation relies on the following information being specified in the **BioPortal ontology metadata**:
+          - **For OBO and RRF ontologies**:
+            - property used to specify the authors of a class
+          - **For OWL ontologies:**
+            - property used to specify preferred name (default `rdfs:label`, and if not specified, then `rdf:ID`)
+            - property used to specify synonyms (default `skos:altLabel`)
+            - property used to specify the definition of a class (default `skos:definition`)
+            - property used to specify the author of a class (default `dc:creator`)
 
       * ## Representing metrics 
-        s
+        The metrics in EcoPortal are stored as part of the **BioPortal ontology metadata**. Specifically, each instance of the `OMV:Ontology` class, which describes the metadata about a single semantic resource version, has a number of properties that store the metrics. Some of these properties are imported from the **Ontology Metadata Vocabulary**, OMV (the `omv:` prefix) and the rest are defined locally in the **BioPortal Metadata Ontology** (the metrics: prefix). These properties include:
+
+          - `OMV:numberOfClasses`
+          - `OMV:numberOfProperties`
+          - `OMV:numberOfAxioms`
+          - `OMV:numberOfIndividuals`
+          - `metrics:averageNumberOfSiblings`
+          - `metrics:maximumNumberOfSiblings`
+          - `metrics:classesWithNoDocumentation`
+          - `metrics:maximumDepth`
+          - `metrics:preferredMaximumSubclassLimit`
+          - `metrics:classesWithSingleSubclass`
+          - `metrics:classesWithNoAuthor`
+          - `metrics:classesWithMoreThanXSubclasses`
+          - `metrics:classesWithMoreThanOnePropertyValueForPropertyWithUniqueValue`
 
       * ## Accessing metrics
         s
