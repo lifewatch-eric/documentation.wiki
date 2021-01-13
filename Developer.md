@@ -19,10 +19,6 @@
 >         * [Setup](#setup)
 >         * [Callbacks and Event Triggers](#callbacksandeventtriggers)   
 >         * [Public Methods](#publicmethods)
->   - [EcoPortal Metadata](#ecoportalmetadata)
->     * [Customizing metadata](#customizingmetadata)
->     * [Implementation Details](#implementationdetails)  
-  
 ***
 
 <a name="ecoportalapi"/>
@@ -294,18 +290,3 @@ Documentation about how to use the EcoPortal REST API to access information is a
              - **tree.selectClass(classId)**:, Activates the class in the tree with the matching URI (classId). This will only work if the class is already visible.
              - **tree.jumpToClass(classId)**: Replaces the current tree with a version that is expanded with a path from the root to the given class. This method is triggered when selecting a class from the search field. The provided class will be selected in the tree when the tree returns.
              - **tree.changeOntology(ontologyAcronym)**: Replaces the current tree with the roots from the given semantic resource.
-
-    <a name="ecoportalmetadata"/>
-
-   * # EcoPortal Metadata
-     NCBO widgets are the HTML or Javascript code that you can put on your Web site or Web form to use EcoPortal functionality there. Using NCBO Widgets is just one of the ways in which you can use the NCBO technology directly on your Web site or in your application.
-
-     <a name="customizingmetadata"/>
-
-     * ## Customizing metadata
-       dd
-
-     <a name="implementationdetails"/>
-
-     * ## Implementation Details
-       dd
