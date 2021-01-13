@@ -257,10 +257,6 @@ Semantic resource nodes are displayed as two circles, with the inner circle repr
        - **Quality-control** and **quality-assurance** metrics
      Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in **OBO** format). 
 
-Statistical metrics
-Quality-control and quality-assurance metrics
-Some metrics are meaningful only for ontologies in a specific representation language (e.g., there are no individuals to count in the ontologies in OBO format).
-
       * ## Statistical Metrics
       * ## Quality-Control and Quality-Assurance Metrics
       * ## Metrics computation and semantic resource metadata
