@@ -252,10 +252,12 @@ Semantic resource nodes are displayed as two circles, with the inner circle repr
 
 
    * ## Semantic Resource Metrics in Ecoportal
-     This section describes the metrics that EcoPortal calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the [**BioPortal Ontology Metadata**](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#bioportal-metadata). There are two groups of metrics:
+     This section describes the metrics that EcoPortal calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the [**BioPortal Ontology Metadata**](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#bioportal-metadata). There are two groups of metrics:  
+
        - **Statistical** metrics 
-       - **Quality-control** and **quality-assurance** metrics
-     Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in **OBO** format). 
+       - **Quality-control** and **quality-assurance** metrics  
+     
+       Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in **OBO** format). 
 
       * ## Statistical Metrics
         We calculate the following statistics on each semantic resource in EcoPortal:
@@ -305,10 +307,22 @@ Semantic resource nodes are displayed as two circles, with the inner circle repr
           - `metrics:classesWithMoreThanOnePropertyValueForPropertyWithUniqueValue`
 
       * ## Accessing metrics
-        s
+        EcoPortal users will be able to access semantic resource metrics in two ways:
+
+          - through the EcoPortal user interface, as part of the Ontology Details tab 
+          - through a dedicated **REST** service that returns a `MetricsBean`
 
       * ## REST service access
-        s
+        Applications can use the following **REST** service to access metrics information for a specific semantic resource version.  
+
+          - Example: http://ecoportal.lifewatchitaly.eu:8080/ontologies/FISHTRAITS/metrics?apikey=YourAPIKey  
+   
+        The service returns a **JSON** that contains the version id for the semantic resource and the values for the metrics that have values computed for them:  
+
+        '''
+         json:{}
+
+        '''
      
 <a name="search"/>
 
