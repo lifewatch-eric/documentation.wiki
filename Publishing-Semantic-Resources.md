@@ -3,9 +3,11 @@ This page describes how to publish Semantic Resources within EcoPortal:
 
 > - [How to publish?](#how)  
 >   * [Submitting a Semantic Resource](#submitresource)  
->     * [EcoPortal Metadata](#ecoportalmetadata)  
->       1. [Requirements](#requirements)  
->       2. [Architecture](#architecture)  
+>     * [Metadata](#metadata)  
+>       * [BioPortal Metadata](#bioportalmetadata)  
+>         1. [Requirements](#requirements)  
+>         2. [Architecture](#architecture)  
+>       * [EcoPortal Metadata](#ecoportalmetadata)  
 >   * [Updating existing Semantic Resource](#updateresource)  
 >   * [Updating Metadata for your submission](#updatemetadata)   
 >   * [Update Semantic Resource settings](#updatesettings)
@@ -37,11 +39,15 @@ This page describes how to publish Semantic Resources within EcoPortal:
   Once you have created the semantic resource submission, usually right away you can access its basic information and possibly its classes, if there are not too many of them. More detailed indexing takes place asynchronously, often scheduled at night. All of that should be finished by the next day (Pacific Time); if not, send an email to the support list.
 
 
-  <a name="ecoportalmetadata"/>
+  <a name="metadata"/>
 
-  * ## EcoPortal Metadata
-    This document outlines the design of the metadata representation in EcoPortal. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.
+  * ## Metadata
+    This document outlines the design of the metadata representation in EcoPortal. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.  
+    > Note: The metadata used by EcoPortal are the BioPortal and custom metadata used exclusively by EcoPortal. Below they are divided into two different sub-sections.
 
+  <a name="bioportalmetadata"/>
+
+  * ## BioPortal Metadata
     We plan to upload the **BioPortal Metadata ontology**, which represents all the types of metadata and their features, to EcoPortal.
 
     1. ### Requirements
@@ -426,6 +432,11 @@ This page describes how to publish Semantic Resources within EcoPortal:
                There is also one additional property defined for the class `VirtualView`:
 
                - `isVirtualViewOf` (range: `VirtualOntology`) is a pointer to the "base" semantic resource or semantic resources from which the view is created. Note that we may later decide not to use this property as there may be a situation as the set of "base" semantic resources is different for different versions of the view. If we want to allow for such evolution, then we don't want to store the "base" semantic resource (or semantic resources) at the level of the `VirtualView`. We can always infer this information from the specific versions that we access through the property `hasVersion`.  
+
+  <a name="ecoportalmetadata"/>
+
+  * ## EcoPortal Metadata
+    TODO
 
 <a name="updateresource"/>
 
