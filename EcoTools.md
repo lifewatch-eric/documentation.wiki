@@ -22,6 +22,13 @@
 >       * [Working with node expansions](#worknodeexpansion)
 >     * [Sharing and saving visualizations](#sharesave)  
 >     * [Viewing an overview of the mappings to an semantic resource](#viewmappings)  
+>     * [Semantic resource Metrics in EcoPortal](#semantic-resource-metrics-in-ecoportal)  
+>       * [Statistical Metrics](#statistical-metrics)
+>       * [Quality-Control and Quality-Assurance Metrics](#quality-control-and-quality-assurance-metrics)
+>       * [Metrics computation and semantic resource metadata](#metrics-computation-and-semantic-resource-metadata)
+>       * [Representing metrics](#representing-metrics)
+>       * [Accessing metrics](#accessing-metrics)
+>       * [REST service access](#rest-service-access)
 >   * [Search](#search) 
 >   * [Mappings](#mappings) 
 >     * [Mapping Sources](#mappingsources)  
@@ -243,6 +250,23 @@ To view the Expansion Sets in your visualization, open the **Node Expansions Dis
      You can visualize a summary of semantic resources mapped to a specified semantic resource by clicking the **Mappings** tab from the EcoPortal Home page.
 Semantic resource nodes are displayed as two circles, with the inner circle representing the number of concepts mapped to the central semantic resource, and the outer circle representing the total number of concepts. You can use the slider to control the display of mapped semantic resources based on the total number of mapped nodes. You can hover over a node to display key information about the semantic resource, including the percentage of the semantic resource that is mapped with the specified semantic resource on the Mappings page.
 
+
+   * ## Semantic Resource Metrics in Ecoportal
+     This section describes the metrics that EcoPortal calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the **BioPortal Ontology Metadata**. There are two groups of metrics:
+       - **Statistical** metrics 
+       - **Quality-control** and **quality-assurance** metrics
+     Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in **OBO** format). 
+
+Statistical metrics
+Quality-control and quality-assurance metrics
+Some metrics are meaningful only for ontologies in a specific representation language (e.g., there are no individuals to count in the ontologies in OBO format).
+
+      * ## Statistical Metrics
+      * ## Quality-Control and Quality-Assurance Metrics
+      * ## Metrics computation and semantic resource metadata
+      * ## Representing metrics 
+      * ## Accessing metrics
+      * ## REST service access
      
 
 
