@@ -7,9 +7,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
 >       1. [Requirements](#requirements)  
 >       2. [Architecture](#architecture)  
 >       3. [Customizing metadata](#customizing-metadata)  
->       4. [Open questions and general notes](#open-questions-and-general-notes)  
->       5. [
-Implementation Details (of interest to EcoPortal developers only)](#TODO) 
+>       4. [Implementation Details (of interest to EcoPortal developers only)](#TODO) 
 >   * [Updating existing Semantic Resource](#updateresource)  
 >   * [Updating Metadata for your submission](#updatemetadata)   
 >   * [Update Semantic Resource settings](#updatesettings)
@@ -430,11 +428,6 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
                There is also one additional property defined for the class `VirtualView`:
 
                - `isVirtualViewOf` (range: `VirtualOntology`) is a pointer to the "base" semantic resource or semantic resources from which the view is created. Note that we may later decide not to use this property as there may be a situation as the set of "base" semantic resources is different for different versions of the view. If we want to allow for such evolution, then we don't want to store the "base" semantic resource (or semantic resources) at the level of the `VirtualView`. We can always infer this information from the specific versions that we access through the property `hasVersion`.  
-
-
-    3. ### Customizing metadata
-
-    4. ### Open questions and general notes
 
 <a name="updateresource"/>
 
