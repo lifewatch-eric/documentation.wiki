@@ -258,14 +258,36 @@ Semantic resource nodes are displayed as two circles, with the inner circle repr
      Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in **OBO** format). 
 
       * ## Statistical Metrics
+        We calculate the following statistics on each ontology in BioPortal:
+
+       - **number of classes**: the number of named (not anonymous) classes in the semantic resource.
+       - **number of properties**: the number of properties or slots in the semantic resource.
+       - **number of individuals**: the number of individuals in the semantic resource.
+       - **maximum depth**: the maximum depth of the hierarchy tree.
+         - For OWL, RDFS, Protege, and RRF ontologies, we consider only the is-a relationship as a hierarchical relationship
+         - For OBO format ontologies, we consider the following relationships as hierarchical relationships: is-a, has-part, inverse of develops-from
+       - **average number of siblings**: the average number of siblings at one level in the tree.
+       - **maximum number of siblings**: the maximum number of siblings in the semantic resource.
+
       * ## Quality-Control and Quality-Assurance Metrics
+        We calculate the following metrics that may give some indication of the quality of the semantic resource and help semantic resource authors improve the quality. To improve their usefulness, we limit the size of lists for any one of these metrics to 200. Semantic resources with more than 200 classes in a category will still have the total number of classes in that category counted, but no list will be available.
+
+       - **classes with only one subclass**: a list of classes that have only one subclass in the is-a hierarchy. While technically there is no problem in having only one subclass, this situation often indicates that either the hierarchy is under-specified, or the distinction between the class and the subclass is not appropriate.
+       - **classes with more than 25 subclasses**: a list of classes that have more than direct subclasses. A class that has more than 25 subclasses is a candidate for additional distinctions and categorization are needed.
+       - **classes with no definition**: a list of classes that have no value for the definition property. For ontologies in **OBO** and **RRF** formats, the property for definition is part of the language. For **OWL** ontologies, the authors specify this property as part of the ontology metadata (the default is `skos:definition`).
+
       * ## Metrics computation and semantic resource metadata
+        s
+
       * ## Representing metrics 
+        s
+
       * ## Accessing metrics
+        s
+
       * ## REST service access
+        s
      
-
-
 <a name="search"/>
 
 * ## Search
