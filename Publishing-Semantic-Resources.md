@@ -254,10 +254,42 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
                - isRemote: is the semantic resource uploaded to EcoPortal or did the authors provide only metadata, but not the semantic resource itself
                - uploadDate: the date when the semantic resource was uploaded to EcoPortal
 
+             Properties for handling semantic resource versioning:  
 
+               - hasPriorVersion: a pointer to the earlier version of the semantic resource
+               - isVersionOfVirtualOntology: a pointer to the "virtual semantic resource" instance -- the container for all versions of the same semantic resource
+               - id: EcoPortal internal version number
 
+           * **The class VirtualOntology**  
 
+             A class **VirtualOntology** collects the information about each virtual semantic resource in the repository, all its versions and views. There is one instance of the **VirtualOntology** class for each virtual semantic resource in EcoPortal. Each such instance has the following properties:
 
+               - currentVersion (range: `OMV:Ontology`) is a pointer to the metadata describing the current version of the semantic resource;
+               - ontologyName (range: `String`) provides a name for the semantic resource (e.g., “FISHTRAITS Thesaurus"); we don’t technically have to have it as we can get it from the current version, but it may be useful to have it here for convenience (but need to remember to update it)
+               - virtualURI (range: `URI`) provide a virtual URI for this semantic resource; it could also be an semantic resource ID, as used in EcoPortal now
+               - hasView (range `OMV:Ontology`) provides a collection of instances of the `OMV:Ontology` class corresponding to the views of this virtual ontology
+               - hasVersion (range `OMV:Ontology`) provides a collection of instances of the `OMV:Ontology` class corresponding to the versions of this virtual semantic resource
+
+           * **The class Project**  
+
+             A class **Project** contains the information about each project. This information is represented as instances of the Project class. Each project has the following properties:
+
+               - projectName (range: `String`)
+               - description (range: `String`)
+               - institution (range: `String`)
+               - homepage (range: `URL`)
+               - administrator (range: `User`)
+               - hasContactInformation (range: `String`)
+               - usesOntologies (range: `VirtualOntology`)
+
+           * **The class BioPortalUser**  
+
+             A class **BioPortalUser** extends the class `OMV:Person` and `foaf:Person`. In addition, each user has the following properties:
+
+               - userName (range: `String`)
+               - createdReviews (range: `Review`)
+               - createdMarginalNotes (range: `changes:Annotation`)
+               - createdMappings (range: `mappings:Mapping`)
 
 
     3. ### Customizing metadata
