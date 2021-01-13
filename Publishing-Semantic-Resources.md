@@ -66,7 +66,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
        * ### Types of metadata in EcoPortal
          We represent the following types of metadata in EcoPortal:
            1. **Semantic resource metadata** (e.g., the ontology domain and coverage, provenance information, version information, additional references);
-           2. **Semantic resource metrics** (mostly computable metrics such as the number of classes, etc.)
+           2. **Semantic resource [metrics](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#semantic-resource-metrics-in-ecoportal)** (mostly computable metrics such as the number of classes, etc.)
            3. **Mappings** between concepts in different Semantic resources;
            4. **Marginal notes** on concepts and mappings in the Semantic resources containing users’ comments, questions, and discussions;
            5. **Projects** that use Semantic resources in EcoPortal
@@ -100,10 +100,10 @@ This page describes how to publish Semantic Resources within EcoPortal:
            - get a list of core properties and their ranges (the range determines the UI widget) in order
            - create a new metadata instance describing this semantic resource version and set property values
 
-         * **Accessing the metrics of a semantic resources version**
+         * **Accessing the [metrics](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#semantic-resource-metrics-in-ecoportal) of a semantic resources version**
            - get all available metrics for a specific semantic resource version
-           - the metrics should be computed when the semantic resource is loaded into BioPortal
-           - Specific metrics are described on the [Semantic resource Metrics](#TODOinEcoTools-SottosezioneBrowse) page
+           - the metrics should be computed when the semantic resource is loaded into EcoPortal
+           - Specific metrics are described on the [Semantic resource Metrics](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#semantic-resource-metrics-in-ecoportal) section
 
          * **Search**
            Get a list of virtual semantic resources to provide filters for search
@@ -390,7 +390,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
 
          * **Representing Metrics**  
 
-           Please refer to the [Semantic resource Metrics](#TODO-ecotools-browse) page for the details of metrics representation in EcoPortal. 
+           Please refer to the [Semantic resource Metrics](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#semantic-resource-metrics-in-ecoportal) page for the details of metrics representation in EcoPortal. 
 
          * **Representing Views**  
 
