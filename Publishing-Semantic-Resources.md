@@ -308,11 +308,43 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
 
 
            * **The class changes:Annotation**  
-             Ci
+             Instances of the class `changes:Annotation` represent reviews and marginal notes, as well as notes on mappings and other reviews. For now, marginal notes will be direct instances of Annotation because we do not distinguish between different types of marginal notes, such as questions or proposals. This class has the following key properties:
 
+               - `changes:annotates`, which is the inverse of the property `changes:associatedAnnotations`. This property has instances of `changes:AnnotatableThing` as its value. Thus, it refers to the exact version of a concept or a semantic resource for which annotation has been created.
+               - `annotatesByVirtualID` contains the virtual id for the semantic resource or the concept that this annotation annotates. We need this property for efficient retrieval so that we can query by the id.
+
+               We will use two subclasses of the class `Annotation`:
+
+               - the class `Review` that represents the reviews of the semantic resources.
+               - the class `Proposal` (and its subclasses) to represent structured proposals
 
            * **The class changes:Proposal**  
-             Ci
+
+             Many of the structured notes in EcoPortal are proposals for semantic resource changes. We represent several types of change proposals:
+
+               - New term proposal (class `changes:NewEntityProposal`): a structured proposal to create a new term in a semantic resource. It contains the following fields:
+                 - Generated ID (property `changes:entityID`): an automatically generated id for the new term that the proposer can use while the semantic resource curators are adding the term to the semantic resource
+                 - Preferred name (property `changes:preferredName`): preferred name (label) for the new term
+                 - Synonyms (property `changes:synonyms`): synonyms for the new term
+                 - Definition (property `changes:definition`): proposed definition for the new term
+                 - Superclass (property `changes:parent`): proposed parents of the new term (the note is usually attached to the proposed parent; so, by default the value for `changes:parent` is the same as the value for `changes:annotates`)
+                 - Comment (property `changes:reasonForChange`): a free-text comment explaining the reason for the proposed change
+               - New hierarchical relationship proposal (class `changes:ChangeHierarchyProposal`): a proposal to change the location of the class in the hierarchy. It contains the following fields:
+                 - Hierarchical relationship (property `changes:relationType`): The hierarchical relationship that needs to be changed (e.g., part-of or subclass-of)
+                 - Old parent (property `changes:oldParents`): the old parent in the hierarchy (the proposal is usually attached to the old parent; so, by default the value for `changes:oldParents` is the same as the value for `changes:annotates`)
+                 - New parent (property `changes:newParent`): where the class should be moved
+                 - Keep the old parent? (property `changes:moveOrCopy`): should the proposed new parent be added to the list of parents (copy) or should the old parent be removed and the class should be moved to the new parent (move)?
+               - Change property value proposal (class `changes:PropertyValueChangeProposal`): change a value for a property or create a new value. Contains the following fields:
+                 - New value (property `changes:newValue`): the new/added value for the property
+                 - Old value (property `changes:oldValue`): the property value the new value will be replacing (if any; if this property is false, then it is a proposal to add a new value, rather than replace an old one).
+               - Retire a concept (class `changes:RetireProposal`): proposal to retire the concept to which it is attached
+               - Split a concept into two concepts (class `changes:SplitProposal`): a proposal to split the concept to which this note is attached into two concepts. The fields are:
+                 - Generated ID (property `changes:entityID`): an automatically generated id for the new term that the proposer can use while the semantic resource curators are adding the term to the semantic resource
+                 - Preferred name (property changes:preferredName): preferred name (label) for the new term
+                 - **Note**: `changes:SplitProposal` will probably be a subclass of `changes:NewEntityProposal`.
+
+               - Merge this concept with another concept (class `changes:MergeProposal`): Merge the selected concept into another concept. The expected side-effect is that the current concept will be retired (Thus, `changes:MergeProposal` may need to be a subclass of `changes:RetireProposal`). The fields are:
+                 - Merge with (property `changes:targetEntity`): what to merge the current entity with.
 
 
 
