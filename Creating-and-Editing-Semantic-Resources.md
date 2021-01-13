@@ -48,8 +48,7 @@ Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem
 
  * ## Introduction
 
-   The OntoPortal Deployer is a [**deployer**](http://semanticturkey.uniroma2.it/doc/sys/deployer.jsf) for [VocBench 3](http://vocbench.uniroma2.it/) that allows for making semantic resource submissions (specifically OWL ontologies or SKOS thesauri) to OntoPortal catalogs, which are based on the software originally
-developed for BioPortal and its [RESTAPI](http://data.bioontology.org/documentation). The semantic resource being targeted shall already exist on the catalog and be already assigned an acronym, which will be used to identify the semantic resource in the configuration of the deployer. In addition to a configuration for generic [BioPortal](https://bioportal.bioontology.org/) catalogs, the deployer provides a dedicated configuration for [EcoPortal](http://ecoportal.lifewatchitaly.eu/) and its new mandatory metadata based on the [Data Cite Metadata Schema](https://doi.org/10.14454/7xq3-zf69).
+   The OntoPortal Deployer is a [**deployer**](http://semanticturkey.uniroma2.it/doc/sys/deployer.jsf) for [VocBench 3](http://vocbench.uniroma2.it/) that allows for making semantic resource submissions (specifically OWL ontologies or SKOS thesauri) to OntoPortal catalogs, which are based on the software originally developed for BioPortal and its [RESTAPI](http://data.bioontology.org/documentation). The semantic resource being targeted shall already exist on the catalog and be already assigned an acronym, which will be used to identify the semantic resource in the configuration of the deployer. In addition to a configuration for generic [BioPortal](https://bioportal.bioontology.org/) catalogs, the deployer provides a dedicated configuration for [EcoPortal](http://ecoportal.lifewatchitaly.eu/) and its new mandatory metadata based on the [Data Cite Metadata Schema](https://doi.org/10.14454/7xq3-zf69).
 The **OntoPortal Deployer** can be used in an **export configuration** whose target is a **triple store**: the **OntoPortal Deployer** directly consumes the RDF data being exported, without requiring that they are serialized beforehand into a byte sequence conforming to some format. Indeed, the serialization occurs internally as part of the implementation of the submission protocol. This makes a OntoPortal catalogs alike a triple store destination that accepts RDF data, differently from other destinations – say an FTP server – that accept, instead, some byte sequence (and thus require a **reformatting exporter** to serialize the RDF data).
 The **OntoPortal Deployer** was added to VocBench in the release 8.0, while the version discussed in this document will make their way in the upcoming 9.0 release.
 
@@ -323,7 +322,7 @@ while you should receive a confirmation message.
 
        > `<http://www.example.com/animals> rdf:type skos:Concept` 
  
-       In **SKOS vocabularies**, EcoPortal only treats the **SKOS** concept assertions as concepts to be displayed. If the vocabulary contains other assertions about other types of concepts, BioPortal will not treat these as concepts in any of its displays or features.
+       In **SKOS vocabularies**, EcoPortal only treats the **SKOS** concept assertions as concepts to be displayed. If the vocabulary contains other assertions about other types of concepts, EcoPortal will not treat these as concepts in any of its displays or features.
 
        See the **W3C**'s **SKOS** System Primer and **SKOS Reference** for concept documentation and examples:
     
@@ -335,7 +334,7 @@ while you should receive a confirmation message.
 
      - **skos:ConceptScheme & skos:hasTopConcept**: For every semantic resource entry in EcoPortal, the application provides a tabbed interface with various views of the semantic resource data, e.g., a "**Classes**" tab with a tree structure to graphically depict the hierarchical collection of semantic resource classes.
 
-       In the case of SKOS vocabularies, BioPortal determines which concepts to display as roots in the concept tree by querying vocabulary content for occurrences of `skos:hasTopConcept` property assertions. Top concepts are the most general concepts contained in **SKOS** concept schemes (an aggregation of one or more **SKOS concepts**).
+       In the case of SKOS vocabularies, EcoPortal determines which concepts to display as roots in the concept tree by querying vocabulary content for occurrences of `skos:hasTopConcept` property assertions. Top concepts are the most general concepts contained in **SKOS** concept schemes (an aggregation of one or more **SKOS concepts**).
 
        The following example, taken from the **SKOS** System Primer, shows how to define a concept scheme and link it to the most general concepts it contains:
 
