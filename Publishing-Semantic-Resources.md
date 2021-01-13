@@ -6,8 +6,6 @@ This page describes how to publish Semantic Resources within EcoPortal:
 >     * [EcoPortal Metadata](#ecoportalmetadata)  
 >       1. [Requirements](#requirements)  
 >       2. [Architecture](#architecture)  
->       3. [Customizing metadata (of interest to EcoPortal developers only)](https://github.com/lifewatch-eric/documentation/wiki/Developer#customizing-metadata)  
->       4. [Implementation Details (of interest to EcoPortal developers only)](https://github.com/lifewatch-eric/documentation/wiki/Developer#implementation-details) 
 >   * [Updating existing Semantic Resource](#updateresource)  
 >   * [Updating Metadata for your submission](#updatemetadata)   
 >   * [Update Semantic Resource settings](#updatesettings)
