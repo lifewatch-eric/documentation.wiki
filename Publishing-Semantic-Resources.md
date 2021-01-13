@@ -46,7 +46,7 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
   * ## EcoPortal Metadata
     This document outlines the design of the metadata representation in EcoPortal. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.
 
-    We plan to upload the EcoPortal Metadata semantic resource, which represents all the types of metadata and their features, to EcoPortal.
+    We plan to upload the **BioPortal Metadata ontology**, which represents all the types of metadata and their features, to EcoPortal.
 
     1. ### Requirements
        We discuss two types of requirements for handling metadata in EcoPortal:
@@ -183,14 +183,36 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
 
        We process the **BioPortal Metadata ontology** in exactly the same way as we process all other ontologies in **EcoPortal**: it is represented in the EcoPortal index, users can comment on it and reference it. The **BioPortal Metadata Knowledge Base** is also an **OWL ontology**, but it has a special status and EcoPortal user interface does not directly display it in EcoPortal. Instead, it queries it whenever it needs to access any metadata
 
-       The **BioPortal Metadata Ontology** imports three other OWL ontologies:
+       The **[BioPortal Metadata Ontology](http://protege.stanford.edu/ontologies/metadata/BioPortalMetadata.owl)** imports three other OWL ontologies:
 
        1. The **Ontology Metadata Vocabulary (OMV)** describes most of the metadata for ontologies themselves (e.g., domain, author, version number, ontology language, etc.)
-       2. The **Protégé Changes ontology** provides the definitions for generic annotations (the Annotation class) and ontology components that they annotate.
-       3. The **Mappings ontology** provides vocabulary for describing one-to-one mappings between concepts and corresponding metadata
+       2. The **[Protégé Changes ontology](http://protege.stanford.edu/ontologies/ChAO/changes.rdfs)** provides the definitions for generic annotations (the `Annotation class`) and ontology components that they annotate.
+       3. The **[Mappings ontology](http://protege.stanford.edu/ontologies/mappings/mappings.rdfs)** provides vocabulary for describing one-to-one mappings between concepts and corresponding metadata
 
        The **BioPortal Metadata ontology**, by importing these three ontologies, can use all the classes and definitions from there and extend these definitions. The specific metadata is represented as instances of corresponding classes.
 
+       * ### Classes and properties in the BioPortal Metadata ontology
+
+         * **Representing ontology metadata and provenance information**  
+
+           The metadata about ontologies themselves is represented mostly using the **OMV** vocabulary (namespace prefix “OMV”). OMV is the ontology developed jointly with the **NeON consortium** and accounts for much of the ontology metadata, including provenance information, static values (number of classes, etc.), licensing information, and so on.
+
+           * **The class OMV:Ontology**  
+
+             The main class in OMV is **OMV:Ontology**. It contains a set of metadata for a particular version of the ontology. Some properties of interest, among others, are:
+               - 
+               - name
+               - acronym
+               - creationDate
+               - description (range: String)
+               - documentation (range: URL)
+               - endorsedBy (range: OMV:Party)
+               - one of the instances to fill in this value is OBOFoundry, an instance of OMV:Organisation
+               - domain
+               - ontologyLanguage
+               - keyClasses
+               - keywords
+               - ...
 
     3. ### Customizing metadata
 
