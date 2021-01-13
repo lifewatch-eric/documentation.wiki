@@ -252,7 +252,7 @@ Semantic resource nodes are displayed as two circles, with the inner circle repr
 
 
    * ## Semantic Resource Metrics in Ecoportal
-     This section describes the metrics that EcoPortal calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the **BioPortal Ontology Metadata**. There are two groups of metrics:
+     This section describes the metrics that EcoPortal calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the [**BioPortal Ontology Metadata**](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#bioportal-metadata). There are two groups of metrics:
        - **Statistical** metrics 
        - **Quality-control** and **quality-assurance** metrics
      Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in **OBO** format). 
