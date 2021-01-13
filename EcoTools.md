@@ -319,10 +319,37 @@ Semantic resource nodes are displayed as two circles, with the inner circle repr
    
         The service returns a **JSON** that contains the version id for the semantic resource and the values for the metrics that have values computed for them:  
 
-        '''
-         json:{}
-
-        '''
+        ```json
+        {
+         "id": "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1/metrics",
+         "classes": 2,
+         "individuals": 220,
+         "created": "2019-05-27T07:00:40-07:00",
+         "properties": 0,
+         "maxDepth": 0,
+         "maxChildCount": 2,
+         "averageChildCount": 2,
+         "classesWithOneChild": 0,
+         "classesWithMoreThan25Children": 0,
+         "classesWithNoDefinition": 2,
+         "submission": [
+                "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1"
+         ],
+        "@id": "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1/metrics",
+        "@type": "http://data.bioontology.org/metadata/Metrics",
+        "links": {
+                "ontology": "http://193.204.79.110:8080/ontologies/FISHTRAITS",
+                "submission": "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1",
+        "@context": {
+                "ontology": "http://data.bioontology.org/metadata/Ontology",
+                "submission": "http://data.bioontology.org/metadata/OntologySubmission"
+          }
+        },
+        "@context": {
+                "@vocab": "http://data.bioontology.org/metadata/"
+         }
+        }
+        ```
      
 <a name="search"/>
 
