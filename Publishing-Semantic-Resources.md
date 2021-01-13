@@ -198,9 +198,7 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
            The metadata about ontologies themselves is represented mostly using the **OMV** vocabulary (namespace prefix “OMV”). OMV is the ontology developed jointly with the **NeON consortium** and accounts for much of the ontology metadata, including provenance information, static values (number of classes, etc.), licensing information, and so on.
 
            * **The class OMV:Ontology**  
-
-             The main class in OMV is **OMV:Ontology**. It contains a set of metadata for a particular version of the ontology. Some properties of interest, among others, are:
-               - 
+             The main class in OMV is **OMV:Ontology**. It contains a set of metadata for a particular version of the ontology. Some properties of interest, among others, are:  
                - name
                - acronym
                - creationDate
@@ -213,6 +211,54 @@ Implementation Details (of interest to EcoPortal developers only)](#TODO)
                - keyClasses
                - keywords
                - ...
+             We also add some instances for ontology engineering tools and methodologies to account for **OBO ontologies** (OBO-Edit tool and the DAG ontology structure) and to include the OBO Foundry, caBIG, and others as endorsing organizations.
+
+           * **Full list of properties for instances of OMV:Ontology**  
+             Here is the full list of properties for instances of the class `OMV:Ontology`. It includes the properties that are added in the **BioPortal metadata ontology**, in addition to the ones that were inherited from OMV.
+
+               - designedForOntologyTask: a textual description of the task for which the semantic resource was designed
+               - endorsedBy: organizations that endorsed the semantic resource (e.g., caBIG, OBO Foundry, WHO, etc.)
+               - hasContributor: names of contributors to the semantic resource
+               - hasCreator: the creator of the semantic resource
+               - hasDomain: a category that describes the semantic resource, from a pre-defined list of categories (e.g., Anatomy, names of specific organisms, Diseases, etc.)
+               - hasFormalityLevel: is it a taxonomy, a formal ontology, etc.
+               - hasLicense: license under which the semantic resource is distributed
+               - hasOntologyLanguage: the language in which the semantic resource was developed
+               - usedOntologyEngineeringTool: the tool that was used to develop the semantic resource
+               - currentVersion: version number
+               - URI: the URI of the semantic resource
+               - acronym: the semantic resource acronym
+               - creationDate, modificationDate
+               - description: description of the semantic resource
+               - keyClasses: the list of key classes in the semantic resource
+               - keywords: the list of keywords describing the semantic resource
+               - name: name of the semantic resource
+               - status: alpha, pre-production. production, etc.
+               - hasContactEmail, hasContactEmail: contact information for the semantic resource authors (can be a mailing list)
+               - urlPublications: a link to the list of publications about the semantic resource
+               - urlHomepage: the homepage for the semantic resource (different from URI; this is a page intended for humans_
+               - synonymProperty: which property holds the synonyms for class names (default: [`skos:altLabel`](https://www.w3.org/2004/02/skos/core#altLabel))
+               - preferredNameProperty: which property holds the preferred names for classes (default: [`rdfs:label`](https://www.w3.org/2000/01/rdf-schema#label))
+               - documentationProperty: which property holds the class definitions (default: [`skos:definition`](https://www.w3.org/2004/02/skos/core#definition))
+               - authorProperty: which property holds the author of a class (default: [`dc:creator`](http://purl.org/dc/elements/1.1/creator))
+
+             Administration and maintenance in EcoPortal; database information for finding the semantic resource in EcoPortal. These properties are specific to the EcoPortal implementation:
+
+               - administeredBy: the EcoPortal user who administers the semantic resource
+               - codingScheme: used for UMLS terminologies
+               - fileNames: the name of the file for downloading the semantic resource
+               - filePath: the location of the file for downloading the semantic resource
+               - isFoundry: is the semantic resource pulled from the OBO Foundry site?
+               - oboFoundryID: the id of the semantic resource on the OBO Foundry site (used for OBO Pull)
+               - isManual: is semantic resource uploaded directly to EcoPortal or pulled from a different repository (such as OBO Foundry)
+               - isRemote: is the semantic resource uploaded to EcoPortal or did the authors provide only metadata, but not the semantic resource itself
+               - uploadDate: the date when the semantic resource was uploaded to EcoPortal
+
+
+
+
+
+
 
     3. ### Customizing metadata
 
