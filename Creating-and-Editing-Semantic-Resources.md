@@ -374,7 +374,7 @@ while you should receive a confirmation message.
 
      EcoPortal uses the [OWL API](https://owlcs.github.io/owlapi/) for parsing all ontology and vocabulary submissions, as well as for the calculation of metrics data. The [OWL API](https://owlcs.github.io/owlapi/) treats **SKOS vocabularies** as **RDF** files containing classes and instances. According to the **SKOS** Reference, concepts are instances of `owl:Class`, and thus are counted as instances (a.k.a. "individuals").
 
-     When viewing metrics tables in the BioPortal user interface, the value for the "**NUMBER OF INDIVIDUALS**" corresponds to the number of concepts in any given **SKOS vocabulary**.
+     When viewing [metrics tables](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#semantic-resource-metrics-in-ecoportal) in the EcoPortal user interface, the value for the "**NUMBER OF INDIVIDUALS**" corresponds to the number of concepts in any given **SKOS vocabulary**.
 
      ![metrics_Fish_Traits_thesaurus in EcoPortal](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/metrics_Fish_Traits_thesaurus.png)
 
