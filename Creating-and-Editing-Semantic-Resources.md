@@ -32,7 +32,12 @@
 
 # Creating a new Semantic Resource in VocBench
 
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
+At this moment [VocBench EcoPortal](#TODO) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench is the responsibility of the administration which, once the project has been created, assigns the role of Project Manager to the user who has requested it.
+
+
+To request the creation of a new project in VocBench there are 2 ways:
+  - The first takes place in the registration phase where the user once entered the personal data fields can specify:
+  - The second mode occurs if you are already a VocBench user and want to request the creation of another project:
 
 <a name="updatevocbench"/>
 
