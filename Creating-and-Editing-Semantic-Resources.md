@@ -32,12 +32,12 @@
 
 # Creating a new Semantic Resource in VocBench
 
-At this moment [VocBench EcoPortal](#TODO) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench is the responsibility of the administration which, once the project has been created, assigns the role of Project Manager to the user who has requested it.
+At this moment [VocBench EcoPortal](#TODO) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of Project Manager to the user who has requested it.
 
 
-To request the creation of a new project in VocBench there are 2 ways:
-  - The first takes place in the registration phase where the user once entered the personal data fields can specify:
-  - The second mode occurs if you are already a VocBench user and want to request the creation of another project:
+To request the creation of a new project in VocBench EcoPortal (TODOthe user) there are 2 ways:
+  - The first takes place in the registration phase where the user once entered the personal data fields can specify:(Se l'untete vuole utilizzare VB CopORtal per la prima volta si deve registrare)
+  - (Se l'untete è già un VB EcoPortal user ...)
 
 <a name="updatevocbench"/>
 
