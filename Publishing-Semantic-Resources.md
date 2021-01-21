@@ -39,8 +39,9 @@ This page describes how to publish Semantic Resources within EcoPortal:
   <a name="metadata"/>
 
   * ## Metadata
-    This document outlines the design of the metadata representation in EcoPortal. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.  
-    > **Note**: EcoPortal being customization of OntoPortal uses as metadata schema those belonging to BioPortal available at the following [link](https://www.bioontology.org/wiki/BioPortal_Metadata), moreover other metadata have been added in order to use them for DATACITE.
+    This document outlines the design of the metadata representation in EcoPortal. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.    
+    
+    **Note**: EcoPortal being customization of OntoPortal uses as metadata schema those belonging to BioPortal available at the following [link](https://www.bioontology.org/wiki/BioPortal_Metadata), moreover other metadata have been added in order to use them for DATACITE which will be described in detail in the EcoPortal Metadata section.
 
   <a name="ecoportalmetadata"/>
 
