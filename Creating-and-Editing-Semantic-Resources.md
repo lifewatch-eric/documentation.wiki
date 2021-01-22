@@ -29,7 +29,7 @@
 ***
 <a name="createupdatevocbench"/>
 
-# Creating a new Semantic Resource in VocBench
+# Creating and Editing Semantic Resource in VocBench
 
 At this moment [VocBench EcoPortal](https://vocbench.lifewatchitaly.eu/vocbench3/) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of Project Manager to the user who has requested it.
 
