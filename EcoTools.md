@@ -500,7 +500,7 @@ EcoPortal uses Vocbench as an editor for its resources with a customized version
   The `VocBench tool` is present in the portal within the NavBar "Tool" menu.
 
   The official documentation of VocBench can be consulted at the following [link](http://vocbench.uniroma2.it/doc/).
-  For a detailed description of the VocBench version for EcoPortal, please refer to the following [section]().
+  For a detailed description of the VocBench version for EcoPortal, please refer to the following [page](https://github.com/lifewatch-eric/documentation/wiki/Creating-and-Editing-Semantic-Resources).
 
   > Note: At this moment it is not possible to make a single registration on EcoPortal and VocBench for now you have to register for both services. Improvement in [OntoPortal3.0](https://ontoportal.org/ontoportal-virtual-appliance-release-3-0-is-here/).
   
