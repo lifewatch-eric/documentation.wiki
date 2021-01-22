@@ -34,12 +34,14 @@
 At this moment [VocBench EcoPortal](https://vocbench.lifewatchitaly.eu/vocbench3/) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of Project Manager to the user who has requested it.
 
 
-To request the creation of a project in VocBench EcoPortal the user has two possibilities:
+To request the creation of a project in **VocBench EcoPortal** the user has two possibilities:
   - If the user wants to use VocBench EcoPortal for the first time he must register at the following [link](https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0). When filling in the form, the user, in addition to reporting some personal data, must specify the following fields:
     - **Existing semantic resource?**: in this field the **name** and **acronym** of the semantic resource published in **EcoPortal** must be reported. E.g. [Fish Traits Thesaurus (FISHTRAITS)](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS).  
       **NOTE**: To request editing of an EcoPortal semantic resource, you must be the [owner of that resource](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#submitting-a-semantic-resource).
     - **New semantic resource?**:
-    - **baseURI**:
+    - **baseURI**:  
+
+    ![registration-VocBench-Form](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/registration-VocBench.png)
 
   - (Se l'untete è già un VB EcoPortal user ...)
 
