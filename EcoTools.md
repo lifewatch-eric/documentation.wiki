@@ -37,8 +37,8 @@
 >   * [Annotator](#annotator) 
 >   * [Projects](#projects) 
 >   * [Vocbench](#vocbench)
->     * [Login VocBench](#loginvb)
->     * [Registration VocBench](#registrationvb)
+>     * [Login VocBench EcoPortal](#loginvb)
+>     * [Registration VocBench EcoPortal](#registrationvb)
 
 ***
 
@@ -505,13 +505,13 @@ EcoPortal uses Vocbench as an editor for its resources with a customized version
 
   <a name="loginvb"/>
 
-  * ### Login VocBench
+  * ### Login VocBench EcoPortal
 
-      Login VocBench: [link](http://vocbench.lifewatchitaly.eu/)
+      Login VocBench EcoPortal: [link](http://vocbench.lifewatchitaly.eu/)
 
    <a name="registrationvb"/>
 
-   * ### Registration VocBench
+   * ### Registration VocBench EcoPortal
 
-       Registration VocBench: [link](https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0)
+       Registration VocBench EcoPortal: [link](https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0)
 
