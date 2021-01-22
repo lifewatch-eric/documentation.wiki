@@ -1,6 +1,5 @@
 ***
-> - [Creating a new Semantic Resource in VocBench](#createvocbench)
-> - [Editing an EcoPortal Semantic Resource with VocBench](#updatevocbench)
+> - [Creating and Editing Semantic Resource in VocBench](#createupdatevocbench)
 > - [EcoPortal Deployer for VocBench 3](#ecoportaldeployervb)
 >    - [Introduction](#introduction)
 >    - [How to use](#howtouse)  
@@ -28,22 +27,21 @@
   
  
 ***
-<a name="createvocbench"/>
+<a name="createupdatevocbench"/>
 
 # Creating a new Semantic Resource in VocBench
 
-At this moment [VocBench EcoPortal](#TODO) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of Project Manager to the user who has requested it.
+At this moment [VocBench EcoPortal](https://vocbench.lifewatchitaly.eu/vocbench3/) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of Project Manager to the user who has requested it.
 
 
-To request the creation of a new project in VocBench EcoPortal (TODOthe user) there are 2 ways:
-  - The first takes place in the registration phase where the user once entered the personal data fields can specify:(Se l'untete vuole utilizzare VB CopORtal per la prima volta si deve registrare)
+To request the creation of a project in VocBench EcoPortal the user has two possibilities:
+  - If the user wants to use VocBench EcoPortal for the first time he must register at the following [link](https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0). When filling in the form, the user, in addition to reporting some personal data, must specify the following fields:
+    - **Existing semantic resource?**: in this field the name of the semantic resource published in EcoPortal must be reported. E.g. [Fish Traits Thesaurus (FISHTRAITS)](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS) featured in EcoPortal.  
+      **NOTE**: To request editing of an EcoPortal semantic resource, you must be the [owner of that resource](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#submitting-a-semantic-resource).
+    - **New semantic resource?**:
+    - **baseURI**:
+
   - (Se l'untete è già un VB EcoPortal user ...)
-
-<a name="updatevocbench"/>
-
-# Editing an EcoPortal Semantic Resource with VocBench
-
-Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset sheets containing Lorem Ipsum passages, and more recently with desktop publishing software like Aldus PageMaker including versions of Lorem Ipsum.
 
 <a name="ecoportaldeployervb"/>
 
