@@ -533,7 +533,10 @@ Text/Conference Abstract, where ""Text"" is resourceTypeGeneral value and ""Conf
         </tr>
       </table>
 
+      In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
+      Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears:
 
+      
 
 <a name="updateresource"/>
 
