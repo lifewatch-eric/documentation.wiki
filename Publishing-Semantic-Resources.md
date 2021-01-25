@@ -41,7 +41,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
   * ## Metadata
     This document outlines the design of the metadata representation in EcoPortal. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.    
     
-    **Note**: EcoPortal being customization of [OntoPortal](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) uses as metadata schema those belonging to BioPortal available at the following [link](https://www.bioontology.org/wiki/BioPortal_Metadata), moreover other metadata have been added in order to use them for DATACITE which will be described in detail in the EcoPortal Metadata section.
+    **Note**: EcoPortal being customization of [OntoPortal](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) uses as metadata schema those belonging to BioPortal available at the following [link](https://www.bioontology.org/wiki/BioPortal_Metadata), moreover other metadata have been added in order to use them for [DATACITE](https://datacite.org/) which will be described in detail in the EcoPortal Metadata section.
 
     <a name="ecoportalmetadata"/>
 
@@ -50,6 +50,78 @@ This page describes how to publish Semantic Resources within EcoPortal:
       We have implemented significant changes (compared to NCBO BioPortal) in terms of metadata for publishing semantic resources.  
       In **EcoPortal** we have extended the [BioPortal Metadata](https://www.bioontology.org/wiki/BioPortal_Metadata) set with [DataCite Metadata Schema](https://schema.datacite.org/meta/kernel-4.2/metadata.xsd). We preferred to integrate only the metadata necessary to obtain the [DOI (Digital object identifier)](https://www.doi.org/), that is a unique identifier in the world that allows to identify any digital resource whatever it is.
       The minimum set of metadata required to obtain the **DOI** is as follows:
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>PROPERTY</th>
+          <th>DESCRIPTION</th>
+        </tr>
+        <tr>
+          <td>
+              1
+          </td>
+          <td>
+             <code>Identifier</code>
+          </td>
+          <td>
+             With mandatory type sub-property (* mandatory only in case of update of the metadata linked to a resource having a <b>DOI</b> already registered on the <a href="https://datacite.org/">Datacite portal</a>)
+          </td>
+        </tr>
+        <tr>
+          <td>
+              2
+          </td>
+          <td>
+             <code>Creator</code>
+          </td>
+          <td>
+             With optional given name, family name, name identifier and affiliation sub-properties
+          </td>
+        </tr>
+        <tr>
+          <td>
+              3
+          </td>
+          <td>
+             <code>Title</code>
+          </td>
+          <td>
+             With optional type sub-properties
+          </td>
+        </tr>
+        <tr>
+          <td>
+              4
+          </td>
+          <td>
+             <code>Publisher</code>
+          </td>
+          <td>
+          </td>
+        </tr>
+        <tr>
+          <td>
+              5
+          </td>
+          <td>
+             <code>PublicationYear</code>
+          </td>
+          <td>
+          </td>
+        </tr>
+        <tr>
+          <td>
+              10
+          </td>
+          <td>
+             <code>ResourceType</code>
+          </td>
+          <td>
+             With mandatory general type description subproperty
+          </td>
+        </tr>
+      </table>
+
 
 <a name="updateresource"/>
 
