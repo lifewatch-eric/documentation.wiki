@@ -274,6 +274,63 @@ This page describes how to publish Semantic Resources within EcoPortal:
              This information is optional and it must be provided by user if the creatorIdentifier is not provided.Examples based on the 2.1 names: Charpy; Jemison.
           </td>
         </tr>
+        <tr>
+          <td></td>  
+          <td>2.4</td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>nameIdentifier</code>
+          </td>
+          <td>Uniquely identifies an individual or legal entity, according to various schemes.
+          </td>
+          <td align="center">
+              0..&#8734;
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             The format is dependent upon scheme.
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td></td>  
+          <td>2.4.1</td>          
+          <td nowrap="nowrap">
+             <code>nameIdentifierScheme</code>
+          </td>
+          <td>The name of the name identifier scheme.
+          </td>
+          <td align="center">
+              1
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             If nameIdentifier is used, nameIdentifierScheme is mandatory. Examples: ORCID (17), ISNI (18)
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td></td>  
+          <td>2.4.2</td>          
+          <td nowrap="nowrap">
+             <code>schemeURI</code>
+          </td>
+          <td>The URI of the name identifier scheme.
+          </td>
+          <td align="center">
+              0
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             Examples: http://www.isni.org  http://orcid.orghttp://www.crossref.org/fundref/
+          </td>
+        </tr>
       </table>
 
 
