@@ -217,6 +217,63 @@ This page describes how to publish Semantic Resources within EcoPortal:
              This information is optional and it must be provided by user if the creatorIdentifier is not provided. Examples: Charpy, Antoine; Jemison, Mae. The personal name format should be: family, given. Non-roman names may be transliterated according to the ALA-LC schemes.
           </td>
         </tr>
+        <tr>
+          <td></td>  
+          <td></td>  
+          <td>2.1.1</td>          
+          <td nowrap="nowrap">
+             <code>nameType</code>
+          </td>
+          <td>
+          </td>
+          <td align="center">
+              0..1
+          </td>
+          <td>
+             User/System
+          </td>
+          <td>
+             {Organizational, Personal (default)}
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td>2.2</td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>givenName</code>
+          </td>
+          <td>The personal or first name of the creator.
+          </td>
+          <td align="center">
+              0
+          </td>
+          <td>
+             User/System
+          </td>
+          <td>
+             This information is optional and it must be provided by user if the creatorIdentifier is not provided. Examples based on the 2.1 names: Antoine; Mae.
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td>2.3</td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>familyName</code>
+          </td>
+          <td>The surname or last name of the creator.
+          </td>
+          <td align="center">
+              0
+          </td>
+          <td>
+             User/System
+          </td>
+          <td>
+             This information is optional and it must be provided by user if the creatorIdentifier is not provided.Examples based on the 2.1 names: Charpy; Jemison.
+          </td>
+        </tr>
       </table>
 
 
