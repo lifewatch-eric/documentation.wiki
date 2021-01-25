@@ -388,6 +388,84 @@ This page describes how to publish Semantic Resources within EcoPortal:
              Controlled List Values: AlternativeTitle, Subtitle, TranslatedTitle, Other
           </td>
         </tr>
+        <tr>
+          <td>4</td>  
+          <td></td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>publisher</code>
+          </td>
+          <td>The name of the entity that holds, archives, publishes prints, distributes, releases, issues, or produces the resource. This property will be used to formulate the citation, so consider the prominence of the role.
+          </td>
+          <td align="center">
+              1
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             Examples: LifeWatch ERIC, World Data Center for Climate (WDCC); GeoForschungsZentrum Potsdam (GFZ); Geological Institute, University of Tokyo
+          </td>
+        </tr>
+        <tr>
+          <td>5</td>  
+          <td></td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>publicationYear</code>
+          </td>
+          <td>The year when the data was or will be made publicly available.
+          </td>
+          <td align="center">
+              1
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             <code>YYYY</code> If an embargo period has been in effect, use the date when the embargo period ends.In the case of datasets, ""publish;"" is understood to mean making the data available on a specific date to the community of researchers. If there is no standard publication year value, use the date that would be preferred from a citation perspective."
+          </td>
+        </tr>
+        <tr>
+          <td>10</td>  
+          <td></td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>resourceType</code>
+          </td>
+          <td>A description of the resource.
+          </td>
+          <td align="center">
+              1
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             The format is open, but the preferred format is a single term of some detail so that a pair can be formed with the sub-property.Text formats can be free-text OR terms from the CASRAI Publications resource type list. Examples:
+Dataset/Census Data, where ""Dataset"" is resourceTypeGeneral value and ""Census Data"" is ResourceType value.
+Text/Conference Abstract, where ""Text"" is resourceTypeGeneral value and ""Conference Abstract"" is resourceType value aligned with CASRAI Publications term. E.G.: Terminology Artifact/Thesaurus
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td>10.1</td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>resourceType</code>
+          </td>
+          <td>The general type of a resource.
+          </td>
+          <td align="center">
+              1
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             Controlled List Values: Audiovisual, Collection, Dataset, Event, Image, InteractiveResource, Model, PhysicalObject, Service, Software, Sound, Text, Workflow, Other. E.G. controlled vocabulary, Thesaurus, Ontology…
+          </td>
+        </tr>
       </table>
 
 
