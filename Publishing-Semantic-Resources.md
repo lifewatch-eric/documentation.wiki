@@ -147,7 +147,7 @@ follows:
           <td></td>  
           <td></td>          
           <td nowrap="nowrap">
-             <code>identifier</code>
+             <code>Identifier</code>
           </td>
           <td>
              The Identifier is a unique string that identifies a resource.
@@ -159,7 +159,7 @@ follows:
              User/System
           </td>
           <td>
-             DOI (Digital Object Identifier) registered by a Digital Object Identifier System (e.g. DataCite, Zenodo, Dryad….)and it must be provided by user. If the semantic resource doesn't have a DOI, the system <b>EcoPortal</b> will provide it at the end of the publication process.
+             DOI (Digital Object Identifier) registered by a Digital Object Identifier System (e.g. DataCite, Zenodo, Dryad….) and it must be provided by user. Format should be “10.1234/foo”. If the semantic resource doesn't have a DOI, the system <b>EcoPortal</b> will provide it at the end of the publication process.
           </td>
         </tr>
         <tr>
@@ -179,7 +179,7 @@ follows:
              System
           </td>
           <td>
-             DOI
+             Controlled List Value: DOI
           </td>
         </tr>
         <tr>
@@ -189,7 +189,7 @@ follows:
           <td></td>  
           <td></td>          
           <td nowrap="nowrap">
-             <code>creator</code>
+             <code>Creator</code>
           </td>
           <td>
              The main researchers/institution/organization involved in producing the resource, in priority order.
@@ -240,7 +240,7 @@ follows:
              User/System
           </td>
           <td>
-             {Organizational, Personal (default)}
+             Controlled List Values: Organizational, Personal (default)
           </td>
         </tr>
         <tr>
@@ -253,7 +253,7 @@ follows:
           <td>The personal or first name of the creator.
           </td>
           <td align="center">
-              0
+              0..1
           </td>
           <td>
              User/System
@@ -272,7 +272,7 @@ follows:
           <td>The surname or last name of the creator.
           </td>
           <td align="center">
-              0
+              0..1
           </td>
           <td>
              User/System
@@ -329,13 +329,13 @@ follows:
           <td>The URI of the name identifier scheme.
           </td>
           <td align="center">
-              0
+              0..1
           </td>
           <td>
              User
           </td>
           <td>
-             Examples: http://www.isni.org  http://orcid.orghttp://www.crossref.org/fundref/
+             Examples: http://www.isni.org, http://orcid.org, http://www.crossref.org/fundref/
           </td>
         </tr>
         <tr>
@@ -367,7 +367,7 @@ follows:
           <td>Uniquely identifies the organizational affiliation of the creator.
           </td>
           <td align="center">
-              0..1;
+              0..1
           </td>
           <td>
              User
@@ -386,7 +386,7 @@ follows:
           <td>The name of the affiliation identifier schema.
           </td>
           <td align="center">
-              1;
+              1
           </td>
           <td>
              User
@@ -419,7 +419,7 @@ follows:
           <td></td>  
           <td></td>          
           <td nowrap="nowrap">
-             <code>title</code>
+             <code>Title</code>
           </td>
           <td>A name or title by which a resource is known. May be the title of a dataset or the name of a piece of software.
           </td>
@@ -443,7 +443,7 @@ follows:
           <td>The type of Title.
           </td>
           <td align="center">
-              0
+              0..1
           </td>
           <td>
              User/System
@@ -457,7 +457,7 @@ follows:
           <td></td>  
           <td></td>          
           <td nowrap="nowrap">
-             <code>publisher</code>
+             <code>Publisher</code>
           </td>
           <td>The name of the entity that holds, archives, publishes prints, distributes, releases, issues, or produces the resource. This property will be used to formulate the citation, so consider the prominence of the role.
           </td>
@@ -476,7 +476,7 @@ follows:
           <td></td>  
           <td></td>          
           <td nowrap="nowrap">
-             <code>publicationYear</code>
+             <code>PublicationYear</code>
           </td>
           <td>The year when the data was or will be made publicly available. In the case of resources such as software or dynamic data where there may be multiple releases in one year, include the Date/dateType/dateInformation property and sub-properties to provide
 more information about the publication or release date details.
@@ -496,7 +496,7 @@ more information about the publication or release date details.
           <td></td>  
           <td></td>          
           <td nowrap="nowrap">
-             <code>resourceType</code>
+             <code>ResourceType</code>
           </td>
           <td>A description of the resource.
           </td>
