@@ -118,8 +118,10 @@
              With mandatory general type description subproperty
           </td>
          </tr>
-  </table>
-  Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.
+  </table>  
+
+  Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.  
+
   Note: The fourth column, Cardinality, indicates cardinality/quantity constraints for the properties as follows:   
 
     - 0-&#8734; = optional and repeatable  
