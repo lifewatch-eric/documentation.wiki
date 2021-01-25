@@ -47,7 +47,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
 
     * ## EcoPortal Metadata
 
-      We have implemented significant changes (compared to NCBO BioPortal) in terms of metadata for publishing semantic resources.  
+      We have implemented significant changes (compared to **NCBO BioPortal**) in terms of metadata for publishing semantic resources.  
       In **EcoPortal** we have extended the [BioPortal Metadata](https://www.bioontology.org/wiki/BioPortal_Metadata) set with [DataCite Metadata Schema](https://schema.datacite.org/meta/kernel-4.2/metadata.xsd). We preferred to integrate only the metadata necessary to obtain the [DOI (Digital object identifier)](https://www.doi.org/), that is a unique identifier in the world that allows to identify any digital resource whatever it is.
       The minimum set of metadata required to obtain the **DOI** is as follows:
       <table>
