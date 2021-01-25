@@ -331,6 +331,63 @@ This page describes how to publish Semantic Resources within EcoPortal:
              Examples: http://www.isni.org  http://orcid.orghttp://www.crossref.org/fundref/
           </td>
         </tr>
+        <tr>
+          <td></td>  
+          <td>2.5</td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>affiliation</code>
+          </td>
+          <td>The organisational or institutional affiliation of the contributor.
+          </td>
+          <td align="center">
+              0..&#8734;
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             This information is optional and it must be provided by user if the creatorIdentifier is not provided. Examples: university of Salento.
+          </td>
+        </tr>
+        <tr>
+          <td>3</td>  
+          <td></td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>title</code>
+          </td>
+          <td>A name or title by which a resource is known.
+          </td>
+          <td align="center">
+              1..&#8734;
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             Free text.
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td>3.1</td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>titleType</code>
+          </td>
+          <td>The type of Title.
+          </td>
+          <td align="center">
+              0
+          </td>
+          <td>
+             User/System
+          </td>
+          <td>
+             Controlled List Values: AlternativeTitle, Subtitle, TranslatedTitle, Other
+          </td>
+        </tr>
       </table>
 
 
