@@ -126,7 +126,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
 
       <table>
         <tr>
-          <th>ID</th>
+          <th colspan="3" scope="colgroup">ID</th>
           <th>Property</th>
           <th>Description</th>
           <th>Cardinality</th>
@@ -136,9 +136,11 @@ This page describes how to publish Semantic Resources within EcoPortal:
         <tr>
           <td>
               1
-          </td>          
-          <td>
-             <code>Identifier</code>
+          </td>  
+          <td></td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>identifier</code>
           </td>
           <td>
              The Identifier is a unique string that identifies a resource.
@@ -150,18 +152,60 @@ This page describes how to publish Semantic Resources within EcoPortal:
              User/System
           </td>
           <td>
-             DOI (Digital Object Identifier) registered by a Digital Object Identifier System (e.g. DataCite, Zenodo, Dryad….)and it must be provided by user. If the semantic resource doesn't have a DOI, the system (EcoPortal) will provide it at the end of the publication process.
+             DOI (Digital Object Identifier) registered by a Digital Object Identifier System (e.g. DataCite, Zenodo, Dryad….)and it must be provided by user. If the semantic resource doesn't have a DOI, the system <b>EcoPortal</b> will provide it at the end of the publication process.
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td>1.1</td>  
+          <td></td>   
+          <td nowrap="nowrap">
+             <code>identifier type</code>
+          </td>
+          <td>
+             The type of Identifier
+          </td>
+          <td align="center">
+              1
+          </td>
+          <td>
+             System
+          </td>
+          <td>
+             DOI
           </td>
         </tr>
         <tr>
           <td>
-              1
+              2
+          </td>  
+          <td></td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>creator</code>
           </td>
           <td>
-             <code>Identifier</code>
+             The main researchers/institution/organization involved in producing the resource, in priority order.
+          </td>
+          <td align="center">
+              1..&#8734;
           </td>
           <td>
-             The Identifier is a unique string that identifies a resource.
+             User/System
+          </td>
+          <td>
+             May be a corporate/institutional or personal name. This information is mandatory and it must be provided by user if the creatorIdentifier is not provided. 
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td>2.1</td>  
+          <td></td>          
+          <td nowrap="nowrap">
+             <code>creatorName</code>
+          </td>
+          <td>
+             The name of the creator.
           </td>
           <td align="center">
               1
@@ -170,7 +214,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
              User/System
           </td>
           <td>
-             DOI (Digital Object Identifier) registered by a Digital Object Identifier System (e.g. DataCite, Zenodo, Dryad….)and it must be provided by user. If the semantic resource doesn't have a DOI, the system (EcoPortal) will provide it at the end of the publication process.
+             This information is optional and it must be provided by user if the creatorIdentifier is not provided. Examples: Charpy, Antoine; Jemison, Mae. The personal name format should be: family, given. Non-roman names may be transliterated according to the ALA-LC schemes.
           </td>
         </tr>
       </table>
