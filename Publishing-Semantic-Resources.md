@@ -1,52 +1,54 @@
-This page describes how to publish Semantic Resources within EcoPortal:
+***
 
-
-> - [How to publish?](#how)  
+> - [How to publish?](#howtopublish)
 >   * [Submitting a Semantic Resource](#submitresource)  
->     * [EcoPortal Metadata](#ecoportalmetadata)   
+>   * [EcoPortal Metadata](#ecoportalmetadata)   
+> - [How to update?](#howtoupdate)  
 >   * [Updating existing Semantic Resource](#updateresource)  
 >   * [Updating Metadata for your submission](#updatemetadata)   
 >   * [Update Semantic Resource settings](#updatesettings)
 
 ***
 
-<a name="how"/>
+<a name="howtopublish"/>
 
 # How to publish?
 
 
-  <a name="submitresource"/>
+<a name="submitresource"/>
 
-  * ## Submitting a Semantic Resource 
-    If you haven’t already signed up for an account at the EcoPortal website, you’ll need to do that first:
-      - Login EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
-      - Registration EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/accounts/new)  
+* ## Submitting a Semantic Resource 
+  If you haven’t already signed up for an account at the EcoPortal website, you’ll need to do that first:   
+
+    - Login EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
+    - Registration EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/accounts/new)  
    
-    Once you have an account and are logged in, navigate to the Browse page:
-      - http://ecoportal.lifewatchitaly.eu/ontologies
+  Once you have an account and are logged in, navigate to the Browse page:  
 
-    … and click the "[Submit New Ontology](http://ecoportal.lifewatchitaly.eu/ontologies/new)" button.  
+    - http://ecoportal.lifewatchitaly.eu/ontologies
+
+  and click the "[Submit New Ontology](http://ecoportal.lifewatchitaly.eu/ontologies/new)" button.  
     In the resulting form, you’ll be asked to fill out some [metadata](#ecoportalmetadata) about your semantic resource, e.g., name, acronym, etc. If you do not want the public to see your semantic resource, you can specify it as private, then indicate what accounts should have access to it.
 
-    Once you’ve filled out the form, click the "Create ontology" button. This will create the semantic resource summary page for your semantic resource. Note that so far you are only describing the semantic resource in general terms, not submitting a specific file.
+  Once you’ve filled out the form, click the "Create ontology" button. This will create the semantic resource summary page for your semantic resource. Note that so far you are only describing the semantic resource in general terms, not submitting a specific file.
 
-    Finally on the summary page, you can click the "Add submission” link. This new submission form is where you’ll be able to specify your semantic resource file, as well as things like the description of this update, the version number, and so on.
+  Finally on the summary page, you can click the "Add submission” link. This new submission form is where you’ll be able to specify your semantic resource file, as well as things like the description of this update, the version number, and so on.
 
-    Once you have created the semantic resource submission, usually right away you can access its basic information and possibly its classes, if there are not too many of them. More detailed indexing takes place asynchronously, often scheduled at night. All of that should be finished by the next day (Pacific Time); if not, send an email to the support list.
+  Once you have created the semantic resource submission, usually right away you can access its basic information and possibly its classes, if there are not too many of them. More detailed indexing takes place asynchronously, often scheduled at night. All of that should be finished by the next day (Pacific Time); if not, send an email to the support list.
 
 
-      <a name="ecoportalmetadata"/>
+<a name="ecoportalmetadata"/>
 
-      * ## EcoPortal Metadata
-        This document outlines the design of the metadata representation in **EcoPortal**. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.    
+* ## EcoPortal Metadata
+  This document outlines the design of the metadata representation in **EcoPortal**. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.    
     
-        **Note**: EcoPortal being customization of [OntoPortal](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) uses as metadata schema those belonging to BioPortal available at the following [link](https://www.bioontology.org/wiki/BioPortal_Metadata), moreover other metadata have been added in order to use them for [DATACITE](https://datacite.org/) which will be described in detail in the EcoPortal Metadata section.
+  **Note**: EcoPortal being customization of [OntoPortal](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) uses as metadata schema those belonging to BioPortal available at the following [link](https://www.bioontology.org/wiki/BioPortal_Metadata), moreover other metadata have been added in order to use them for [DATACITE](https://datacite.org/) which will be described in detail in the EcoPortal Metadata section.
 
-        We have implemented significant changes (compared to **NCBO BioPortal**) in terms of metadata for publishing semantic resources.  
-        In **EcoPortal** we have extended the [BioPortal Metadata](https://www.bioontology.org/wiki/BioPortal_Metadata) set with [DataCite Metadata Schema](https://schema.datacite.org/). We preferred to integrate only the metadata necessary to obtain the [DOI (Digital object identifier)](https://www.doi.org/), that is a unique identifier in the world that allows to identify any digital resource whatever it is.
+  We have implemented significant changes (compared to **NCBO BioPortal**) in terms of metadata for publishing semantic resources.  
+  In **EcoPortal** we have extended the [BioPortal Metadata](https://www.bioontology.org/wiki/BioPortal_Metadata) set with [DataCite Metadata Schema](https://schema.datacite.org/). We preferred to integrate only the metadata necessary to obtain the [DOI (Digital object identifier)](https://www.doi.org/), that is a unique identifier in the world that allows to identify any digital resource whatever it is.
         The [DataCite Metadata Schema 4.3 Released on August 16, 2019](https://schema.datacite.org/meta/kernel-4.3/) has been integrated into EcoPortal.
-        The minimum set of metadata required to obtain the **DOI** is as follows:  
-        <table>
+  The minimum set of metadata required to obtain the **DOI** is as follows:  
+  <table>
          <tr>
           <th>ID</th>
           <th>Property</th>
@@ -116,15 +118,18 @@ This page describes how to publish Semantic Resources within EcoPortal:
              With mandatory general type description subproperty
           </td>
          </tr>
-        </table>
-        Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.
-        Note: The fourth column, Cardinality, indicates cardinality/quantity constraints for the properties as follows:  
+  </table>
+  Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.
+  Note: The fourth column, Cardinality, indicates cardinality/quantity constraints for the properties as follows:   
 
-          - 0-&#8734; = optional and repeatable  
-          - 0-1 = optional, but not repeatable  
-          - 1-&#8734; = required and repeatable
-          - 1 = required, but not repeatable  
-        <table>
+    - 0-&#8734; = optional and repeatable  
+    - 0-1 = optional, but not repeatable  
+    - 1-&#8734; = required and repeatable
+    - 1 = required, but not repeatable  
+  ***
+ 
+
+  <table>
     <tr>
        <th colspan="3" scope="colgroup">ID</th>
        <th>Property</th>
@@ -521,34 +526,39 @@ This page describes how to publish Semantic Resources within EcoPortal:
           Controlled List Values: Audiovisual, Collection, Dataset, Event, Image, InteractiveResource, Model, PhysicalObject, Service, Software, Sound, Text, Workflow, Other. E.G. controlled vocabulary, Thesaurus, Ontology.
           </td>
           </tr>
-        </table>
+  </table>
 
-        In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
-Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears:  
+  In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
+  Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears:  
 
-  <a name="updateresource"/>
 
-  * ## Updating an existing Semantic Resource submission
-    If your semantic resource already is in EcoPortal and you have a new version, it can be updated in one of two ways if you are logged in as a manager of the semantic resource.
+<a name="howtoupdate"/>
 
-    If the original submission was set to automatically update from a source URL, you can learn the source URL using the Submissions edit icon (pencil icon to the right of the Submissions header on the Summary page). EcoPortal examines the content at this URL nightly, and re-submits the content if it has changed in any way (determined by the checksum). If the updated submission does not parse, the semantic resource manager(s) should be notified via email.
+# How to update?
 
-    If the original submission was not set to automatically update, or if you want to update the semantic resource immediately, you can upload the semantic resource directly from your computer. This will begin the upload process immediately, and schedule the semantic resource to be parsed shortly thereafter. (After the successful submission, don't forget to re-enter the URL and setting for the automatic update process, if you want that to be enabled.) Usually semantic resource parsing is complete within a few minutes to an hour, except for large semantic resources; semantic resource indexing and automatic mappings occur overnight (Pacific Time).
+<a name="updateresource"/>
 
-    To begin this process, click on the plus sign to the right of the Submissions header on the Summary page. This gives you a chance to update the metadata for the submission, and change the way it is uploaded to EcoPortal (manually from a local file, or automatically from a URL).
+* ## Updating an existing Semantic Resource submission
+  If your semantic resource already is in EcoPortal and you have a new version, it can be updated in one of two ways if you are logged in as a manager of the semantic resource.
 
-  <a name="updatemetadata"/>
+  If the original submission was set to automatically update from a source URL, you can learn the source URL using the Submissions edit icon (pencil icon to the right of the Submissions header on the Summary page). EcoPortal examines the content at this URL nightly, and re-submits the content if it has changed in any way (determined by the checksum). If the updated submission does not parse, the semantic resource manager(s) should be notified via email.
 
-  * ## Updating metadata for your submission
+  If the original submission was not set to automatically update, or if you want to update the semantic resource immediately, you can upload the semantic resource directly from your computer. This will begin the upload process immediately, and schedule the semantic resource to be parsed shortly thereafter. (After the successful submission, don't forget to re-enter the URL and setting for the automatic update process, if you want that to be enabled.) Usually semantic resource parsing is complete within a few minutes to an hour, except for large semantic resources; semantic resource indexing and automatic mappings occur overnight (Pacific Time).
 
-    If you just want to change the metadata for your semantic resource's latest submission, use the Submissions edit (pencil) icon to the right of the Submissions header on the Summary page. Although the UI implies the new semantic resource will be downloaded, this should not occur if you do not change the download settings; only your metadata changes will be saved.
+  To begin this process, click on the plus sign to the right of the Submissions header on the [Summary page](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS/?p=summary). This gives you a chance to update the metadata for the submission, and change the way it is uploaded to EcoPortal (manually from a local file, or automatically from a URL).
 
-  <a name="updatesettings"/>
+<a name="updatemetadata"/>
 
-  * ## Updating Semantic Resource settings
+* ## Updating metadata for your submission
 
-    To change the settings for the semantic resource — this includes things like name, administrators, viewing restrictions, categories, and whether the semantic resource is a View of another semantic resource — **click** on the edit (pencil) icon to the far right of the semantic resource name (at the top of the page).
-Note that you can not change the semantic resource acronym, because EcoPortal uses this as a primary key and identifier for the semantic resource. If you want your semantic resource to have another acronym, you would need to resubmit it as a new semantic resource, using the new acronym, and then ask us to delete or deprecate the previous semantic resource.
+  If you just want to change the metadata for your semantic resource's latest submission, use the Submissions edit (pencil) icon to the right of the Submissions header on the [Summary page](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS/?p=summary). Although the UI implies the new semantic resource will be downloaded, this should not occur if you do not change the download settings; only your metadata changes will be saved.
+
+<a name="updatesettings"/>
+
+* ## Updating Semantic Resource settings
+
+  To change the settings for the semantic resource — this includes things like name, administrators, viewing restrictions, categories, and whether the semantic resource is a View of another semantic resource — **click** on the edit (pencil) icon to the far right of the semantic resource name (at the top of the page).
+Note that you can not change the semantic resource acronym, because EcoPortal uses this as a primary key and identifier for the semantic resource. If you want your semantic resource to have another acronym, you would need to resubmit it as a new semantic resource, using the new **acronym**, and then ask us to delete or deprecate the previous semantic resource.
 
 
 
