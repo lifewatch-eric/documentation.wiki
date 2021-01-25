@@ -136,7 +136,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
         <tr>
           <td>
               1
-          </td>
+          </td>          
           <td>
              <code>Identifier</code>
           </td>
