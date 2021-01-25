@@ -452,7 +452,7 @@ Text/Conference Abstract, where ""Text"" is resourceTypeGeneral value and ""Conf
           <td>10.1</td>  
           <td></td>          
           <td nowrap="nowrap">
-             <code>resourceType</code>
+             <code>resourceTypeGeneral</code>
           </td>
           <td>The general type of a resource.
           </td>
