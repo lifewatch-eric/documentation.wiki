@@ -522,7 +522,8 @@ This page describes how to publish Semantic Resources within EcoPortal:
        </td>
     </tr>
  </table>
-      In EcoPortal the user enters the DataCite metadata after clicking the "Submit New Ontology" button on the Ontology Browser page. Once the information relating to the loaded semantic resource has been filled in, the "NEW METADATA" section appears:  
+        In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
+        Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears:  
 
   <a name="updateresource"/>
 
