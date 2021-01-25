@@ -48,7 +48,8 @@ This page describes how to publish Semantic Resources within EcoPortal:
     * ## EcoPortal Metadata
 
       We have implemented significant changes (compared to **NCBO BioPortal**) in terms of metadata for publishing semantic resources.  
-      In **EcoPortal** we have extended the [BioPortal Metadata](https://www.bioontology.org/wiki/BioPortal_Metadata) set with [DataCite Metadata Schema](https://schema.datacite.org/meta/kernel-4.2/metadata.xsd). We preferred to integrate only the metadata necessary to obtain the [DOI (Digital object identifier)](https://www.doi.org/), that is a unique identifier in the world that allows to identify any digital resource whatever it is.
+      In **EcoPortal** we have extended the [BioPortal Metadata](https://www.bioontology.org/wiki/BioPortal_Metadata) set with [DataCite Metadata Schema](https://schema.datacite.org/). We preferred to integrate only the metadata necessary to obtain the [DOI (Digital object identifier)](https://www.doi.org/), that is a unique identifier in the world that allows to identify any digital resource whatever it is.
+      The [DataCite Metadata Schema 4.3 Released on August 16, 2019](https://schema.datacite.org/meta/kernel-4.3/) has been integrated into EcoPortal.
       The minimum set of metadata required to obtain the **DOI** is as follows:
       <table>
         <tr>
@@ -123,6 +124,12 @@ This page describes how to publish Semantic Resources within EcoPortal:
       </table>
 
       Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.
+      > Note: The third column, Occurrence (Occ), indicates cardinality/quantity constraints for the properties as
+follows:
+      >   - 0-&#8734; = optional and repeatable  
+      >   - 0-1 = optional, but not repeatable  
+      >   - 1-&#8734; = required and repeatable
+      >   - 1 = required, but not repeatable
 
       <table>
         <tr>
@@ -194,7 +201,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
              User/System
           </td>
           <td>
-             May be a corporate/institutional or personal name. This information is mandatory and it must be provided by user if the creatorIdentifier is not provided. 
+             May be a corporate/institutional or personal name. This information is mandatory and it must be provided by user if the creatorIdentifier is not provided. Note: DataCite infrastructure supports up to 8000-10000 names. For name lists above that size, consider attribution via linking to the related metadata.
           </td>
         </tr>
         <tr>
@@ -205,7 +212,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
              <code>creatorName</code>
           </td>
           <td>
-             The name of the creator.
+             The full name of the creator.
           </td>
           <td align="center">
               1
@@ -347,7 +354,64 @@ This page describes how to publish Semantic Resources within EcoPortal:
              User
           </td>
           <td>
-             This information is optional and it must be provided by user if the creatorIdentifier is not provided. Examples: university of Salento.
+             Free text. The creator’s nameType may be Organizational or Personal. In case of an organizational creator, e.g. a research group, you can add here the name of the formal institution to which the creator belongs. e.g. LifeWatch Eric, Datacite, ecc
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td></td>  
+          <td>2.5.1</td>          
+          <td nowrap="nowrap">
+             <code>affiliationIdentifier</code>
+          </td>
+          <td>Uniquely identifies the organizational affiliation of the creator.
+          </td>
+          <td align="center">
+              0..1;
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             The format is dependent upon schema. Examples : https://ror.org/04aj4c181 , https://grid.ac/institutes/grid.461819.3
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td></td>  
+          <td>2.5.2</td>          
+          <td nowrap="nowrap">
+             <code>affiliationIdentifierScheme</code>
+          </td>
+          <td>The name of the affiliation identifier schema.
+          </td>
+          <td align="center">
+              1;
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             If <code>affiliationIdentifier</code> is used, affiliationIdentifierScheme is mandatory.E.g: ROR, GRID
+          </td>
+        </tr>
+        <tr>
+          <td></td>  
+          <td></td>  
+          <td>2.5.3</td>          
+          <td nowrap="nowrap">
+             <code>SchemeURI</code>
+          </td>
+          <td>The URI of the affiliation identifier schema.
+          </td>
+          <td align="center">
+              1
+          </td>
+          <td>
+             User
+          </td>
+          <td>
+             E.g: http://www.isni.org, http:/orcid.org, https://ror.org/, https://www.grid.ac/
           </td>
         </tr>
         <tr>
@@ -357,7 +421,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
           <td nowrap="nowrap">
              <code>title</code>
           </td>
-          <td>A name or title by which a resource is known.
+          <td>A name or title by which a resource is known. May be the title of a dataset or the name of a piece of software.
           </td>
           <td align="center">
               1..&#8734;
@@ -414,7 +478,8 @@ This page describes how to publish Semantic Resources within EcoPortal:
           <td nowrap="nowrap">
              <code>publicationYear</code>
           </td>
-          <td>The year when the data was or will be made publicly available.
+          <td>The year when the data was or will be made publicly available. In the case of resources such as software or dynamic data where there may be multiple releases in one year, include the Date/dateType/dateInformation property and sub-properties to provide
+more information about the publication or release date details.
           </td>
           <td align="center">
               1
