@@ -53,8 +53,8 @@ This page describes how to publish Semantic Resources within EcoPortal:
       <table>
         <tr>
           <th>ID</th>
-          <th>PROPERTY</th>
-          <th>DESCRIPTION</th>
+          <th>Property</th>
+          <th>Description</th>
         </tr>
         <tr>
           <td>
@@ -122,6 +122,60 @@ This page describes how to publish Semantic Resources within EcoPortal:
         </tr>
       </table>
 
+      Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.
+
+      <table>
+        <tr>
+          <th>ID</th>
+          <th>Property</th>
+          <th>Description</th>
+          <th>Cardinality</th>
+          <th>Information Provider</th>
+          <th>Allowed values, examples, other constraints</th>
+        </tr>
+        <tr>
+          <td>
+              1
+          </td>
+          <td>
+             <code>Identifier</code>
+          </td>
+          <td>
+             The Identifier is a unique string that identifies a resource.
+          </td>
+          <td align="center">
+              1
+          </td>
+          <td>
+             User/System
+          </td>
+          <td>
+             DOI (Digital Object Identifier) registered by a Digital Object Identifier System (e.g. DataCite, Zenodo, Dryad….)and it must be provided by user. If the semantic resource doesn't have a DOI, the system (EcoPortal) will provide it at the end of the publication process.
+          </td>
+        </tr>
+        <tr>
+          <td>
+              1
+          </td>
+          <td>
+             <code>Identifier</code>
+          </td>
+          <td>
+             The Identifier is a unique string that identifies a resource.
+          </td>
+          <td align="center">
+              1
+          </td>
+          <td>
+             User/System
+          </td>
+          <td>
+             DOI (Digital Object Identifier) registered by a Digital Object Identifier System (e.g. DataCite, Zenodo, Dryad….)and it must be provided by user. If the semantic resource doesn't have a DOI, the system (EcoPortal) will provide it at the end of the publication process.
+          </td>
+        </tr>
+      </table>
+
+
 
 <a name="updateresource"/>
 
@@ -145,7 +199,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
 
 * ## Updating Semantic Resource settings
 
-   To change the settings for the semantic resource—this includes things like name, administrators, viewing restrictions, categories, and whether the semantic resource is a View of another semantic resource—click on the edit (pencil) icon to the far right of the semantic resource name (at the top of the page).
+   To change the settings for the semantic resource — this includes things like name, administrators, viewing restrictions, categories, and whether the semantic resource is a View of another semantic resource — **click** on the edit (pencil) icon to the far right of the semantic resource name (at the top of the page).
 Note that you can not change the semantic resource acronym, because EcoPortal uses this as a primary key and identifier for the semantic resource. If you want your semantic resource to have another acronym, you would need to resubmit it as a new semantic resource, using the new acronym, and then ask us to delete or deprecate the previous semantic resource.
 
 
