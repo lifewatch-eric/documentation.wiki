@@ -124,7 +124,7 @@ This page describes how to publish Semantic Resources within EcoPortal:
           - 0-1 = optional, but not repeatable  
           - 1-&#8734; = required and repeatable
           - 1 = required, but not repeatable  
-<table>
+        <table>
     <tr>
        <th colspan="3" scope="colgroup">ID</th>
        <th>Property</th>
@@ -514,16 +514,17 @@ This page describes how to publish Semantic Resources within EcoPortal:
        <td align="center">
           1
        </td>
-       <td>
+          <td>
           User
-       </td>
-       <td>
-          Controlled List Values: Audiovisual, Collection, Dataset, Event, Image, InteractiveResource, Model, PhysicalObject, Service, Software, Sound, Text, Workflow, Other. E.G. controlled vocabulary, Thesaurus, Ontology…
-       </td>
-    </tr>
- </table>
+          </td>
+          <td>
+          Controlled List Values: Audiovisual, Collection, Dataset, Event, Image, InteractiveResource, Model, PhysicalObject, Service, Software, Sound, Text, Workflow, Other. E.G. controlled vocabulary, Thesaurus, Ontology.
+          </td>
+          </tr>
+        </table>
+
         In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
-        Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears:  
+Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears:  
 
   <a name="updateresource"/>
 
