@@ -537,7 +537,7 @@
       ![identifierList](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifierLabel.png)
       - **DOI**: If you have the DOI for that semantic resource, select DOI and enter it in the Identifier field.
       - **Other**: If you have another type of identifier, select Other and enter it in the Identifier field.
-      - **None**: If you do not have the DOI for that semantic resource, you can select the tick to request the DOI from the EcoPortal administration.
+      - **None**: If you do not have the DOI for that semantic resource, you can select the tick(**I want require a DOI**) to request the DOI from the EcoPortal administration.
         ![identifier](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifier.png)
      
     - [**Creator**](#id_2), [**creatorName**](#id_2.1), [**nameType**](#id_2.2.1), [**givenName**](#id_2.2), [**familyName**](#id_2.3), [**nameIdentifier**](#id_2.4), [**nameIdentifierSchememe**](#id_2.4.1), [**schemeURI**](#id_2.4.2), [**affiliation**](#id_2.5), [**affiliationIdentifier**](#id_2.5.1), [**affiliationIdentifierSche**](#id_2.5.2), [**SchemeURI**](#id_2.5.3)
