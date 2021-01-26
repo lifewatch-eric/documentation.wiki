@@ -141,8 +141,8 @@
        <th>Allowed values, examples, other constraints</th>
     </tr>
     <tr>
-       <td id="id_1">
-          1
+       <td>
+          <a name="id_1"/>1
        </td>
        <td></td>
        <td></td>
@@ -164,7 +164,7 @@
     </tr>
     <tr>
        <td></td>
-       <td>1.1</td>
+       <td><a name="id_1.1"/>1.1</td>
        <td></td>
        <td nowrap="nowrap">
           <code>identifier type</code>
@@ -184,7 +184,7 @@
     </tr>
     <tr>
        <td>
-          2
+          <a name="id_2"/>2
        </td>
        <td></td>
        <td></td>
@@ -206,7 +206,7 @@
     </tr>
     <tr>
        <td></td>
-       <td>2.1</td>
+       <td><a name="id_2.1"/>2.1</td>
        <td></td>
        <td nowrap="nowrap">
           <code>creatorName</code>
@@ -227,7 +227,7 @@
     <tr>
        <td></td>
        <td></td>
-       <td>2.1.1</td>
+       <td><a name="id_2.1.1"/>2.1.1</td>
        <td nowrap="nowrap">
           <code>nameType</code>
        </td>
@@ -245,7 +245,7 @@
     </tr>
     <tr>
        <td></td>
-       <td>2.2</td>
+       <td><a name="id_2.2"/>2.2</td>
        <td></td>
        <td nowrap="nowrap">
           <code>givenName</code>
@@ -263,7 +263,7 @@
     </tr>
     <tr>
        <td></td>
-       <td>2.3</td>
+       <td><a name="id_2.3"/>2.3</td>
        <td></td>
        <td nowrap="nowrap">
           <code>familyName</code>
@@ -282,7 +282,7 @@
     </tr>
     <tr>
        <td></td>
-       <td>2.4</td>
+       <td><a name="id_2.4"/>2.4</td>
        <td></td>
        <td nowrap="nowrap">
           <code>nameIdentifier</code>
@@ -302,7 +302,7 @@
     <tr>
        <td></td>
        <td></td>
-       <td>2.4.1</td>
+       <td><a name="id_2.4.1"/>2.4.1</td>
        <td nowrap="nowrap">
           <code>nameIdentifierScheme</code>
        </td>
@@ -321,7 +321,7 @@
     <tr>
        <td></td>
        <td></td>
-       <td>2.4.2</td>
+       <td><a name="id_2.4.2"/>2.4.2</td>
        <td nowrap="nowrap">
           <code>schemeURI</code>
        </td>
@@ -339,7 +339,7 @@
     </tr>
     <tr>
        <td></td>
-       <td>2.5</td>
+       <td><a name="id_2.5"/>2.5</td>
        <td></td>
        <td nowrap="nowrap">
           <code>affiliation</code>
@@ -359,7 +359,7 @@
     <tr>
        <td></td>
        <td></td>
-       <td>2.5.1</td>
+       <td><a name="id_2.5.1"/>2.5.1</td>
        <td nowrap="nowrap">
           <code>affiliationIdentifier</code>
        </td>
@@ -378,7 +378,7 @@
     <tr>
        <td></td>
        <td></td>
-       <td>2.5.2</td>
+       <td><a name="id_2.5.2"/>2.5.2</td>
        <td nowrap="nowrap">
           <code>affiliationIdentifierScheme</code>
        </td>
@@ -397,7 +397,7 @@
     <tr>
        <td></td>
        <td></td>
-       <td>2.5.3</td>
+       <td><a name="id_2.5.3"/>2.5.3</td>
        <td nowrap="nowrap">
           <code>SchemeURI</code>
        </td>
@@ -414,7 +414,7 @@
        </td>
     </tr>
     <tr>
-       <td>3</td>
+       <td><a name="id_3"/>3</td>
        <td></td>
        <td></td>
        <td nowrap="nowrap">
@@ -434,7 +434,7 @@
     </tr>
     <tr>
        <td></td>
-       <td>3.1</td>
+       <td><a name="id_3.1"/>3.1</td>
        <td></td>
        <td nowrap="nowrap">
           <code>titleType</code>
@@ -452,7 +452,7 @@
        </td>
     </tr>
     <tr>
-       <td>4</td>
+       <td><a name="id_4"/>4</td>
        <td></td>
        <td></td>
        <td nowrap="nowrap">
@@ -471,7 +471,7 @@
        </td>
     </tr>
     <tr>
-       <td>5</td>
+       <td><a name="id_5"/>5</td>
        <td></td>
        <td></td>
        <td nowrap="nowrap">
@@ -491,7 +491,7 @@
        </td>
     </tr>
     <tr>
-       <td>10</td>
+       <td><a name="id_10"/>10</td>
        <td></td>
        <td></td>
        <td nowrap="nowrap">
@@ -511,7 +511,7 @@
     </tr>
     <tr>
        <td></td>
-       <td>10.1</td>
+       <td><a name="id_10.1"/>10.1</td>
        <td></td>
        <td nowrap="nowrap">
           <code>resourceTypeGeneral</code>
@@ -531,10 +531,16 @@
   </table>
 
   In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
-  Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears: 
-  [ID](#id_1)
-  ![identifierProperty](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifier.png) 
-  ![identifierList](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifierLabel.png)
+  Once the information relating to the loaded semantic resource has been entered, the form "** NEW METADATA **" is shown where the user must fill in to add the DataCite metadata: 
+    - [**Identifier**](#id_1), [**identifierType**](#id_1.1):  
+      The user can select in the Type field:
+      ![identifierList](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifierLabel.png)
+      - **DOI**: If you have the DOI for that semantic resource, select DOI and enter it in the Identifier field.
+      - **Other**: If you have another type of identifier, select Other and enter it in the Identifier field.
+      - **None**: If you do not have the DOI for that semantic resource, you can select the tick to request the DOI from the EcoPortal administration.
+        ![identifier](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifier.png)
+     
+    - [**Identifier**](#id_1) and [**identifierType**](#id_1.1)  
   ![creatorsPerson](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsPerson.png)
   ![creatorsOrganization](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsOrganization.png)
   ![titles](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/titles.png)
