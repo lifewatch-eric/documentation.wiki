@@ -141,7 +141,7 @@
        <th>Allowed values, examples, other constraints</th>
     </tr>
     <tr>
-       <td>
+       <td id="id_1">
           1
        </td>
        <td></td>
@@ -532,6 +532,7 @@
 
   In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
   Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears: 
+  [ID](#id_1)
   ![identifierProperty](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifier.png) 
   ![identifierList](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifierLabel.png)
   ![creatorsPerson](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsPerson.png)
