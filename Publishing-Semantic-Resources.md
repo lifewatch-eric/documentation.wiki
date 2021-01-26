@@ -531,8 +531,14 @@
   </table>
 
   In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
-  Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears:  
-
+  Once the information relating to the loaded semantic resource has been filled in, the "**NEW METADATA**" section appears: 
+  ![identifierProperty](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifier.png) 
+  ![identifierList](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifierLabel.png)
+  ![creatorsPerson](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsPerson.png)
+  ![creatorsOrganization](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsOrganization.png)
+  ![titles](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/titles.png)
+  ![publisher-publication-resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/publisher-publication-resource.png)
+  
 
 <a name="howtoupdate"/>
 
