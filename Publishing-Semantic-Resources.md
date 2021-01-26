@@ -531,7 +531,7 @@
   </table>
 
   In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
-  Once the information relating to the loaded semantic resource has been entered, the form "** NEW METADATA **" is shown where the user must fill in to add the DataCite metadata: 
+  Once the information relating to the loaded semantic resource has been entered, the form **"NEW METADATA"** is shown where the user must fill in to add the DataCite metadata: 
     - [**Identifier**](#id_1), [**identifierType**](#id_1.1):  
       The user can select in the Type field:
       ![identifierList](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifierLabel.png)
@@ -540,11 +540,13 @@
       - **None**: If you do not have the DOI for that semantic resource, you can select the tick to request the DOI from the EcoPortal administration.
         ![identifier](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifier.png)
      
-    - [**Identifier**](#id_1) and [**identifierType**](#id_1.1)  
-  ![creatorsPerson](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsPerson.png)
-  ![creatorsOrganization](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsOrganization.png)
-  ![titles](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/titles.png)
-  ![publisher-publication-resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/publisher-publication-resource.png)
+    - [**Creator**](#id_2), [**creatorName**](#id_2.1), [**nameType**](#id_2.2.1), [**givenName**](#id_2.2), [**familyName**](#id_2.3), [**nameIdentifier**](#id_2.4), [**nameIdentifierSchememe**](#id_2.4.1), [**schemeURI**](#id_2.4.2), [**affiliation**](#id_2.5), [**affiliationIdentifier**](#id_2.5.1), [**affiliationIdentifierSche**](#id_2.5.2), [**SchemeURI**](#id_2.5.3)
+      ![creatorsPerson](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsPerson.png)
+      ![creatorsOrganization](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsOrganization.png)
+    - [**Title**](#id_3), [**titleType**](#id_3.1)
+      ![titles](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/titles.png)
+    - [**Publisher**](#id_4), [**PublicationYear**](#id_5), [**ResourceType**](#id_10), [**resourceTypeGeneral**](#id_10.1),
+      ![publisher-publication-resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/publisher-publication-resource.png)
   
 
 <a name="howtoupdate"/>
