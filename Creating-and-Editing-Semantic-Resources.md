@@ -31,8 +31,7 @@
 
 # Creating and Editing Semantic Resource in VocBench
 
-At this moment [VocBench EcoPortal](https://vocbench.lifewatchitaly.eu/vocbench3/) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of Project Manager to the user who has requested it.
-
+At this moment [VocBench EcoPortal](https://vocbench.lifewatchitaly.eu/vocbench3/) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of [Project Manager to the user who has requested it.
 
 To request the creation of a project in **VocBench EcoPortal** the user has two possibilities:
   - If the user wants to use VocBench EcoPortal for the first time he must register at the following [link](https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0). When filling in the form, the user, in addition to reporting some personal data, must specify the following fields:
@@ -46,7 +45,10 @@ To request the creation of a project in **VocBench EcoPortal** the user has two 
 
     ![registration-VocBench-Form](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/registration-VocBench.png)
 
-  - (Se l'untete è già un VB EcoPortal user ...)
+  - If the user is already registered in VocBench EcoPortal and wants to request a new project, it is possible to fill in the form on the [HomePage](https://vocbench.lifewatchitaly.eu/vocbench3/#/Home) by pressing the "Request Project" button.
+
+Projects in VocBench created by the administrator for users have the following default settings:
+
 
 <a name="ecoportaldeployervb"/>
 
