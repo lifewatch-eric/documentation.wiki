@@ -545,7 +545,7 @@
       ![creatorsOrganization](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsOrganization.png)
     - [**Title**](#id_3), [**titleType**](#id_3.1)
       ![titles](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/titles.png)
-    - [**Publisher**](#id_4), [**PublicationYear**](#id_5), [**ResourceType**](#id_10), [**resourceTypeGeneral**](#id_10.1),
+    - [**Publisher**](#id_4), [**PublicationYear**](#id_5), [**ResourceType**](#id_10), [**resourceTypeGeneral**](#id_10.1)
       ![publisher-publication-resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/publisher-publication-resource.png)
   
 
