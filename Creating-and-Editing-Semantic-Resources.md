@@ -31,23 +31,29 @@
 
 # Creating and Editing Semantic Resource in VocBench
 
-At this moment [VocBench EcoPortal](https://vocbench.lifewatchitaly.eu/vocbench3/) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of [Project Manager to the user who has requested it.
+At this moment [VocBench EcoPortal](https://vocbench.lifewatchitaly.eu/vocbench3/) is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of [Project Manager](http://vocbench.uniroma2.it/doc/user/roles_adm.jsf) to the user who has requested it.
 
 To request the creation of a project in **VocBench EcoPortal** the user has two possibilities:
   - If the user wants to use VocBench EcoPortal for the first time he must register at the following [link](https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0). When filling in the form, the user, in addition to reporting some personal data, must specify the following fields:
-    - **Existing semantic resource?**: in this field the **name** and **acronym** of the semantic resource published in **EcoPortal** must be reported. E.g. [Fish Traits Thesaurus (FISHTRAITS)](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS). By default the last submission in EcoPortal is loaded, otherwise specify the version from which to start editing in VocBench.
-      > **NOTE**: To request editing of an EcoPortal semantic resource, you must be the [owner of that resource](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#submitting-a-semantic-resource). 
-    - **New semantic resource?**: If instead you want to create a new project that will be deployed in EcoPortal, the user must fill in this field by entering the name of the project that will be created by the administrator. E.g. FISHTRAITS.  
-      > **NOTE**: In this case it is advisable to specify the **name** that will be used in EcoPortal as the name of the project.
-    - **baseURI**:  The user fills in this field if he has fill in the "New semantic resource" field as it is necessary to specify it for the creation of a project. If instead the "Existing semantic resource" field has been filled in, the user does not need to specify it.
-    - **model** : in this field the user enters the model of the new project which can be [OWL](https://www.w3.org/TR/owl-features/) or [SKOS](https://www.w3.org/TR/skos-reference/).  
-      > **NOTE**: To understand the support of the SKOS model in EcoPortal we recommend reading the following [section](#skossupport).
+    - **Existing semantic resource?**:   
+      In this field the **name** and **acronym** of the semantic resource published in **EcoPortal** must be reported. E.g. [Fish Traits Thesaurus (FISHTRAITS)](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS). By default the last submission in EcoPortal is loaded, otherwise specify the version from which to start editing in VocBench.  
+      NOTE: To request editing of an EcoPortal semantic resource, you must be the [owner of that resource](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#submitting-a-semantic-resource). 
+    - **New semantic resource?**:   
+      If instead you want to create a new project that will be deployed in EcoPortal, the user must fill in this field by entering the name of the project that will be created by the administrator. E.g. FISHTRAITS.  
+      NOTE: In this case it is advisable to specify the **name** that will be used in EcoPortal as the name of the project.
+    - **BaseURI**:    
+      The user fills in this field if he has fill in the "New semantic resource" field as it is necessary to specify it for the creation of a project. If instead the "Existing semantic resource" field has been filled in, the user does not need to specify it.
+    - **Model** :   
+      In this field the user enters the model of the new project which can be [OWL](https://www.w3.org/TR/owl-features/) or [SKOS](https://www.w3.org/TR/skos-reference/).  
+      NOTE: To understand the support of the SKOS model in EcoPortal we recommend reading the following [section](#skossupport).
 
     ![registration-VocBench-Form](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/registration-VocBench.png)
 
   - If the user is already registered in VocBench EcoPortal and wants to request a new project, it is possible to fill in the form on the [HomePage](https://vocbench.lifewatchitaly.eu/vocbench3/#/Home) by pressing the "Request Project" button.
 
 Projects in VocBench created by the administrator for users have the following default settings:
+
+> To understand in detail the different aspects of the user experience on VocBench, we recommend reading at the following [link](http://vocbench.uniroma2.it/doc/user/).
 
 
 <a name="ecoportaldeployervb"/>
