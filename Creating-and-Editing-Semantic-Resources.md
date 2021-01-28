@@ -52,7 +52,7 @@ To request the creation of a project in **VocBench EcoPortal** the user has two 
   - If the user is already registered in VocBench EcoPortal and wants to request a new project, it is possible to fill in the form on the [HomePage](https://vocbench.lifewatchitaly.eu/vocbench3/#/Home) by pressing the "Request Project" button.
 
 Projects in VocBench created by the administrator for users have the following default settings:
-  ![registration-VocBench-Form](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/registration-VocBench.png)
+  ![createProjectCOnf](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/createProject.png)
 
 > To understand in detail the different aspects of the user experience on VocBench, we recommend reading at the following [link](http://vocbench.uniroma2.it/doc/user/).
 
