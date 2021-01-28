@@ -52,13 +52,12 @@ To request the creation of a project in **VocBench EcoPortal** the user has two 
   - If the user is already registered in VocBench EcoPortal and wants to request a new project, it is possible to fill in the form on the [HomePage](https://vocbench.lifewatchitaly.eu/vocbench3/#/Home) by pressing the "Request Project" button.
 
 Projects in VocBench created by the administrator for users have the following default settings:
-  ![createProjectCOnf](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/createProject.png)  
-
+  ![createProjectConf](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/createProject.png)  
 
   - **Project Name**: the name of the project chosen by the user.Any name which can be stored as a folder in the file system is a valid project name. There cannot be projects with the same name.
   - **BaseURI**: any valid ontology URI is accepted. If the uri ends with no trailing # nor /, the default namespace will end with a #. If the URI ends with /, the default namespace will be the same as the baseuri.
   - **Model**: it can be RDFS, OWL, SKOS depending on the model (RDFS and OWL for ontologies, SKOS for thesauri)
-  - **Lexicalization**:it can be RDFS, SKOS, SKOS-XL([not supported by EcoPortal](#skossupport)) depending on the lexicalization model you want to adopt for your data.
+  - **Lexicalization**:it can be RDFS, SKOS, SKOS-XL([not supported by EcoPortal](#skos-xl)) depending on the lexicalization model you want to adopt for your data.
   - **History & Validation & Blacklisting**: track-change mechanism working at triple-level (see [link](http://vocbench.uniroma2.it/doc/user/history_and_validation.jsf))
   - **Repository Access**:
     - **CreateRemote**:creates a repository on a remote triple store. Currently there are configurable settings for RDF4J and GraphDB stores.
