@@ -113,14 +113,9 @@ TODO
       </address>
     </td>
     <td align="center" width="200" height="200">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/.png" alt="vaira"/>
+         
     </td>
-    <td align="center" width="300" height="300">
-      <h3> </h3>
-      <p> <p/>
-      <address>
-       <a href=" "> </a>
-      </address>
+    <td>
     </td>
   </tr>
 </table>
