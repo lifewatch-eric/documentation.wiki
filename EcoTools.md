@@ -46,19 +46,21 @@
 
 ## Home Page
 ![EcoPortal](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoPortal.png)
-**EcoPortal** provides access to commonly used ecological semantic resources and to tools for working with them. EcoPortal allows you to
+<p akign="justify">
+<b>EcoPortal</b> provides access to commonly used ecological semantic resources and to tools for working with them. EcoPortal allows you to:
+</p>
+ * [browse](#browse) the semantic resources;
+ * [search](#search) for a term across multiple semantic resources;
+ * [browse mappings](#mappings) among terms in different semantic resources;
+ * [receive recommendations](#recommender) on which semantic resources are most relevant for a given corpus;
+ * [annotate text](#annotator) with terms from semantic resources;
+ * [search ecological resources](#resourceindex) for a given term;
+ * [browse a selection of projects](#projects) that use EcoPortal resources;
+ * [create and edit semantic resources](#vocbench) with Vocbench Editor.
 
- * [browse](#browse) the semantic resources
- * [search](#search) for a term across multiple semantic resources
- * [browse mappings](#mappings) between terms in different semantic resources
- * [receive recommendations](#recommender) on which semantic resources are most relevant for a corpus
- * [annotate text](#annotator) with terms from semantic resources
- * [search ecological resources](#resourceindex) for a term
- * [browse a selection of projects](#projects) that use EcoPortal resources
- * [create and edit semantic resources](#vocbench) with Vocbench Editor
-
-All information available through the EcoPortal Web site is also available through the [EcoPortal Web service REST API](http://ecoportal.lifewatch.eu:8080/documentation). Please see [REST API documentation](./../Developer) for more information.
-
+<p akign="justify">
+All information available through the EcoPortal website is also available through the <a href="http://ecoportal.lifewatch.eu:8080/documentation" target="_blank">EcoPortal Web service REST API</a>. Please see <a href="./../Developer" target="_blank">REST API documentation</a>for more information.
+</p>
 
 
 <a name="loginecoportal"/>
