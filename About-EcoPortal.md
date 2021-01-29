@@ -150,7 +150,7 @@ You agree that we may terminate or suspend your access to EcoPortal and any acco
 
 Support is available for Questions, Error reports, Feature requests, Ontology submissions, etc.
 
-If you are describing an error, details of how the error occurred, including:
+If you are describing an error, please describe all the details on how the error occurred, including:
 - URL of the page resulting in the error
 - Exact steps to replicate the error
 - Full error message, if any
