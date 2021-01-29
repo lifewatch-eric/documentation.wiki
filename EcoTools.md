@@ -247,6 +247,7 @@ Semantic Resource Metrics in Ecoportal</h2></li></ul>
 </p>
 <h3><b>Statistical Metrics</b></h3>
 <p align="justify">We calculate the following statistics on each semantic resource in EcoPortal:</p>
+<div align="justify">
 <ul>
 <li><b>number of classes</b>: the number of named (not anonymous) classes in the semantic resource;</li>
 <li><b>number of properties</b>: the number of properties or slots in the semantic resource;</li>
@@ -256,60 +257,71 @@ Semantic Resource Metrics in Ecoportal</h2></li></ul>
 <li>for <b>OBO</b> format ontologies, we consider the following relationships as hierarchical relationships: "is-a", "has-part", "inverse" of "develops-from".</li></ul></li>
 <li><b>average number of siblings</b>: the average number of siblings at one level in the tree;</li>
 <li><b>maximum number of siblings</b>: the maximum number of siblings in the semantic resource.</li>
+</ul>
+</div>
 
+<h3><b>Quality-Control and Quality-Assurance Metrics</b></h3>
+<p align="justify">We calculate the following metrics that may give some indication of the quality of the semantic resource and help semantic resource authors improve the quality. To improve their usefulness, we limit the size of lists for any one of these metrics to 200. Semantic resources with more than 200 classes in a category will still have the total number of classes in that category counted, but no list will be available.
+</p>
+<div align="justify">
+<ul>
+<li><b>classes with only one subclass</b>: a list of classes that have only one subclass in the is-a hierarchy. While technically there is no problem in having only one subclass, this situation often indicates that either the hierarchy is under-specified, or the distinction between the class and the subclass is not appropriate;</li>
+<li><b>classes with more than 25 subclasses</b>: a list of classes that have more than direct subclasses. A class that has more than 25 subclasses is a candidate for additional distinctions and categorization are needed;</li>
+<li><b>classes with no definition</b>: a list of classes that have no value for the definition property. For ontologies in <b>OBO</b> and <b>RRF</b> formats, the property for definition is part of the language. For <b>OWL</b> ontologies, the authors specify this property as part of the ontology metadata (the default is "skos:definition").</li>
+</ul>
+</div>
 
+<h3><b>Metrics computation and semantic resource metadata</b></h3>
+<p align="justify"> When EcoPortal loads and parses a version of a semantic resource, it then starts a process that calculates the metrics and stores the values as part of the metadata about that semantic resource version.
+<br/>
+Metric generation relies on the following information being specified in the <b>BioPortal ontology metadata</b>:</p>
+<div align="justify">
+<ul>
+<li><b>For OBO and RRF ontologies</b>:
+   <ul><li>property used to specify the authors of a class</li></ul></li>
+<li><b>For OWL ontologies</b>:
+   <ul><li>property used to specify preferred name (default "rdfs:label", and if not specified, then "rdf:ID");</li>
+<li>property used to specify synonyms (default "skos:altLabel");</li>
+<li>property used to specify the definition of a class (default "skos:definition");</li>
+<li>property used to specify the author of a class (default `dc:creator`)</li></ul></li></ul></div>
 
+<h3><b>Representing metrics </b></h3>
+<p align="justify">The metrics in EcoPortal are stored as part of the <b>BioPortal ontology metadata</b>. Specifically, each instance of the "OMV:Ontology" class, which describes the metadata about a single semantic resource version, has a number of properties that store the metrics. Some of these properties are imported from the <b>Ontology Metadata Vocabulary</b>, OMV (the "omv:" prefix) and the rest are defined locally in the <b>BioPortal Metadata Ontology</b> (the metrics: prefix). These properties include:
+</p>
+<div align="justify">
+<ul>
+<li>OMV:numberOfClasses</li>
+<li>OMV:numberOfProperties</li>
+<li>OMV:numberOfAxioms</li>
+<li>OMV:numberOfIndividuals</li>
+<li>metrics:averageNumberOfSiblings</li>
+<li>metrics:maximumNumberOfSiblings</li>
+<li>metrics:classesWithNoDocumentation</li>
+<li>metrics:maximumDepth</li>
+<li>metrics:preferredMaximumSubclassLimit</li>
+<li>metrics:classesWithSingleSubclass</li>
+<li>metrics:classesWithNoAuthor</li>
+<li>metrics:classesWithMoreThanXSubclasses</li>
+<li>metrics:classesWithMoreThanOnePropertyValueForPropertyWithUniqueValue</li>
+</ul></div>
 
+<h3><b>Accessing metrics </b></h3>
+<p align="justify"> EcoPortal users will be able to access semantic resource metrics in two ways:</p>
+<div align="justify">
+<ul>
+<li>through the EcoPortal user interface, as part of the <a href="http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS">Semantic resource Details tab</a></li>
+<li>through a dedicated <b>REST</b> service that returns a <b>JSON</b></li>
+</ul></div>
 
-      * ## Quality-Control and Quality-Assurance Metrics
-        We calculate the following metrics that may give some indication of the quality of the semantic resource and help semantic resource authors improve the quality. To improve their usefulness, we limit the size of lists for any one of these metrics to 200. Semantic resources with more than 200 classes in a category will still have the total number of classes in that category counted, but no list will be available.
+<h3><b>REST service access </b></h3>
+<p align="justify"> Applications can use the following <b>REST</b> service to access metrics information for a specific semantic resource version.  
+<br/>
+Example: http://ecoportal.lifewatchitaly.eu:8080/ontologies/FISHTRAITS/metrics?apikey=YourAPIKey  
+<br/> 
+The service returns a <b>JSON</b> that contains the version id for the semantic resource and the values for the metrics that have values computed for them:  
+</p>
 
-         - **classes with only one subclass**: a list of classes that have only one subclass in the is-a hierarchy. While technically there is no problem in having only one subclass, this situation often indicates that either the hierarchy is under-specified, or the distinction between the class and the subclass is not appropriate.
-         - **classes with more than 25 subclasses**: a list of classes that have more than direct subclasses. A class that has more than 25 subclasses is a candidate for additional distinctions and categorization are needed.
-         - **classes with no definition**: a list of classes that have no value for the definition property. For ontologies in **OBO** and **RRF** formats, the property for definition is part of the language. For **OWL** ontologies, the authors specify this property as part of the ontology metadata (the default is `skos:definition`).
-
-      * ## Metrics computation and semantic resource metadata
-        When EcoPortal loads and parses a version of a semantic resource, it then starts a process that calculates the metrics and stores the values as part of the metadata about that semantic resource version.  
-        Metric generation relies on the following information being specified in the **BioPortal ontology metadata**:
-          - **For OBO and RRF ontologies**:
-            - property used to specify the authors of a class
-          - **For OWL ontologies:**
-            - property used to specify preferred name (default `rdfs:label`, and if not specified, then `rdf:ID`)
-            - property used to specify synonyms (default `skos:altLabel`)
-            - property used to specify the definition of a class (default `skos:definition`)
-            - property used to specify the author of a class (default `dc:creator`)
-
-      * ## Representing metrics 
-        The metrics in EcoPortal are stored as part of the **BioPortal ontology metadata**. Specifically, each instance of the `OMV:Ontology` class, which describes the metadata about a single semantic resource version, has a number of properties that store the metrics. Some of these properties are imported from the **Ontology Metadata Vocabulary**, OMV (the `omv:` prefix) and the rest are defined locally in the **BioPortal Metadata Ontology** (the metrics: prefix). These properties include:
-
-          - `OMV:numberOfClasses`
-          - `OMV:numberOfProperties`
-          - `OMV:numberOfAxioms`
-          - `OMV:numberOfIndividuals`
-          - `metrics:averageNumberOfSiblings`
-          - `metrics:maximumNumberOfSiblings`
-          - `metrics:classesWithNoDocumentation`
-          - `metrics:maximumDepth`
-          - `metrics:preferredMaximumSubclassLimit`
-          - `metrics:classesWithSingleSubclass`
-          - `metrics:classesWithNoAuthor`
-          - `metrics:classesWithMoreThanXSubclasses`
-          - `metrics:classesWithMoreThanOnePropertyValueForPropertyWithUniqueValue`
-
-      * ## Accessing metrics
-        EcoPortal users will be able to access semantic resource metrics in two ways:
-
-          - through the EcoPortal user interface, as part of the [Semantic resource Details tab](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS) 
-          - through a dedicated **REST** service that returns a **JSON**
-
-      * ## REST service access
-        Applications can use the following **REST** service to access metrics information for a specific semantic resource version.  
-
-          - Example: http://ecoportal.lifewatchitaly.eu:8080/ontologies/FISHTRAITS/metrics?apikey=YourAPIKey  
-   
-        The service returns a **JSON** that contains the version id for the semantic resource and the values for the metrics that have values computed for them:  
-
-        ```json
+        json
         {
          "id": "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1/metrics",
          "classes": 2,
@@ -339,160 +351,154 @@ Semantic Resource Metrics in Ecoportal</h2></li></ul>
                 "@vocab": "http://data.bioontology.org/metadata/"
          }
         }
-        ```
-
-        If a given semantic resource has more than 200 classes identified for any single metric, then that metric will provide a parsable error message in place of the class list. Two statuses are available:
-          - **limitpassed**: signifies that the 200 class limit was reached and passed, presents this error followed by the total number of classes in the semantic resource that matches this metric.
-          - **alltriggered**: Every class in the semantic resource matched this metric. 
+        
+<p align="justify"> If a given semantic resource has more than 200 classes identified for any single metric, then that metric will provide a parsable error message in place of the class list. Two statuses are available:</p>
+<div>
+<ul><li><b>limitpassed</b>: signifies that the 200 class limit was reached and passed, presents this error followed by the total number of classes in the semantic resource that matches this metric;</li>
+<li><b>alltriggered</b>: every class in the semantic resource matched this metric. </li>
+</ul></div>
      
-<a name="search"/>
+<ul><li><h2>
+<a id="search" name="search" class="anchor" href="#search" aria-hidden="true"></a>Search</h2></li></ul>
+<p align="justify">Enter text and find terms across multiple terminologies that contain this text. The names, ids, synonyms, properties for a term are searched for matches to the entered text, and the best match (only) from each semantic resource is displayed.
+<br/>
+<b>To find a term in any semantic resources</b> enter the name of the term in the search box and simply hit the <b>Search button</b>. The system looks for matches in the term name, synonyms, term ids, and in property values. You can filter the returned values by semantic resource or by the type of match by selecting one of the filter links in the output table. If you want to search only in a <b>subset of semantic resources</b> you can specify the desired semantic resources in the Semantic Resources box. (Note that it is no faster to search a subset than to search all semantic resources.) Simply type the semantic resource name or acronym to choose the desired semantic resource. You can also select a set of semantic resources from a list of all semantic resources using the “select from list” link.
+<br/>
+Note that, for performance reasons, only the top 100 matches (that is, matched semantic resources) are returned. If one or more semantic resources are specified in the Semantic Resource box, all matches are returned.
+<br/>
+To search programmatically see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_search">Search REST API documentation</a>.
+</p>
 
-* ## Search
+<ul><li><h2>
+<a id="resourceindex" name="resourceindex" class="anchor" href="#resourceindex" aria-hidden="true"></a>Resource Index</h2></li></ul>
+<p align="justify">The resource index is a pre-calculated set of annotations of selected biomedical resources. We have used the Annotator web service to annotate these resources with all terms in all semantic resources in EcoPortal. To retrieve records annotated with a specific semantic resource term, select the term in the search box and press the "Search" button.
+<br/>
+<b>To access annotations for resources programmatically</b>, please see our <a href="https://www.bioontology.org/wiki/Resource_Index_REST_Web_Service_User_Guide#Resources_Service">Resource Index REST API documentation</a>.
+<br/>
+Further information on semantic resource-based search and mining of biomedical resources is available in:
+</p>
+<div align="justify">
+<ul>
+<li><a href="https://www.ncbi.nlm.nih.gov/pubmed/21918645">Jonquet et al Web Semant. 2011 Sep 1</a>;</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/pubmed/21550421">LePendu et al J Biomed Inform. 2011 Dec</a>;</li>
+<li><a href="https://www.ncbi.nlm.nih.gov/pubmed/22494789">Liu et al J Am Med Inform Assoc. 2012 Apr 11</a>;</li>
+</ul></div>
+<p align="justify">If you know of a publicly available ecological resource that you would like to see in the Resource Index please send a request to include it to service.centre@lifewatch.eu.
+</p>
 
-   Enter text and find terms across multiple terminologies that contain this text. The names, ids, synonyms, properties for a term are searched for matches to the entered text, and the best match (only) from each semantic resource is displayed.
+<ul><li><h2>
+<a id="mappings" name="mappings" class="anchor" href="#mappings" aria-hidden="true"></a>Mappings</h2></li></ul>
+<p align="justify"> Mappings are associations between two or more terms in different semantic resources. This association typically, but not always, represents a degree of similarity between the terms. The author of the mapping defines the semantics of a particular mapping. It is also usual for a mapping to be bi-directional, but again, this is not required.  
+<br/>
+To <b>browse mappings</b> for an semantic resource, select the semantic resource from the drop-down list. You will then see a table showing all semantic resources for which at least one mapping exists between that semantic resource and the semantic resource you selected. Select an semantic resource from this table to browse the mappings between the two semantic resources.
+<br/>
+To <b>access mappings programmatically</b>, please see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#Mapping">Mappings REST API documentation</a>.
+<br/>
+The following subsections show the mapping sources and common relationships in EcoPortal, with examples of different mappings already existing in EcoPortal.
+</p>
 
-   **To find a term in any semantic resources** enter the name of the term in the search box and simply hit the **Search button**. The system looks for matches in the term name, synonyms, term ids, and in property values. You can filter the returned values by semantic resource or by the type of match by selecting one of the filter links in the output table. If you want to search only in a **subset of semantic resources** you can specify the desired semantic resources in the Semantic Resources box. (Note that it is no faster to search a subset than to search all semantic resources.) Simply type the semantic resource name or acronym to choose the desired semantic resource. You can also select a set of semantic resources from a list of all semantic resources using the “select from list” link.
+<ul><li><h2>
+<a id="mappingsources" name="mappingsources" class="anchor" href="#mappingsources" aria-hidden="true"></a>Mapping Sources</h2></li>
+<ul>
+<li><a href="https://www.bioontology.org/">The National Center for Biomedical Ontology (NCBO)</a></li>
+<ul>
+<li><b>NCBO lexical mapping (loom)</b>: mappings were generated by the <b>LOOM algorithm</b> automatically based on close lexical match between preferred names of terms or a preferred name and a synonym. The lexical match involves removing white-space and punctuation from labels. Any labels with no more than 3 characters are excluded. These mappings are represented by the mapping relationship "skos:closeMatch".</li>
+<li><b>NCBO Identical URI (loom)</b>: mapping for terms with the same URI from different semantic resources. These mappings are represented by the mapping relationship "skos:exactMatch".</li>
+</ul>
+<li><a href="https://www.nlm.nih.gov/research/umls/">Unified Medical Language System (UMLS)</a></li>
+<ul>
+<li><b>NLM UMLS (CUI)</b>: mappings between terms from different semantic resources that were created automatically, linking terms with the same UMLS concept unique identifier (CUI). The CUIs are assigned to terms in the UMLS by editors at the NLM. These mappings are represented by the mapping relationship "skos:closeMatch".</li>
+<li><b>NLM UMLS (MRMAP)</b>: ,appings between terms from the UMLS MRMAP.RRF data.  These mappings are represented by the mapping relationship "skos:closeMatch".</li>
+</ul>
+<li><a href="http://obofoundry.org/">The Open Biological and Biomedical Ontologies (OBO)</a></li>
+<ul>
+<li><b>OBO xref</b>: mappings between semantic resource terms related by an OBO xref property. These mappings are represented by the mapping relationship "skos:relatedMatch". See also <a href="http://obofoundry.org/index.cgi?show=mappings">OBO mappings</a>.</li>
+</ul></ul></div>
 
-   Note that, for performance reasons, only the top 100 matches (that is, matched semantic resources) are returned. If one or more semantic resources are specified in the Semantic Resource box, all matches are returned.
-To search programmatically see our [Search REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_search).
+<ul><li><h2>
+<a id="mappingrelationships" name="mappingrelationships" class="anchor" href="#mappingrelationships" aria-hidden="true"></a>Mapping Relationships</h2></li>
+<p align="justify">There are mappings of the following types in EcoPortal:</p>
+<div align="justify">
+<ul><li><b>identical</b>, the same:<a href="https://www.w3.org/2002/07/owl#sameAs/">owl:sameAs</a></li>
+<ul><li><b>Definition</b> (from <a href="https://www.w3.org/TR/owl-ref/#sameAs-def">OWL</a>): "owl:sameAs" is used to state that two URI references refer to the same individual</li></ul>
+<li><b>related</b> (but not necessarily similar):<a href="https://www.w3.org/2000/01/rdf-schema#seeAlso">rdfs:seeAlso</a></li>
+<ul><li><b>Definition</b> (from <a href="https://www.w3.org/TR/2000/CR-rdf-schema-20000327/#s2.3.4">RDFS</a>): the property "rdfs:seeAlso" specifies a resource that might provide additional information about the subject resource.</li></ul>
+<li><b>related match</b>:<a href="https://www.w3.org/2004/02/skos/core#relatedMatch">skos:relatedMatch</a></li>
+<ul>
+<li><b>Definition</b> (from <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS-REFERENCE</a>): the property "skos:relatedMatch" is used to state an associative mapping link between two concepts; "skos:relatedMatch" is a sub-property of "skos:mappingRelation".</li>
+<li><b>Symmetry</b> "skos:relatedMatch" is an instance of "owl:SymmetricProperty"; for bidirectional mappings between "<conceptA>" and "<conceptB>" that are "rdf:type skos:Concept":
+<br/>"<conceptA> skos:relatedMatch <conceptB>"
+<br/>"<conceptB> skos:relatedMatch <conceptA>"
+</li>
+</ul>
 
+<li><b>close match</b>:<a href="https://www.w3.org/2004/02/skos/#closeMatch">skos:closeMatch</a></li>
+<ul>
+<li><b>Definition</b> (from <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS-REFERENCE</a>): the property "skos:closeMatch" is used to link two concepts that are sufficiently similar that they can be used interchangeably in some information retrieval applications. In order to avoid the possibility of "compound errors" when combining mappings across more than two concept schemes, "skos:closeMatch" is not declared to be a transitive property. The "skos:closeMatch" is a sub-property of "skos:mappingRelation".</li>
+<li><b>Symmetry</b> "skos:closeMatch" is an instance of "owl:SymmetricProperty"; for bidirectional mappings between "<conceptA>" and "<conceptB>" that are "rdf:type skos:Concept":
+<br/>"<conceptA> skos:closeMatch <conceptB>"
+<br/>"<conceptB> skos:closeMatch <conceptA>"
+</li>
+</ul>
 
-<a name="resourceindex"/>
+<li><b>exact match</b>:<a href="https://www.w3.org/2004/02/skos/#exactMatch">skos:exactMatch</a></li>
+<ul>
+<li><b>Definition</b> (from <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS-REFERENCE</a>): the property "skos:exactMatch" is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications. The "skos:exactMatch" it is a sub-property of "skos:closeMatch" and, in addition, it is an instance of "owl:TransitiveProperty". Also, "skos:exactMatch" is disjoint with each of the properties "skos:relatedMatch", "skos:broadMatch" and "skos:narrowMatch".</li>
+<li><b>Symmetry</b> "skos:exactMatch" is an instance of "owl:SymmetricProperty"; for bidirectional mappings between "<conceptA>" and "<conceptB>" that are "rdf:type skos:Concept":
+<br/>"<conceptA> skos:exactMatch <conceptB>"
+<br/>"<conceptB> skos:exactMatch <conceptA>"
+</li>
+</ul>
+</div>
 
-* ## Resource Index
+<ul><li><h2>
+<a id="recommender" name="recommender" class="anchor" href="#recommender" aria-hidden="true"></a>Recommender</h2></li>
+<p align="justify">The Recommender takes as input a text or a list of keywords and suggests appropriate semantic resources for it. The semantic resource ranking algorithm used by the Recommender evaluates the adequacy of each semantic resource to the input using a combination of four evaluation criteria:</p>
+<div align="justify"><ul>
+<li><b>Coverage</b>: at what extent the semantic resource represents the input? The Recommender invokes the NCBO Annotator service to obtain all the annotations for the input and then uses those annotations to compute a coverage score for each semantic resource.</li>
+<li><b>Acceptance</b>: how well-known and trusted is the semantic resource by the ecological community? The number of visits to the semantic resource page in EcoPortal and the presence or absence of the semantic resource in UMLS are used to compute an acceptance score for each semantic resource.</li>
+<li><b>Detail of knowledge</b>: what is the level of detail provided by the semantic resource for the input data? It is computed using the number of definitions, synonyms and properties of the semantic resource classes that cover the input data.</li>
+<li><b>Specialization</b>: how specialized is the semantic resource to the input data’s domain? It is calculated using the number and type of the annotations done with the semantic resource and the position of each annotated class in the semantic resource hierarchy. The result is normalized by the size of the semantic resource, in order to identify small semantic resources that are specialized to the input data.</li>
+</ul></div>
+<p align="justify">For each of these four criteria, a score is computed. Then, the scores obtained are weighted and aggregated into a final score for the semantic resource. The default weights used to aggregate the scores can be changed at the advanced options section.
+<br/>
+Note that besides the output of the semantic resource, which returns a ranked list of semantic resources, the Recommender also has an semantic resource sets output, which allows to find those semantic resource sets that improve the coverage provided by individual semantic resources.
+<br/>
+To retrieve semantic resource recommendations programmatically, please see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_recommender" target="_blank">Ontology Recommender REST API documentation</a>.
+<br/>
+To cite the NCBO Ontology Recommender, please use: <a href="https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0128-y" target="_blank">Martínez-Romero, M., Jonquet, C., O’Connor, M. J., Graybeal, J., Pazos, A., Musen, M. A. (2017). NCBO Ontology Recommender 2.0: An Enhanced Approach For Biomedical Ontology Recommendation. Journal of Biomedical Semantics, 8(21), 1-22</a>
+</p>
 
-   The resource index is a pre-calculated set of annotations of selected biomedical resources. We have used the Annotator web service to annotate these resources with all terms in all semantic resources in EcoPortal. To retrieve records annotated with a specific semantic resource term, select the term in the search box and press the "Search" button.
-
-   **To access annotations for resources programmatically**, please see our [Resource Index REST API documentation](https://www.bioontology.org/wiki/Resource_Index_REST_Web_Service_User_Guide#Resources_Service).
-
-   Further information on semantic resource-based search and mining of biomedical resources is available in:
-   - [Jonquet et al Web Semant. 2011 Sep 1](https://www.ncbi.nlm.nih.gov/pubmed/21918645);
-   - [LePendu et al J Biomed Inform. 2011 Dec](https://www.ncbi.nlm.nih.gov/pubmed/21550421);
-   - [Liu et al J Am Med Inform Assoc. 2012 Apr 11](https://www.ncbi.nlm.nih.gov/pubmed/22494789)
-
-   If you know of a publicly available ecological resource that you would like to see in the Resource Index please send a request to include it to service.centre@lifewatch.eu .
-
-
-<a name="mappings"/>
-
-* ## Mappings
-
-   Mappings are associations between two or more terms in different semantic resources. This association typically, but not always, represents a degree of similarity between the terms. The author of the mapping defines the semantics of a particular mapping. It is also usual for a mapping to be bi-directional, but again, this is not required.  
-
-   To **browse mappings** for an semantic resource, select the semantic resource from the drop-down list. You will then see a table showing all semantic resources for which at least one mapping exists between that semantic resource and the semantic resource you selected. Select an semantic resource from this table to browse the mappings between the two semantic resources.
-
-   **To access mappings programmatically**, please see our [Mappings REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#Mapping).
-
-   The following subsections show the mapping sources and common relationships in EcoPortal, with examples of different mappings already existing in EcoPortal.
-
-
-  <a name="mappingsources"/>
-
-  * ### Mapping Sources
-  
-    * [The National Center for Biomedical Ontology (NCBO)](https://www.bioontology.org/)
-      * **NCBO lexical mapping (loom)**: Mappings were generated by the **LOOM algorithm** automatically based on close lexical match between preferred names of terms or a preferred name and a synonym. The lexical match involves removing white-space and punctuation from labels. Any labels with no more than 3 characters are excluded. These mappings are represented by the mapping relationship `skos:closeMatch`.
-      * **NCBO Identical URI (loom)**: Mapping for terms with the same URI from different semantic resources. These mappings are represented by the mapping relationship `skos:exactMatch`.
-
-    * [Unified Medical Language System (UMLS)](https://www.nlm.nih.gov/research/umls/)
-      * **NLM UMLS (CUI):**: Mappings between terms from different semantic resources that were created automatically, linking terms with the same UMLS concept unique identifier (CUI). The CUIs are assigned to terms in the UMLS by editors at the NLM. These mappings are represented by the mapping relationship `skos:closeMatch`.
-      * **NLM UMLS (MRMAP)**: Mappings between terms from the UMLS MRMAP.RRF data.  These mappings are represented by the mapping relationship `skos:closeMatch`.
-
-    * [The Open Biological and Biomedical Ontologies (OBO)](http://obofoundry.org/)
-      * **OBO xref**: Mappings between semantic resource terms related by an OBO xref property. These mappings are represented by the mapping relationship `skos:relatedMatch`. See also, [OBO mappings](http://obofoundry.org/index.cgi?show=mappings).
-
-  <a name="mappingrelationships"/>
-
-  * ### Mapping Relationships
-
-    There are mappings of the following types in EcoPortal:
-    * **identical**, the same:[owl:sameAs](https://www.w3.org/2002/07/owl#sameAs/)
-      * **Definition** (from [OWL](https://www.w3.org/TR/owl-ref/#sameAs-def)): `owl:sameAs` is used to state that two URI references refer to the same individual
-
-    * **related** (but not necessarily similar):[rdfs:seeAlso](https://www.w3.org/2000/01/rdf-schema#seeAlso)
-      * **Definition** (from [RDFS](https://www.w3.org/TR/2000/CR-rdf-schema-20000327/#s2.3.4)): The property `rdfs:seeAlso` specifies a resource that might provide additional information about the subject resource.
-
-    * **related match**:[skos:relatedMatch](https://www.w3.org/2004/02/skos/core#relatedMatch)
-      * **Definition** (from [SKOS-REFERENCE](https://www.w3.org/TR/skos-reference/#mapping)): The property `skos:relatedMatch` is used to state an associative mapping link between two concepts; `skos:relatedMatch` is a sub-property of `skos:mappingRelation`.
-      * **Symmetry**: `skos:relatedMatch` is an instance of `owl:SymmetricProperty`; for bidirectional mappings between `<conceptA>` and `<conceptB>` that are `rdf:type skos:Concept`:
-
-       > `<conceptA> skos:relatedMatch <conceptB> .`  
-       > `<conceptB> skos:relatedMatch <conceptA> .`
-
-    * **close match:**:[skos:closeMatch](https://www.w3.org/2004/02/skos#closeMatch)
-      * **Definition** (from [SKOS-REFERENCE](https://www.w3.org/TR/skos-reference/#mapping)): The property `skos:closeMatch` is used to link two concepts that are sufficiently similar that they can be used interchangeably in some information retrieval applications. In order to avoid the possibility of "compound errors" when combining mappings across more than two concept schemes, `skos:closeMatch` is not declared to be a transitive property. The `skos:closeMatch` is a sub-property of `skos:mappingRelation`.
-      * **Symmetry**: `skos:closeMatch` is an instance of `owl:SymmetricProperty`; for bidirectional mappings between `<conceptA>` and `<conceptB>` that are `rdf:type skos:Concept`:
-
-       > `<conceptA> skos:closeMatch <conceptB> .`  
-       > `<conceptB> skos:closeMatch <conceptA> .`
-
-    * **exact match:**:[skos:exactMatch](https://www.w3.org/2004/02/skos#exactMatch)
-      * **Definition** (from [SKOS-REFERENCE](https://www.w3.org/TR/skos-reference/#mapping)): The property `skos:exactMatch` is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications. The `skos:exactMatch` it is a sub-property of `skos:closeMatch` and, in addition, it is an instance of `owl:TransitiveProperty`. Also, `skos:exactMatch` is disjoint with each of the properties `skos:relatedMatch`, `skos:broadMatch` and `skos:narrowMatch`.
-      * **Symmetry**: `skos:exactMatch` is an instance of owl:SymmetricProperty; for bidirectional mappings between `<conceptA>` and `<conceptB>` that are `rdf:type skos:Concept`:
-
-       > `<conceptA> skos:exactMatch <conceptB> .`  
-       > `<conceptB> skos:exactMatch <conceptA> .`
-
-
-
-<a name="recommender"/>
-
-* ## Recommender
-
-   The Recommender takes as input a text or a list of keywords and suggests appropriate semantic resources for it.
-   The semantic resource ranking algorithm used by the Recommender evaluates the adequacy of each semantic resource to the input using a combination of four evaluation criteria:
-    * **Coverage**: At what extent the semantic resource represents the input? The Recommender invokes the NCBO Annotator service to obtain all the annotations for the input and then uses those annotations to compute a coverage score for each semantic resource.
-    * **Acceptance**: How well-known and trusted is the semantic resource by the ecological community? The number of visits to the semantic resource page in EcoPortal and the presence or absence of the semantic resource in UMLS are used to compute an acceptance score for each semantic resource.
-    * **Detail of knowledge**: What is the level of detail provided by the semantic resource for the input data? It is computed using the number of definitions, synonyms and properties of the semantic resource classes that cover the input data.
-    * **Specialization**: How specialized is the semantic resource to the input data’s domain? It is calculated using the number and type of the annotations done with the semantic resource and the position of each annotated class in the semantic resource hierarchy. The result is normalized by the size of the semantic resource, in order to identify small semantic resources that are specialized to the input data.
-
-   For each of these four criteria, a score is computed. Then, the scores obtained are weighted and aggregated into a final score for the semantic resource. The default weights used to aggregate the scores can be changed at the advanced options section.
-
-   Note that besides the output of the semantic resource, which returns a ranked list of semantic resources, the Recommender also has an semantic resource sets output, which allows to find those semantic resource sets that improve the coverage provided by individual semantic resources.
-
-   To retrieve semantic resource recommendations programmatically, please see our [Ontology Recommender REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_recommender).
-
-   To cite the NCBO Ontology Recommender, please use:  
-[Martínez-Romero, M., Jonquet, C., O’Connor, M. J., Graybeal, J., Pazos, A., Musen, M. A. (2017). NCBO Ontology Recommender 2.0: An Enhanced Approach For Biomedical Ontology Recommendation. Journal of Biomedical Semantics, 8(21), 1-22](https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0128-y)
-
-
-
-<a name="annotator"/>
-
-* ## Annotator
-
-   To **generate annotations** for text, simply enter text in the box and press the submit button. The system matches words in the text to terms in semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and ids.
+<ul><li><h2>
+<a id="annotator" name="annotator" class="anchor" href="#annotator" aria-hidden="true"></a>Annotator</h2></li>
+<p align="justify">To <b>generate annotations</b> for text, simply enter text in the box and press the submit button. The system matches words in the text to terms in semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and ids.
+<br/>
 In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF) the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. You use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match.
+<br/>
+To generate annotations programmatically see the <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator" target="_blank">REST API documentation</a>.
+<br/>
+Further information about the workings of the Annotator is available at <a href="https://www.ncbi.nlm.nih.gov/pubmed/19761568" target="_blank">Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14 </a>
+</p>
 
-   To generate annotations programmatically see the [REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator).
-
-   Further information about the workings of the Annotator is available at [Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14](https://www.ncbi.nlm.nih.gov/pubmed/19761568) 
-
-
-
-<a name="projects"/>
-
-* ## Projects
-
-   This page shows selected projects which make use of EcoPortal technology. To add your project to this list press the "Create New Project" button. You must be logged in to EcoPortal to create a new project. 
-
-
-<a name="vocbench"/>
-
-- ## Vocbench
-  Vocbench is a web-based, multilingual, collaborative development platform for managing [OWL](https://www.w3.org/TR/owl2-overview/) ontologies, [SKOS](https://www.w3.org/TR/skos-reference/)(/[XL](https://www.w3.org/TR/skos-reference/skos-xl.html)) thesauri, [Ontolex-lemon](https://www.w3.org/2016/05/ontolex/) lexicons and generic RDF datasets.
-
-  Designed to meet the needs of semantic web and linked data environments, VocBench development has also been driven by the feedback gathered from a [community of users](http://vocbench.uniroma2.it/support/community.jsf) made of public organizations, companies and independent users looking for open source solutions for maintaining their ontologies, thesauri, code lists and authority resources.
-
-  VocBench business and data access layers are realized by [Semantic Turkey](http://semanticturkey.uniroma2.it/), an open-source platform for Knowledge Acquisition and Management realized by the [ART Research Group](http://art.uniroma2.it/) at the [University of Rome Tor Vergata](http://www.uniroma2.it/).
+<ul><li><h2>
+<a id="projects" name="projects" class="anchor" href="#projects" aria-hidden="true"></a>Projects</h2></li>
+<p align="justify">This page shows selected projects which make use of EcoPortal technology. To add your project to this list press the "Create New Project" button. You must be logged in to EcoPortal to create a new project. 
+</p>
+<ul><li><h2>
+<a id="vocbench" name="vocbench" class="anchor" href="#vocbench" aria-hidden="true"></a>Vocbench</h2></li>
+<p align="justify">Vocbench is a web-based, multilingual, collaborative development platform for managing <a href="https://www.w3.org/TR/owl2-overview/" target="_blank">OWL</a> ontologies, <a href="https://www.w3.org/TR/skos-reference/" target="_blank">SKOS</a>(/[<a href="https://www.w3.org/TR/skos-reference/skos-xl.html/" target="_blank">XL</a>) thesauri, <a href="https://www.w3.org/2016/05/ontolex/" target="_blank">Ontolex-lemon</a> lexicons and generic RDF datasets.
+<br/>
+Designed to meet the needs of semantic web and linked data environments, VocBench development has also been driven by the feedback gathered from a <a href="http://vocbench.uniroma2.it/support/community.jsf" target="_blank">community of users</a> made of public organizations, companies and independent users looking for open source solutions for maintaining their ontologies, thesauri, code lists and authority resources.
+<br/>
+ VocBench business and data access layers are realized by <a href="http://semanticturkey.uniroma2.it/" target="_blank">Semantic Turkey</a>, an open-source platform for Knowledge Acquisition and Management realized by the <a href="http://art.uniroma2.it/" target="_blank">ART Research Group</a> at the <a href="http://www.uniroma2.it/" target="_blank">University of Rome Tor Vergata</a>].
 EcoPortal uses Vocbench as an editor for its resources with a customized version (v.8.0.2-beta.0).
-
-  The `VocBench tool` is present in the portal within the NavBar "Tool" menu.
-
-  The official documentation of VocBench can be consulted at the following [link](http://vocbench.uniroma2.it/doc/).
-  For a detailed description of the VocBench version for EcoPortal, please refer to the following [page](https://github.com/lifewatch-eric/documentation/wiki/Creating-and-Editing-Semantic-Resources).
-
-  > Note: At this moment it is not possible to make a single registration on EcoPortal and VocBench for now you have to register for both services. Improvement in [OntoPortal3.0](https://ontoportal.org/ontoportal-virtual-appliance-release-3-0-is-here/).
+<br/>
+The "VocBench tool" is present in the portal within the NavBar "Tool" menu.
+<br/>
+The official documentation of VocBench can be consulted at the following <a href="http://vocbench.uniroma2.it/doc/" target="_blank">link</a>.
+For a detailed description of the VocBench version for EcoPortal, please refer to the following <a href="https://github.com/lifewatch-eric/documentation/wiki/Creating-and-Editing-Semantic-Resources" target="_blank">page</a>.
+<br/>
+Note: At this moment it is not possible to make a single registration on EcoPortal and VocBench for now you have to register for both services. Improvement in <a href="https://ontoportal.org/ontoportal-virtual-appliance-release-3-0-is-here/" target="_blank">OntoPortal3.0</a>.
   
   
 
