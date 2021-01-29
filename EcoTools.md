@@ -94,23 +94,23 @@ Browse our library of ecological semantic resources and submit your own semantic
 <br/>If submitters want to control who can browse the terms in their semantic resources, they can mark such semantic resources with visibility “Private” or “Licensed”. In order to browse the terms in these semantic resources you must be <z href="#loginecoportal">logged</a> in EcoPortal and have access to the semantic resource.
 <br/>For <b>private semantic resources</b>, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter (contact information is available on the semantic resource summary page). <br/>For <b>licensed semantic resource</b>, the submitter indirectly controls the access. When you attempt to access a licensed semantic resource, the system will prompt you to enter the license information required by the submitter. Once you put the required information, the system will allow you to access that licensed semantic resource. 
 </br>Moreover, there are <b>"summary only" semantic resources</b>. The terms for such semantic resources are not available in EcoPortal at all. You should contact the submitter for more information about these semantic resources.
-<br/>To access semantic resources programmatically, see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints" target="_blank">Resources REST API documentation</a>(then take a look under Media Types).
+<br/>To access semantic resources programmatically, see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints" target="_blank">Resources REST API documentation</a> (then take a look under Media Types).
 </p>
    <a name="vieweditmappings"/>
 
    * ## Viewing and editing Mappings
 
-     To view all mappings for a semantic resource, choose the semantic resource from the Browse page and then select "Mappings" from the drop-down list.
+<p align="justify">To view all mappings for a semantic resource, choose the semantic resource from the "Browse" page and then select "Mappings" from the dropdown list.
 To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Mappings" tab in the right-hand panel.
-
+</p>
 
    <a name="vieweditnotes"/>
 
    * ## Viewing and editing notes
 
-     To view all notes for a semantic resource, choose the semantic resource from the Browse page and then select "Notes" from the drop-down list.
+<p align="justify">To view all notes for a semantic resource, choose the semantic resource from the Browse page and then select "Notes" from the drop-down list.
 To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Notes" tab in the right-hand panel.
-
+</p>
 
        > Note: This section contains information on all the functions concerning visualization (Classes> Visualization). It must be updated in the hypothesis that the migration to OntoPortal 3.0 is carried out. 
 
