@@ -46,7 +46,7 @@
 
 ## Home Page
 ![EcoPortal](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoPortal.png)
-<p akign="justify">
+<p align="justify">
 <b>EcoPortal</b> provides access to commonly used ecological semantic resources and to tools for working with them. EcoPortal allows you to:
 </p>
  * [browse](#browse) the semantic resources;
@@ -58,7 +58,7 @@
  * [browse a selection of projects](#projects) that use EcoPortal resources;
  * [create and edit semantic resources](#vocbench) with Vocbench Editor.
 
-<p akign="justify">
+<p align="justify">
 All information available through the EcoPortal website is also available through the <a href="http://ecoportal.lifewatch.eu:8080/documentation" target="_blank">EcoPortal Web service REST API</a>. Please see <a href="./../Developer" target="_blank">REST API documentation</a>for more information.
 </p>
 
