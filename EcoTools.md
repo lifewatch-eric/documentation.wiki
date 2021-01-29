@@ -46,7 +46,7 @@
 
 ## Home Page
 ![EcoPortal](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoPortal.png)
-**EcoPortal** provides access to commonly used ecological semantic resources and to tools for working with them. EcoPortal allows you to:
+**EcoPortal** provides access to ecological semantic resources and to tools for working with them. EcoPortal allows you to:
  * [browse](#browse) the semantic resources;
  * [search](#search) for a term across multiple semantic resources;
  * [browse mappings](#mappings) among terms in different semantic resources;
@@ -122,25 +122,23 @@ To view the notes for a particular term, navigate to the semantic resource and t
 <p align="justify">EcoPortal displays semantic resources as a graph in which the resource concepts are represented by nodes and the relationships among concepts are displayed as edges among the nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, depending on the construction of your semantic resource, EcoPortal can <a href="#adjustdisplayedge">display other types of relationships</a>. The concept that you use to start a visualization is highlighted with a black border.
 </p>
 <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/displaysconceptsmappings.png"/>
-<br/>
-     <a name="display"/>
-
-     ![display concepts and mappings](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/displaysconceptsmappings.png)  
-
-     You can visualize any semantic resource by opening the semantic resource’s Summary page and clicking **Classes**. This displays details about the top-level concept in the semantic resource. From here, you can [view concepts and mappings](#viewconceptsmappings).
-
-     You can also [visualize a summary of semantic resources mapped to a specified semantic resource](#controldisplayconcepts) by clicking the **Mappings** tab from the EcoPortal Home page.
-
+<br/><br/>
+<p align="justify">You can visualize any semantic resource by opening the summary page of the semantic resource and clicking <b>Classes</b>. This displays details about the top-level concept in the semantic resource. From here, you can <a href="#viewconceptsmappings">view concepts and mappings</a>.
+</p>
+<p align="justify">You can also <a href="#viewconceptsmappings">visualize a summary of semantic resources mapped to a specified semantic resource</a> by clicking the <b>Mappings</b> tab from the EcoPortal home page.
+</p>
    <a name="viewconceptsmappings"/>
 
    * ## Viewing concepts and Mappings
      
-     To get started, open the **Details** page for a concept, and click the **Visualization** tab. This opens the Visualization panel and displays the [Path to Root](#display) which contains the concept and all parent concepts, up to and including the root concept.
-     You can also display the `Term Neighbourhood` which contains the immediate parent and children of the current concept, or the` Mappings Neighbourhood `which contains the mappings for the current concept. To do this, click the drop-down arrow in the top-left portion of the Visualization panel, and select `Term Neighbourhood` or `Mappings Neighbourhood`. From here, you can drag concepts around the screen to optimize viewing. You can also display mappings, other concepts, and adjust the style of visualization used.
+<p align="justify">To get started, open the <b>Details</b> page for a concept, and click the <b>Visualization</b> tab. This will open the Visualization panel and display the <a href="#display">Path to Root</a>, which contains the concept and all the parent concepts, including the root concept.<br/>
+You can also display the `Term Neighbourhood`, which contains the immediate parent and children of the current concept, or the `Mappings Neighbourhood`, which contains the mappings for the current concept. To do this, click the dropdown arrow in the top-left portion of the Visualization panel, and select `Term Neighbourhood` or `Mappings Neighbourhood`. From here, you can drag concepts around the screen to optimize viewing. You can also display mappings, other concepts, and adjust the style of the used visualization.
+</p>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/viewconceptmapping.png" alt="viewconceptmapping"/>
+<br/><br/>
 
-     ![viewconceptmapping](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/viewconceptmapping.png)  
-
-     When visualizing a semantic resource, you can display a menu of tools that allow you to work with and customize your visualization. To open the tools menu, click Menu in the upper-right corner of your visualization.
+<p align="justify">When visualizing a semantic resource, you can display a menu of tools that allow you to work with and customize your visualization. To open the tools menu, click Menu in the upper-right corner of your visualization.
+</p>
 
      1. **Layout**:  This tool allows you to control the [layout of the visualization](#layouts).
      2. **Node Utilities**: This tool allows you to [search for a concept](#searchconcepts) in your visualization or [add a concept by its EcoPortal identifier](#addconceptvisualization).
