@@ -45,39 +45,19 @@ You are responsible for maintaining the confidentiality of any password(s) or AP
 <br/><br/>
 <b>Use of Semantic Resources</b><br/>
 In general, any semantic resource submitted to EcoPortal will be freely available for public use, unless the content is marked as private (in which case it is not shared via EcoPortal) or the Licensing Attribute is defined in the metadata for that ontology. If an end user re-uses semantic resources with a Licensing attribute defined, EcoPortal considers it the end user’s responsibility to possess appropriate licenses for that re-use. Only the submitter of the semantic resource (either an individual or organization who is the authorized owner of the resource content or a designated representative) will be able to modify it or submit new versions, except that semantic resources which are configured for automatic ingest/update by EcoPortal may be changed at their source location on the web by anyone having that authority. All submitted semantic resource content will be indexed and made available for search and visualization to all users of EcoPortal worldwide.
+<br/><br/>
+<b>General Disclaimer</b><br/>
+Except where expressly provided otherwise, EcoPortal, and all content, materials, information, products and services provided on EcoPortal, are provided on an “as is” and “as available” basis. Any content, materials, information or software downloaded or otherwise obtained through the use of EcoPortal is done at your own discretion and risk. We shall have no responsibility for any damage to your computer system or loss of data that results from the download of any content, materials, information or software. We reserve the right to make changes or updates to EcoPortal at any time without notice.
+<br/><br/>
+<b>Limitation of Liability</b><br/>
+In no event shall LifeWatch ERIC be liable for any direct, indirect, incidental, special or consequential damages, or damages for loss of profits, revenue, data or use, incurred by you or any third party, whether in an action in contract or tort, arising from your access to, or use of, EcoPortal. Some jurisdictions do not allow the limitation or exclusion of liability. Accordingly, some of the above limitations may not apply to you.
+<br/><br/>
+<b> Indemnity </b><br/>
+You agree to defend, indemnify, and hold harmless LifeWatch ERIC and its staff and associates from and against any and all claims, liabilities, damages, losses or expenses, including reasonable attorneys’ fees and costs, arising out of or in any way connected with your access to or use of EcoPortal.
+<br/><br/>
+<b> Termination of Use </b><br/>
+You agree that we may terminate or suspend your access to EcoPortal and any account(s) for Cause, wherein Cause shall mean (1) misconduct by the user of EcoPortal, (2) material breach of any provision of the Terms of Use, or (3) fraud or any other illegal or wrongful conduct by the user. In the event of terminating a user account, we will notify the user of the reasons for the termination or suspension. Access to Our Sites may be monitored by us as described in our Privacy Policy.
 </p>
-
-Medical/Clinical Use Disclaimer
-Materials on Our Sites have not necessarily been reviewed or approved by the Food and Drug Administration. All materials on Our Sites are provided for informational and review purposes. These materials are not intended to, and do not in any way, substitute for professional medical advice.
-The materials and services should not be relied upon for medical diagnosis or treatment, nor should you disregard the advice of your physical or other health care provider or delay seeking such advice due to anything you have read on or accessed through Our Sites. The Stanford Center for Biomedical Informatics Research assumes no responsibility for any injury and/or damage to person(s) or property as a matter of products and/or services liability, negligence or otherwise, or from any use or operation of any methods, products, services, instructions or ideas contained in the material provided by Our Sites.
-Use of SNOMED Clinical Terms®
-Our Sites include SNOMED Clinical Terms® (SNOMED CT®) which is used by permission of SNOMED International (All rights reserved). SNOMED CT® was originally created by the College of American Pathologists. “SNOMED”, “SNOMED CT” and “SNOMED Clinical Terms” are registered trademarks of SNOMED International (www.snomed.org).
-Use of SNOMED CT in Our Sites is governed by the conditions of the following SNOMED CT Sub-license issued by the Stanford Center for Biomedical Informatics Research.
-The current list of SNOMED Member Territories can be viewed at https://www.snomed.org/our-stakeholders/members. Countries not included in that list are “Non-Member Territories”.
-Information about licensing SNOMED CT for users in a Non-Member Territory is available at https://mlds.ihtsdotools.org. Individuals or organizations wishing to obtain a license for SNOMED CT should contact the SNOMED Member Licensing and Distribution Service through this Web site.
-End Users who do not hold a license for SNOMED CT® may access SNOMED CT® using Our Sites, subject to acceptance of and adherence to the following sub-license limitations:
-The sub-licensee is only permitted to access SNOMED CT® using this software (or service) for the purpose of exploring and evaluating the terminology. 
-The sub-licensee is not permitted the use of this software as part of a system that constitutes a SNOMED CT “Data Creation System” or “Data Analysis System”, as defined by SNOMED International. This means that the sub-licensee must not use Our Sites to add or copy SNOMED CT identifiers into any type of record system, database, or document.
-The sub-licensee is not permitted to translate or modify SNOMED CT Content or Derivatives.
-The sub-licensee is not permitted to distribute or share SNOMED CT Content or Derivatives.
-Users with licenses from SNOMED International may use Our Sites as part of a “Data Creation System” or “Data Analysis System” subject to the following conditions:
-The user must accept full responsibility for any reporting and fees due for use or deployment of such a system in a Non-Member Territory.
-The user must not use Our Sites to access or interact with SNOMED CT in any way that is not permitted by his or her  License Agreement.
-In the event of termination of the SNOMED International License Agreement, the use of Our Sites by users from Non-Member Territories will be subject to the End User limitations noted above.
-DMCA Notice/Takedown Procedure
-The Stanford Center for Biomedical Informatics Research abides by the federal Digital Millennium Copyright Act (DMCA) by responding to notices of alleged infringement that comply with the DMCA and other applicable laws. As part of our response, we may remove or disable access to material residing on a site that is controlled or operated by us that is claimed to be infringing, in which case we will make a good-faith attempt to contact the person who submitted the affected material so that they may make a counter-notification, also in accordance with the DMCA.
-General Disclaimer
-Except where expressly provided otherwise, Our Sites, and all content, materials, information, software, products and services provided on Our Sites, are provided on an “as is” and “as available” basis. The Stanford Center for Biomedical Informatics Research expressly disclaims all warranties of any kind, whether express or implied, including, but not limited to, the implied warranties of merchantability, fitness for a particular purpose and non-infringement. 
-Any content, materials, information or software downloaded or otherwise obtained through the use of Our Sites is done at your own discretion and risk. We shall have no responsibility for any damage to your computer system or loss of data that results from the download of any content, materials, information or software. We reserve the right to make changes or updates to Our Sites at any time without notice.
-Limitation of Liability
-In no event shall the Stanford Center for Biomedical Informatics Research be liable for any direct, indirect, incidental, special or consequential damages, or damages for loss of profits, revenue, data or use, incurred by you or any third party, whether in an action in contract or tort, arising from your access to, or use of, Our Sites. 
-Some jurisdictions do not allow the limitation or exclusion of liability. Accordingly, some of the above limitations may not apply to you.
-Indemnity
-You agree to defend, indemnify, and hold harmless Stanford University and the Stanford Center for Biomedical Informatics Research and its staff and associates from and against any and all claims, liabilities, damages, losses or expenses, including reasonable attorneys’ fees and costs, arising out of or in any way connected with your access to or use of Our Sites.
-Termination of Use
-You agree that we may terminate or suspend your access to Our Sites and any account(s) for Cause, wherein Cause shall mean (1) misconduct by the user of Our Sites, (2) material breach of any provision of the Terms of Use, or (3) fraud or any other illegal or wrongful conduct by the user. In the event of terminating a user account, we will notify the user of the reasons for the termination or suspension. Access to Our Sites may be monitored by us as described in our Privacy Policy.
-
-
 ***
 
 <a name="howtocite"/>
