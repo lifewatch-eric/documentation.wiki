@@ -51,4 +51,4 @@ Welcome to EcoPortal documentation wiki.
 </table>
 
 
-Note: In this documentation "semantic resource" is used as the linguistic notation to identify OWL ontologies, SKOS controlled vocabularies or generic RDF datasets.
+<p align="center">Note: In this documentation "semantic resource" is used as the linguistic notation to identify OWL ontologies, SKOS controlled vocabularies or generic RDF datasets.</p>
