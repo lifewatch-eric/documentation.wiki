@@ -34,25 +34,13 @@ To make easy the discovery and use of all these semantic resources <a href="http
 <a name="termsusage"/>
 
 ## Terms of usage
+<p align="justify">
 These Terms of Usage apply to EcoPortal website and services that are operated by LifeWatch ERIC [LW ERIC, “us”, or “we”]. We may update this policy at any time; if we do so we will revise the date and place notices on the website if changes are material. We will obtain your consent for changes if that is required by law.
 LW ERIC is not responsible for the content or policies of sites to which EcoPortal may link.
 By using EcoPortal, you agree to follow and be bound by the following terms and conditions concerning your use of EcoPortal (“Terms of Use”) and our Privacy Policy. We may modify or terminate our services from time to time, for any reason, and without notice. 
 The ontologies, terminologies, metadata, templates, and other resources provided by EcoPortal may be downloaded in whole or in part and used, provided that the end user follows the applicable licensing terms, including appropriately crediting the original provider of the resources and obtaining the appropriate licenses required by the developers of the accessed materials.
-
-Use of Software
-Any software (either source code, or bundled applications referred to as “Our Applications”) that is made available to download from Our Sites (“Our Software”) is the copyrighted work of Stanford Center for Biomedical Informatics Research. Use of Our Software is governed by the terms of the Software Distribution Agreement which accompanies or is included with Our Software (“License Agreement”), or as expressly stated on the website pages accompanying the software. Our Software is made available for download solely for use according to the License Agreement. Absent a License Agreement that accompanies Our Software, the Terms of Use will apply.
-Use of Our Forums and Public Communication
-“Our Forums” means any digital discussion group, chat area, bulletin board, news group, correspondence with BMIR, its staff or associates, or e-mail function offered as part of, or in support of, Our Sites. You agree not to upload, email, post, publish or otherwise transmit through Our Forums any content that:
-Is false or misleading,
-Is defamatory,
-Is harassing or invades another’s privacy, or promotes bigotry, racism, hatred or harm against any group or individual,
-Is obscene,
-Infringes another’s rights, including but not limited to intellectual property rights,
-Violates any applicable laws or regulations, or
-Constitutes commercial use, including unsolicited bulk e-mail, “junk mail,” “spam” or chain letters.
-You shall not distribute or otherwise publish any content containing a solicitation of funds, promotion, advertising, solicitation for goods or services, or other commercial matter. You agree not to solicit other users of Our Forums to use or join or become members of any commercial online or offline service or other organization. Except where expressly authorized by us, you agree not to collect or store personal data about other users. 
-By uploading, emailing, posting, publishing or otherwise transmitting content to any Our Forums or submitting any content to Our Sites, you automatically grant (or warrant that the owner of such rights has expressly granted) the Stanford Center for Biomedical Informatics Research a perpetual, royalty-free, irrevocable, nonexclusive right and license to use, reproduce, modify, adapt, publish, transmit and distribute such content in any form, medium, or technology now known or later developed. In addition, you warrant that all so-called moral rights in the content have been waived.
-To make a submission of any copyrighted material to the site you must either be the copyright owner or have the explicit permission of the copyright owner to do so. 
+</p>
+ 
 Passwords and Security
 You are responsible for maintaining the confidentiality of any password(s) or API key(s) you are given to access Our Sites, and are fully responsible for all activities that occur under your password(s). You agree to notify us immediately of any unauthorized use of your password(s). We are concerned about the security of personal information we have collected from you and we take reasonable steps to prevent unauthorized access to that information.
 Use of Ontologies
