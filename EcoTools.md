@@ -80,25 +80,22 @@ All information available through the EcoPortal website is also available throug
 
 # Tools
 
-This page describes the general information about tools available on EcoPortal:
+This page describes the general information about the tools available on EcoPortal:
 
 
 <a name="browse"/>
 
 * ## Browse 
 
-   Browse our library of ecological semantic resources and submit your own semantic resource. This page displays some summary information about each semantic resource. More detailed summary information is available on the semantic resource summary page for each semantic resource. You can reach this page by clicking on the semantic resource name link.
-
-   To find a particular semantic resource quickly, begin typing the semantic resource name or abbreviation in the “Filter by Text” field. You can also narrow the list of semantic resources shown by selecting a specific “category” (a domain) or a “group” to which the semantic resource belongs. To **submit a semantic resource** press the “Submit New Ontology” button. You must be logged in to EcoPortal to submit a semantic resource. You can subscribe **to receive RSS updates** when any semantic resource in the system changes by clicking the subscribe link. You can subscribe to updates for a particular semantic resource from the summary page for that semantic resource. To go to the summary page click on the semantic resource name link.
-
-  Some submitters want to control who can browse the terms in their semantic resources. These semantic resources are marked with visibility “Private” or “Licensed”. To browse the terms in these semantic resources you must be both
-   - [logged](#loginecoportal) in to EcoPortal 
-   - granted access to the semantic resource.
-
-  For **private semantic resources**, the semantic resource submitter directly controls access to the semantic resource. Please contact the submitter to gain access to a private semantic resource. Contact information for the semantic resource is available on the semantic resource summary page. For **licensed semantic resource**, the submitter indirectly controls access to the semantic resource. When you attempt to access a licensed semantic resource, the system will prompt you to enter the license information required by the submitter. When you have entered the required information, the system will allow you to access the semantic resource. In addition, there are **"summary only" semantic resources**. The terms for these semantic resources are not available in EcoPortal at all. Please contact the semantic resource submitter for more information about these semantic resources.
-
-  To access semantic resources programmatically, see our [Resources REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints) (then look under Media Types).
-
+<p align="justify">
+Browse our library of ecological semantic resources and submit your own semantic resource. This page displays some summary information about each semantic resource. More detailed summary information is available on the summary page of each semantic resource. You can reach this page by clicking on the semantic resource name link.
+<br/>To quickly find a particular semantic resource, start typing the semantic resource name or abbreviation in the “Filter by Text” field. You can also narrow the list of semantic resources shown by selecting a specific “category” (a domain) or a “group” to which the semantic resource belongs to. To <b>submit a semantic resource</b> you have to click on “Submit New Ontology” button. You must be logged in EcoPortal in order to submit a semantic resource. 
+<br/>You can also subscribe <b>to receive RSS updates</b> when any semantic resource in the system changes by clicking the subscribe link. You can subscribe to updates for a particular semantic resource from the summary page of that semantic resource. To go to the summary page, simply click on the semantic resource name link.
+<br/>If submitters want to control who can browse the terms in their semantic resources, they can mark such semantic resources with visibility “Private” or “Licensed”. In order to browse the terms in these semantic resources you must be <z href="#loginecoportal">logged</a> in EcoPortal and have access to the semantic resource.
+<br/>For <b>private semantic resources</b>, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter (contact information is available on the semantic resource summary page). <br/>For <b>licensed semantic resource</b>, the submitter indirectly controls the access. When you attempt to access a licensed semantic resource, the system will prompt you to enter the license information required by the submitter. Once you put the required information, the system will allow you to access that licensed semantic resource. 
+</br>Moreover, there are <b>"summary only" semantic resources</b>. The terms for such semantic resources are not available in EcoPortal at all. You should contact the submitter for more information about these semantic resources.
+<br/>To access semantic resources programmatically, see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints" target="_blank">Resources REST API documentation</a>(then take a look under Media Types).
+</p>
    <a name="vieweditmappings"/>
 
    * ## Viewing and editing Mappings
