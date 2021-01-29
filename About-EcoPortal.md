@@ -83,13 +83,13 @@ TODO
   </tr>
    <tr>
     <td align="center" width="200" height="200">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/maria-rita-pasimeni.jpg" alt="pasimeni"/>
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/.jpg" alt="newUser"/>
     </td>
     <td align="center" width="300" height="300">
-      <h3>Maria Rita Pasimeni</h3>
-      <p>Data Consultant - LifeWatch ERIC<p/>
+      <h3></h3>
+      <p>NewUser - LifeWatch ERIC<p/>
       <address>
-       <a href="mailto:mariarita.pasimeni@unisalento.it">mariarita.pasimeni@unisalento.it</a>
+       <a href=""></a>
       </address>
     </td>
     <td align="center" width="200" height="200">
