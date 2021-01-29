@@ -3,7 +3,7 @@
 
 Welcome to EcoPortal documentation wiki.
 
-<table>
+<table align="center">
   <tr>
     <th>About EcoPortal</th>
     <th>EcoTools</th>
