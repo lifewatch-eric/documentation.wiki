@@ -460,6 +460,7 @@ The following subsections show the mapping sources and common relationships in E
 <li><b>Detail of knowledge</b>: what is the level of detail provided by the semantic resource for the input data? It is computed using the number of definitions, synonyms and properties of the semantic resource classes that cover the input data.</li>
 <li><b>Specialization</b>: how specialized is the semantic resource to the input data’s domain? It is calculated using the number and type of the annotations done with the semantic resource and the position of each annotated class in the semantic resource hierarchy. The result is normalized by the size of the semantic resource, in order to identify small semantic resources that are specialized to the input data.</li>
 </ul></div>
+<br/>
 <p align="justify">For each of these four criteria, a score is computed. Then, the scores obtained are weighted and aggregated into a final score for the semantic resource. The default weights used to aggregate the scores can be changed at the advanced options section.
 <br/>
 Note that besides the output of the semantic resource, which returns a ranked list of semantic resources, the Recommender also has an semantic resource sets output, which allows to find those semantic resource sets that improve the coverage provided by individual semantic resources.
@@ -468,7 +469,7 @@ To retrieve semantic resource recommendations programmatically, please see our <
 <br/>
 To cite the NCBO Ontology Recommender, please use: <a href="https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0128-y" target="_blank">Martínez-Romero, M., Jonquet, C., O’Connor, M. J., Graybeal, J., Pazos, A., Musen, M. A. (2017). NCBO Ontology Recommender 2.0: An Enhanced Approach For Biomedical Ontology Recommendation. Journal of Biomedical Semantics, 8(21), 1-22</a>
 </p>
-
+</ul>
 <ul><li><h2>
 <a id="annotator" name="annotator" class="anchor" href="#annotator" aria-hidden="true"></a>Annotator</h2></li>
 <p align="justify">To <b>generate annotations</b> for text, simply enter text in the box and press the submit button. The system matches words in the text to terms in semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and ids.
@@ -479,11 +480,12 @@ To generate annotations programmatically see the <a href="http://ecoportal.lifew
 <br/>
 Further information about the workings of the Annotator is available at <a href="https://www.ncbi.nlm.nih.gov/pubmed/19761568" target="_blank">Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14 </a>
 </p>
-
+</ul>
 <ul><li><h2>
 <a id="projects" name="projects" class="anchor" href="#projects" aria-hidden="true"></a>Projects</h2></li>
 <p align="justify">This page shows selected projects which make use of EcoPortal technology. To add your project to this list press the "Create New Project" button. You must be logged in to EcoPortal to create a new project. 
 </p>
+</ul>
 <ul><li><h2>
 <a id="vocbench" name="vocbench" class="anchor" href="#vocbench" aria-hidden="true"></a>Vocbench</h2></li>
 <p align="justify">Vocbench is a web-based, multilingual, collaborative development platform for managing <a href="https://www.w3.org/TR/owl2-overview/" target="_blank">OWL</a> ontologies, <a href="https://www.w3.org/TR/skos-reference/" target="_blank">SKOS</a>(/[<a href="https://www.w3.org/TR/skos-reference/skos-xl.html/" target="_blank">XL</a>) thesauri, <a href="https://www.w3.org/2016/05/ontolex/" target="_blank">Ontolex-lemon</a> lexicons and generic RDF datasets.
@@ -499,7 +501,8 @@ The official documentation of VocBench can be consulted at the following <a href
 For a detailed description of the VocBench version for EcoPortal, please refer to the following <a href="https://github.com/lifewatch-eric/documentation/wiki/Creating-and-Editing-Semantic-Resources" target="_blank">page</a>.
 <br/>
 Note: At this moment it is not possible to make a single registration on EcoPortal and VocBench for now you have to register for both services. Improvement in <a href="https://ontoportal.org/ontoportal-virtual-appliance-release-3-0-is-here/" target="_blank">OntoPortal3.0</a>.
-  
+</p>
+</ul>
   
 
   <a name="loginvb"/>
