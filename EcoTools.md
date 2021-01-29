@@ -134,11 +134,12 @@ To view the notes for a particular term, navigate to the semantic resource and t
 <p align="justify">To get started, open the <b>Details</b> page for a concept, and click the <b>Visualization</b> tab. This will open the Visualization panel and display the <a href="#display">Path to Root</a>, which contains the concept and all the parent concepts, including the root concept.<br/>
 You can also display the "Term Neighbourhood", which contains the immediate parent and children of the current concept, or the "Mappings Neighbourhood", which contains the mappings for the current concept. To do this, click the dropdown arrow in the top-left portion of the Visualization panel, and select "Term Neighbourhood" or "Mappings Neighbourhood". From here, you can drag concepts around the screen to optimize viewing. You can also display mappings, other concepts, and adjust the style of the used visualization.
 </p>
-<img align="center" src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/viewconceptmapping.png" alt="viewconceptmapping"/>
+<div align="center">
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/viewconceptmapping.png" alt="viewconceptmapping"/>
+</div>
 <br/><br/>
 
 <p align="justify">When visualizing a semantic resource, you can display a menu of tools that allow you to work with and customize your visualization. To open the tools menu, click Menu in the upper-right corner of your visualization.
-</p>
 <ol>
   <li><b>Layout</b>: this tool allows you to control the <a href="#layouts">layout of the visualization</a>.</li>
   <li><b>Node Utilities</b>: this tool allows you to <a href="#searchconcepts">search for a concept</a> in your visualization or to <a href="#addconceptvisualization">add a concept by its EcoPortal identifier</a>.</li>
@@ -148,6 +149,8 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 <li><b>Node Expansions Displayed</b>: this option displays a <a href="#worknodeexpansions">list of Expansion Sets</a> —groupings of concepts that you added to the visualization at a specific moment in time. It allows you to dim (grey out) or remove the concepts or semantic resources displayed without having to select one concept at a time.</li>
 <li><b>Minimap</b>: this option displays a small overview of your visualization and is handy when you are working with many concepts, especially if they scroll off the screen. You can drag the grey box to focus your visualization on a particular area of interest.</li>
 </ol>
+</p>
+
 
       <a name="undoingredoingactions"/>
 
