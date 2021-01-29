@@ -58,14 +58,10 @@ You agree to defend, indemnify, and hold harmless LifeWatch ERIC and its staff a
 <b> Termination of Use </b><br/>
 You agree that we may terminate or suspend your access to EcoPortal and any account(s) for Cause, wherein Cause shall mean (1) misconduct by the user of EcoPortal, (2) material breach of any provision of the Terms of Use, or (3) fraud or any other illegal or wrongful conduct by the user. In the event of terminating a user account, we will notify the user of the reasons for the termination or suspension. Access to Our Sites may be monitored by us as described in our Privacy Policy.
 </p>
-***
 
 <a name="howtocite"/>
 
 ## How to Cite EcoPortal
-
-TODO
-
 
 
 ***
