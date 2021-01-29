@@ -154,13 +154,8 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 </div>
 
 
-<h2>
-<a id="undoingredoingactions" class="anchor" href="#undoingredoingactions" aria-hidden="true"></a>Undoing and redoing actionss</h2>
-
-      <a name="undoingredoingactions"/>
-
-      * ## Undoing and redoing actions
-
+<ul><li><h2>
+<a id="undoingredoingactions" name="undoingredoingactions" class="anchor" href="#undoingredoingactions" aria-hidden="true"></a>Undoing and redoing actionss</h2></li></ul>
 <p align="justify">EcoPortal provides a few options for backing out of or reapplying a change to a visualization. To move back or forward one step, click the large back or forward arrow in the top-left portion of the Visualization panel. To go back or forward several steps, click the small arrow to display a drop-down list of previously performed or previously undone actions.<br/>
 Please note that the undo and redo tools do not work with the check box-style filters in the tools menu. However, undo/redo will work if you have removed a concept, semantic resource, or node expansion from the tools menu. In addition, the tools do not work with color changes, nor with layout changes that are not followed by the addition or removal of a node---this way, moving a single node repeatedly won't make a long and useless undo list.
 </p>
