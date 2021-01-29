@@ -154,6 +154,9 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 </div>
 
 
+<h2>
+<a id="undoingredoingactions" class="anchor" href="#undoingredoingactions" aria-hidden="true"></a>Undoing and redoing actionss</h2>
+
       <a name="undoingredoingactions"/>
 
       * ## Undoing and redoing actions
