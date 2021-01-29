@@ -15,20 +15,21 @@ This page describes the general information about EcoPortal:
 
 ## What is EcoPortal and who developed it?
 
-**EcoPortal** is an initiative of [LifeWatch ERIC](https://www.lifewatch.eu/), the e-Science and Technology European Infrastructure for Biodiversity and Ecosystem Research.
-In the last decade, ecological research groups and infrastructures have contributed to the definition and the production of core and domain ontologies as well as of vocabularies and domain-relevant reference lists.
-In order to support the scientific community in the management and integration of these different approaches, LifeWatch ERIC has created **EcoPortal**, an online space designed to collect semantic resources and provide the necessary services for enabling discovery and interoperability.
-[LifeWatch ERIC](https://www.lifewatch.eu/) envisages creating a repository for ontologies and thesauri with associated essential curation services.
-
+<p align=justify">
+To address the today’s ecological challenges, it is necessary to use data coming from different disciplines and providers. Discovery and integration of data, especially from the ecological domain, is highly labour-intensive and often ambiguous in semantic terms. To improve the location, interpretation and integration of data based on its inherent meaning vocabularies can help in harmonizing and enriching descriptions of data, providing a formal mechanism for the definition of terms and their relationships. To satisfy these emerging needs LifeWatch ERIC developed a Semantic Resources Catalogue (EcoPortal) focused on the Biodiversity and Ecosystem Research. This effort will help to support the community in the management and integration/alignment of their semantics and subsequently also of their data. The main goal of the EcoPortal initiative is to provide a unique platform for vocabularies in the ecological and domain for different kinds of stakeholders.
+</p>
 
 ***
 
 <a name="why"/>
 
 ## Why EcoPortal and how it works?
-
-To address the today’s ecological challenges, it is necessary to use data coming from different disciplines and providers. Discovery and integration of data, especially from the ecological domain, is highly labour-intensive and often ambiguous in semantic terms. To improve the location, interpretation and integration of data based on its inherent meaning vocabularies can help in harmonizing and enriching descriptions of data, providing a formal mechanism for the definition of terms and their relationships. To satisfy these emerging needs LifeWatch ERIC developed a Semantic Resources Catalogue (EcoPortal) focused on the Biodiversity and Ecosystem Research. This effort will help to support the community in the management and integration/alignment of their semantics and subsequently also of their data. The main goal of the EcoPortal initiative is to provide a unique platform for vocabularies in the ecological and domain for different kinds of stakeholders.
-
+<p align=justify">
+**EcoPortal** is an initiative of [LifeWatch ERIC](https://www.lifewatch.eu/), the e-Science and Technology European Infrastructure for Biodiversity and Ecosystem Research.
+In the last decade, ecological research groups and infrastructures have contributed to the definition and the production of core and domain ontologies as well as of vocabularies and domain-relevant reference lists.
+In order to support the scientific community in the management and integration of these different approaches, LifeWatch ERIC has created **EcoPortal**, an online space designed to collect semantic resources and provide the necessary services for enabling discovery and interoperability.
+[LifeWatch ERIC](https://www.lifewatch.eu/) envisages creating a repository for ontologies and thesauri with associated essential curation services.
+</p>
 
 ***
 
