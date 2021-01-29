@@ -46,9 +46,7 @@
 
 ## Home Page
 ![EcoPortal](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoPortal.png)
-<p align="justify">
-<b>EcoPortal</b> provides access to commonly used ecological semantic resources and to tools for working with them. EcoPortal allows you to:
-</p>
+**EcoPortal** provides access to commonly used ecological semantic resources and to tools for working with them. EcoPortal allows you to:
  * [browse](#browse) the semantic resources;
  * [search](#search) for a term across multiple semantic resources;
  * [browse mappings](#mappings) among terms in different semantic resources;
