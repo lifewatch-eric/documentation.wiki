@@ -27,7 +27,7 @@ In order to support the scientific community in the management and integration o
 
 ## Why EcoPortal and how it works?
 
-Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+To address the today’s ecological challenges, it is necessary to use data coming from different disciplines and providers. Discovery and integration of data, especially from the ecological domain, is highly labour-intensive and often ambiguous in semantic terms. To improve the location, interpretation and integration of data based on its inherent meaning vocabularies can help in harmonizing and enriching descriptions of data, providing a formal mechanism for the definition of terms and their relationships. To satisfy these emerging needs LifeWatch ERIC developed a Semantic Resources Catalogue (EcoPortal) focused on the Biodiversity and Ecosystem Research. This effort will help to support the community in the management and integration/alignment of their semantics and subsequently also of their data. The main goal of the EcoPortal initiative is to provide a unique platform for vocabularies in the ecological and domain for different kinds of stakeholders.
 
 
 ***
@@ -36,7 +36,7 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 
 ## Terms of usage
 
-Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+TODO
 
 
 ***
@@ -45,7 +45,7 @@ Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidu
 
 ## How to Cite EcoPortal
 
-Lorem ipsum dolor sit amet, consectetur adipisci elit, sed eiusmod tempor incidunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur. Quis aute iure reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint obcaecat cupiditat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.
+TODO
 
 
 
