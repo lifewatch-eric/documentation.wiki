@@ -99,7 +99,7 @@ Browse our library of ecological semantic resources and submit your own semantic
 </p>
    <a name="vieweditmappings"/>
 
-   * ## Viewing and editing Mappings
+   * ## Viewing and editing mappings
 
 <p align="justify">To view all mappings for a semantic resource, choose the semantic resource from the "Browse" page and then select "Mappings" from the dropdown list.
 To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Mappings" tab in the right-hand panel.
@@ -120,7 +120,8 @@ To view the notes for a particular term, navigate to the semantic resource and t
    * ## How EcoPortal displays concepts and mappings
 
 <p align="justify">EcoPortal displays semantic resources as a graph in which the resource concepts are represented by nodes and the relationships among concepts are displayed as edges among the nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, depending on the construction of your semantic resource, EcoPortal can <a href="#adjustdisplayedge">display other types of relationships</a>. The concept that you use to start a visualization is highlighted with a black border.
-     
+</p>
+
      <a name="display"/>
 
      ![display concepts and mappings](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/displaysconceptsmappings.png)  
