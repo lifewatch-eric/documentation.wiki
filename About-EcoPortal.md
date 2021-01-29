@@ -25,10 +25,10 @@ To address the today’s ecological challenges, it is necessary to use data comi
 
 ## Why EcoPortal and how it works?
 <p align="justify">
-<b>EcoPortal</b> is an initiative of <a href="https://www.lifewatch.eu/">LifeWatch ERIC</a>, the e-Science and Technology European Infrastructure for Biodiversity and Ecosystem Research.
+<b>EcoPortal</b> is an initiative of <a href="https://www.lifewatch.eu/" target="_blank">LifeWatch ERIC</a>, the e-Science and Technology European Infrastructure for Biodiversity and Ecosystem Research.
 In the last decade, ecological research groups and infrastructures have contributed to the definition and the production of core and domain ontologies as well as of vocabularies and domain-relevant reference lists.
-In order to support the scientific community in the management and integration of these different approaches, LifeWatch ERIC has created <b>EcoPortal</b>, an online space designed to collect semantic resources and provide the necessary services for enabling discovery and interoperability.
-[LifeWatch ERIC](https://www.lifewatch.eu/) envisages creating a repository for ontologies and thesauri with associated essential curation services.
+In order to support the scientific community in publishing, creating, and managing their own semantic resources LifeWatch ERIC has created <b>EcoPortal</b>, an online space designed to collect semantic resources and provide the necessary services for enabling discovery and interoperability.
+<a href="https://www.lifewatch.eu/" target="_blank">LifeWatch ERIC</a> envisages creating a repository for ontologies and thesauri with associated essential curation services.
 </p>
 
 ***
