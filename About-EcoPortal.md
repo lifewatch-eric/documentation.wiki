@@ -156,5 +156,6 @@ If you are describing an error, please describe all the details on how the error
 - the full error message, if any
 
 You can use the [form](http://ecoportal.lifewatchitaly.eu/feedback?location=http%253A%252F%252Fecoportal.lifewatchitaly.eu%252F&pop=true) or email us at: <address> <a href="mailto:service.centre@lifewatch.eu">service.centre@lifewatch.eu</a></address>
+
 If you are interested and would like to join our information mailing list, please subscribe to our user mailing list when creating you account.
 ***
