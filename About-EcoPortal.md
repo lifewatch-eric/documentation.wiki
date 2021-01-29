@@ -151,16 +151,14 @@ You agree that we may terminate or suspend your access to EcoPortal and any acco
 Support is available for Questions, Error reports, Feature requests, Ontology submissions, etc.
 
 If you are describing an error, please describe all the details on how the error occurred, including:
-- URL of the page resulting in the error
-- Exact steps to replicate the error
-- Full error message, if any
+- the URL of the page in which the error occurs
+- the exact steps in order to replicate the error
+- the full error message, if any
 
 You can use the [form](http://ecoportal.lifewatchitaly.eu/feedback?location=http%253A%252F%252Fecoportal.lifewatchitaly.eu%252F&pop=true) or email us at:
 <address>
   <a href="mailto:service.centre@lifewatch.eu">service.centre@lifewatch.eu</a>
 </address>
 If you are interested and would like to join our information mailing list, please subscribe to our user mailing list.
-
-
 
 ***
