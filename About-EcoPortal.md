@@ -16,9 +16,9 @@ This page describes the general information about EcoPortal:
 ## What is EcoPortal and who developed it?
 
 <p align="justify">
-EcoPortal is a Semantic Resources Catalogue (EcoPortal) focused on the Biodiversity and Ecosystem Research.
+EcoPortal is a unique platform for semantic resources in the ecological domain for different kinds of stakeholders.
 
-To address the today’s ecological challenges, it is necessary to use data coming from different disciplines and providers. Discovery and integration of data, especially from the ecological domain, is highly labour-intensive and often ambiguous in semantic terms. To improve the location, interpretation and integration of data based on its inherent meaning vocabularies can help in harmonizing and enriching descriptions of data, providing a formal mechanism for the definition of terms and their relationships. To satisfy these emerging needs LifeWatch ERIC developed a Semantic Resources Catalogue (EcoPortal) focused on the Biodiversity and Ecosystem Research. This effort will help to support the community in the management and integration/alignment of their semantics and subsequently also of their data. The main goal of the EcoPortal initiative is to provide a unique platform for vocabularies in the ecological and domain for different kinds of stakeholders.
+To address the today’s ecological challenges, it is necessary to use data coming from different disciplines and providers. Discovery and integration of data, especially from the ecological domain, is highly labour-intensive and often ambiguous in semantic terms. To improve the location, interpretation and integration of data based on its inherent meaning vocabularies can help in harmonizing and enriching descriptions of data, providing a formal mechanism for the definition of terms and their relationships. To satisfy these emerging needs LifeWatch ERIC developed a Semantic Resources Catalogue (EcoPortal) focused on the Biodiversity and Ecosystem Research. This effort will help to support the community in the management and integration/alignment of their semantics and subsequently also of their data.
 <a href="https://www.lifewatch.eu/" target="_blank">LifeWatch ERIC</a> envisages creating a repository for ontologies and thesauri with associated essential curation services.
 </p>
 
