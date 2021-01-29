@@ -62,8 +62,7 @@ TODO
     <td align="center" width="300" height="300">
       <h3>Nicola Fiore</h3>
       <p>LifeWatch ERIC Service Centre ICT Coordinator<p/>
-      <p>Service Centre - LifeWatch ERIC<p/>
-      <address>
+     <address>
        <a href="mailto:nicola.fiore@lifewatch.eu">nicola.fiore@lifewatch.eu</a>
       </address>
     </td>
@@ -107,7 +106,7 @@ TODO
     </td>
     <td align="center" width="300" height="300">
       <h3>Pierfrancesco Tommasino</h3>
-      <p>Research fellow - LifeWatch ERIC<p/>
+      <p>LifeWatch ERIC Research Fellow<p/>
       <address>
        <a href="mailto:tommasinofrancesco93@gmail.com">tommasinofrancesco93@gmail.com</a>
       </address>
@@ -115,7 +114,12 @@ TODO
     <td align="center" width="200" height="200">
          
     </td>
-    <td>
+    <td align="center" width="300" height="300">
+      <h3></h3>
+      <p><p/>
+      <address>
+       
+      </address>
     </td>
   </tr>
 </table>
