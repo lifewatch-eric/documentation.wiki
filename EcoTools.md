@@ -140,6 +140,8 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 <br/><br/>
 
 <p align="justify">When visualizing a semantic resource, you can display a menu of tools that allow you to work with and customize your visualization. To open the tools menu, click Menu in the upper-right corner of your visualization.
+</p>
+<div align="justify">
 <ol>
   <li><b>Layout</b>: this tool allows you to control the <a href="#layouts">layout of the visualization</a>.</li>
   <li><b>Node Utilities</b>: this tool allows you to <a href="#searchconcepts">search for a concept</a> in your visualization or to <a href="#addconceptvisualization">add a concept by its EcoPortal identifier</a>.</li>
@@ -149,15 +151,16 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 <li><b>Node Expansions Displayed</b>: this option displays a <a href="#worknodeexpansions">list of Expansion Sets</a> —groupings of concepts that you added to the visualization at a specific moment in time. It allows you to dim (grey out) or remove the concepts or semantic resources displayed without having to select one concept at a time.</li>
 <li><b>Minimap</b>: this option displays a small overview of your visualization and is handy when you are working with many concepts, especially if they scroll off the screen. You can drag the grey box to focus your visualization on a particular area of interest.</li>
 </ol>
-</p>
+</div>
 
 
       <a name="undoingredoingactions"/>
 
       * ## Undoing and redoing actions
 
-        EcoPortal provides a few options for backing out of or reapplying a change to a visualization. To move back or forward one step, click the large back or forward arrow in the top-left portion of the Visualization panel. To go back or forward several steps, click the small arrow to display a drop-down list of previously performed or previously undone actions.
+<p align="justify">EcoPortal provides a few options for backing out of or reapplying a change to a visualization. To move back or forward one step, click the large back or forward arrow in the top-left portion of the Visualization panel. To go back or forward several steps, click the small arrow to display a drop-down list of previously performed or previously undone actions.<br/>
 Please note that the undo and redo tools do not work with the check box-style filters in the tools menu. However, undo/redo will work if you have removed a concept, semantic resource, or node expansion from the tools menu. In addition, the tools do not work with color changes, nor with layout changes that are not followed by the addition or removal of a node---this way, moving a single node repeatedly won't make a long and useless undo list.
+</p>
 
 
       <a name="viewinformationconcept"/>
