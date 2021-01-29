@@ -155,41 +155,40 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 
 
 <ul><li><h2>
-<a id="undoingredoingactions" name="undoingredoingactions" class="anchor" href="#undoingredoingactions" aria-hidden="true"></a>Undoing and redoing actionss</h2></li></ul>
+<a id="undoingredoingactions" name="undoingredoingactions" class="anchor" href="#undoingredoingactions" aria-hidden="true"></a>Undoing and redoing actions</h2></li></ul>
 <p align="justify">EcoPortal provides a few options for backing out of or reapplying a change to a visualization. To move back or forward one step, click the large back or forward arrow in the top-left portion of the Visualization panel. To go back or forward several steps, click the small arrow to display a drop-down list of previously performed or previously undone actions.<br/>
 Please note that the undo and redo tools do not work with the check box-style filters in the tools menu. However, undo/redo will work if you have removed a concept, semantic resource, or node expansion from the tools menu. In addition, the tools do not work with color changes, nor with layout changes that are not followed by the addition or removal of a node---this way, moving a single node repeatedly won't make a long and useless undo list.
 </p>
 
-
-      <a name="viewinformationconcept"/>
-
-      * ## Viewing information about a concept or relationship
-        You can click a concept to display detailed information about it and the semantic resource it resides in.
-You can also hover over a line to [determine the type of relationship](#adjustdisplayedge) between two concepts.
-
-   <a name="searchconcepts"/>
-
-   * ## Searching for concepts
-     When working with visualization, you can search for a concept that is displayed in the graph. To do this, open the **Node Utilities** section of the tools menu and paste or type the characters or full name you’d like to locate in the visualization. Click the **Locate Node** button. EcoPortal briefly highlights the matching concepts using an animated blue circle.
-
-   <a name="displayconcepts"/>
-
-   * ## Displaying other concepts
-     Once you have visualized a concept, you can expand the visualization to include the child or mapped concepts from any item. To do this, click the light-blue arrow beneath the desired concept and then select:
-
-     1. **Expand Concepts**: This option displays the children of the concept, if applicable.
-     2. **Expand Mappings**: This option displays any mappings related to the concept, if applicable.
-     3. **Refocus Node**: This will regenerate the visualization using the selected concept as the focus. All other nodes will be removed.
-     4. **Dim Node**: This option greys out the concept. For more information, see [Removing a mapping or concept from a visualization](#removeconceptvisualization).
-
-     This makes it possible to visualize multiple semantic resources at once and see the relationships between them. To make it easier to see relationships, EcoPortal uses [colors to identify semantic resources](#controldisplayconcepts). However, depending on how many semantic resources you are working with, some colors may be duplicated. Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains options for [working with Expansion Sets] (#worknodeexpansion) so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
-
-
-      <a name="addconceptvisualization"/>
-
-      * ## Adding a concept to a visualization using its unique ID
-        Every concept stored in the system has a unique ID associated with it. This ID is a uniform resource identifier (URI) that looks like a Website address. You can find this ID by viewing the details associated with any concept.
-
+<ul><li><h2>
+<a id="viewinformationconcept" name="viewinformationconcept" class="anchor" href="#viewinformationconcept" aria-hidden="true"></a>Viewing information about a concept or relationship</h2></li></ul>
+<p align="justify">You can click a concept to display detailed information about it and the semantic resource it resides in.
+You can also hover over a line to <a href="adjustdisplayedge">determine the type of relationship</a> between two concepts.
+</p>
+<br/>
+<ul><li><h2>
+<a id="searchconcepts" name="searchconcepts" class="anchor" href="#searchconcepts" aria-hidden="true"></a>Searching for concepts</h2></li></ul>
+<p align="justify">When working with visualization, you can search for a concept that is displayed in the graph. To do this, open the <b>Node Utilities</b> section of the tools menu and paste or type the characters or full name you’d like to locate in the visualization. Click the <b>Locate Node</b> button. EcoPortal briefly highlights the matching concepts using an animated blue circle.
+</p>
+<br/>
+<ul><li><h2>
+<a id="displayconcepts" name="displayconcepts" class="anchor" href="#displayconcepts" aria-hidden="true"></a>Displaying other concepts</h2></li></ul>
+<p align="justify">Once you have visualized a concept, you can expand the visualization to include the child or mapped concepts from any item. To do this, click the light-blue arrow beneath the desired concept and then select:
+</p>
+<div align="justify">
+<ol>
+<li><b>Expand Concepts</b>: this option displays the children of the concept, if applicable.</li>
+<li><b>Expand Mappings</b>: this option displays any mappings related to the concept, if applicable.</li>
+<li><b>Refocus Node</b>: this will regenerate the visualization using the selected concept as the focus. All other nodes will be removed.
+<li><b>Dim Node</b> this option greys out the concept. For more information, see [Removing a mapping or concept from a visualization](#removeconceptvisualization).
+</div>
+<p align="justify">This makes it possible to visualize multiple semantic resources at once and see the relationships between them. To make it easier to see relationships, EcoPortal uses [colors to identify semantic resources](#controldisplayconcepts). However, depending on how many semantic resources you are working with, some colors may be duplicated. Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains options for [working with Expansion Sets] (#worknodeexpansion) so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
+</p>
+<br/>
+<ul><li><h2>
+<a id="addconceptvisualization" name="addconceptvisualization" class="anchor" href="#addconceptvisualization" aria-hidden="true"></a>Adding a concept to a visualization using its unique ID</h2></li></ul>
+<p align="justify">Every concept stored in the system has a unique ID associated with it. This ID is a uniform resource identifier (URI) that looks like a Website address. You can find this ID by viewing the details associated with any concept.
+</p>
 
       <a name="removeconceptvisualization"/>
 
