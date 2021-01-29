@@ -153,24 +153,21 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 </ol>
 </div>
 
-
 <ul><li><h2>
 <a id="undoingredoingactions" name="undoingredoingactions" class="anchor" href="#undoingredoingactions" aria-hidden="true"></a>Undoing and redoing actions</h2></li></ul>
-<p align="justify">EcoPortal provides a few options for backing out of or reapplying a change to a visualization. To move back or forward one step, click the large back or forward arrow in the top-left portion of the Visualization panel. To go back or forward several steps, click the small arrow to display a drop-down list of previously performed or previously undone actions.<br/>
+<p align="justify">EcoPortal provides a few options for backing out of or reapplying a change to a visualization. To move back or forward one step, click the large back or forward arrow in the top-left portion of the Visualization panel. To go back or forward several steps, click the small arrow to display a dropdown list of previously performed or previously undone actions.<br/>
 Please note that the undo and redo tools do not work with the check box-style filters in the tools menu. However, undo/redo will work if you have removed a concept, semantic resource, or node expansion from the tools menu. In addition, the tools do not work with color changes, nor with layout changes that are not followed by the addition or removal of a node---this way, moving a single node repeatedly won't make a long and useless undo list.
 </p>
 
 <ul><li><h2>
 <a id="viewinformationconcept" name="viewinformationconcept" class="anchor" href="#viewinformationconcept" aria-hidden="true"></a>Viewing information about a concept or relationship</h2></li></ul>
 <p align="justify">You can click a concept to display detailed information about it and the semantic resource it resides in.
-You can also hover over a line to <a href="adjustdisplayedge">determine the type of relationship</a> between two concepts.
+You can also hover over a line to <a href="#adjustdisplayedge">determine the type of relationship</a> between two concepts.
 </p>
-<br/>
 <ul><li><h2>
 <a id="searchconcepts" name="searchconcepts" class="anchor" href="#searchconcepts" aria-hidden="true"></a>Searching for concepts</h2></li></ul>
 <p align="justify">When working with visualization, you can search for a concept that is displayed in the graph. To do this, open the <b>Node Utilities</b> section of the tools menu and paste or type the characters or full name you’d like to locate in the visualization. Click the <b>Locate Node</b> button. EcoPortal briefly highlights the matching concepts using an animated blue circle.
 </p>
-<br/>
 <ul><li><h2>
 <a id="displayconcepts" name="displayconcepts" class="anchor" href="#displayconcepts" aria-hidden="true"></a>Displaying other concepts</h2></li></ul>
 <p align="justify">Once you have visualized a concept, you can expand the visualization to include the child or mapped concepts from any item. To do this, click the light-blue arrow beneath the desired concept and then select:
@@ -180,97 +177,89 @@ You can also hover over a line to <a href="adjustdisplayedge">determine the type
 <li><b>Expand Concepts</b>: this option displays the children of the concept, if applicable.</li>
 <li><b>Expand Mappings</b>: this option displays any mappings related to the concept, if applicable.</li>
 <li><b>Refocus Node</b>: this will regenerate the visualization using the selected concept as the focus. All other nodes will be removed.
-<li><b>Dim Node</b> this option greys out the concept. For more information, see [Removing a mapping or concept from a visualization](#removeconceptvisualization).
+<li><b>Dim Node</b>: this option greys out the concept. For more information, see <a href="#removeconceptvisualization">Removing a mapping or concept from a visualization</a>.
 </div>
-<p align="justify">This makes it possible to visualize multiple semantic resources at once and see the relationships between them. To make it easier to see relationships, EcoPortal uses [colors to identify semantic resources](#controldisplayconcepts). However, depending on how many semantic resources you are working with, some colors may be duplicated. Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains options for [working with Expansion Sets] (#worknodeexpansion) so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
+<p align="justify">This makes it possible to visualize multiple semantic resources at once and see the relationships between them. To make it easier to see relationships, EcoPortal uses <a href="#controldisplayconcepts">colors to identify semantic resources</a>. However, depending on how many semantic resources you are working with, some colors may be duplicated. Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains options for <a href="#worknodeexpansion">working with Expansion Sets</a> so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
 </p>
-<br/>
 <ul><li><h2>
 <a id="addconceptvisualization" name="addconceptvisualization" class="anchor" href="#addconceptvisualization" aria-hidden="true"></a>Adding a concept to a visualization using its unique ID</h2></li></ul>
 <p align="justify">Every concept stored in the system has a unique ID associated with it. This ID is a uniform resource identifier (URI) that looks like a Website address. You can find this ID by viewing the details associated with any concept.
 </p>
+<ul><li><h2>
+<a id="removeconceptvisualization" name="removeconceptvisualization" class="anchor" href="#removeconceptvisualization" aria-hidden="true"></a>Removing a concept from a visualization</h2></li></ul>
+<p align="justify">If a concept is no longer of interest to you, you can grey out the concept (or all concepts in a specific semantic resource) or entirely remove it from the visualization. There are two ways to do this. If you want to grey out a single concept, you can click the light-blue arrow beneath any concept in visualization and select Dim Node. If you want to grey out multiple concepts, remove one or more concepts, or if you want to redisplay a greyed out concept, open the <a href="#controldisplayconcepts">Semantic resources and Concepts Displayed</a> section of the tools menu.
+</p>
+<ul><li><h2>
+<a id="changedisplayconcepts" name="changedisplayconcepts" class="anchor" href="#changedisplayconcepts" aria-hidden="true"></a>Changing how concepts are displayed</h2></li></ul>
+<p align="justify">When visualizing semantic resource information, you can adjust how concepts are displayed from the tools menu. To open the tools menu, click Menu in the upper-right corner of your visualization.
+</p>
+<ul><li><h2>
+<a id="layouts" name="layouts" class="anchor" href="#layouts" aria-hidden="true"></a>Layouts</h2></li></ul>
+<p align="justify">You can adjust the style of graph used to optimize the display of your visualization and to make it easier to view related information. The Layouts portion of the tools menu displays six different layouts:
+</p>
+<div align="justify">
+<ol>
+<li><b>Center Layout</b>: this layout centers the concept that you used to start the visualization and positions all other concepts around it.</li>
+<li><b>Circle Layout</b>: this layout displays the concepts in a circle.
+<li><b>Vertical Layout</b>: this layout displays the concepts and child/parent relationships organized vertically.
+<li><b>Horizontal Layout</b>: this layout displays the concepts and child/parent relationships organized horizontally.
+<li><b>Force-Directed Layout</b>: this layout positions the concepts so that all the edges are of more or less equal length and with as few crossing edges as possible. Use the Force-Directed Layout when working with clusters of data to optimize the display of related groups of information.
+<li><b>Radial Layout</b>: this layout displays the concepts outwards radially according to their hierarchy in the tree.
+</ol>
+</div>
+<ul><li><h2>
+<a id="adjustdisplayedge" name="adjustdisplayedge" class="anchor" href="#adjustdisplayedge" aria-hidden="true"></a>Adjusting the display of edges between concepts</h2></li></ul>
+<p align="justify">The relationships among concepts are displayed as edges between nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, EcoPortal will display any other types of relationships defined by the semantic resource. If desired, you can change the colors used by the various types of edges. You can also temporarily filter (remove) certain edge types from your visualization: this may be useful when working with a complex visualization.<br/> To change the color of an edge type, open the <b>Edge Types Displayed</b> section of the tools menu. This section displays all the different edge types used in your visualization. Click the line associated with the desired edge and a color pallet will open where you can select a new color. Once you have selected a color, click the Choose button at the bottom of the palette and the color will be applied to the visualization.<br/>To filter an edge type in your visualization, open the <b>Edge Types Displayed</b> section of the tools menu and clear the desired check box. This will remove all lines associated with that type of edge from the visualization. To add them back in, reselect the check box.
+</p>
 
-      <a name="removeconceptvisualization"/>
+<ul><li><h2>
+<a id="controldisplayconcepts" name="controldisplayconcepts" class="anchor" href="#controldisplayconcepts" aria-hidden="true"></a>Controlling the display of concepts and semantic resources</h2></li></ul>
+<p align="justify"> You can grey out multiple concepts or remove one or more concepts from a visualization. To do this, open the Semantic resources and Concepts Displayed section of the tools menu. This section displays all the semantic resources used in your visualization: each concept displayed is listed under the name of its semantic resource. When working with large numbers of concepts, use the <b>Plus (+)</b> and <b>Minus (-)</b> icons to expand or condense each semantic resource.
+<br/>To grey out an item, clear the check box. That item will be greyed out in your visualization. To redisplay a greyed out concept or semantic resource, reselect the check box.<br/>If you would like to remove the item fully, after clearing the check box, click the <b>X</b> in the upper-right corner of the Semantic resources and Concepts Displayed section of the tools menu. This removes the concepts from the visualization—you can use the Undo tool to revert this change.
+</p>
 
-      * ## Removing a concept from a visualization
-        If a concept is no longer of interest to you, you can grey out the concept (or all concepts in a specific semantic resource) or entirely remove it from the visualization. There are two ways to do this. If you want to grey out a single concept, you can click the light-blue arrow beneath any concept in visualization and select Dim Node. If you want to grey out multiple concepts, remove one or more concepts, or if you want to redisplay a greyed out concept, open the [Semantic resources and Concepts Displayed](#controldisplayconcepts) section of the tools menu.
+<ul><li><h2>
+<a id="worknodeexpansion" name="worknodeexpansion" class="anchor" href="#worknodeexpansion" aria-hidden="true"></a>Working with node expansions</h2></li></ul>
+<p align="justify">Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains filtering options for working with Expansion Sets so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.<br/>
+To view the Expansion Sets in your visualization, open the <b>Node Expansions Displayed section</b> of the tools menu. This section displays all the Expansion Sets generated as you work with your visualization. Under each set is a list of all the concepts affected by that change: use the <b>Plus (+)</b> and <b>Minus (-)</b> icons to expand or condense each set. To grey out a concept or an entire Expansion Set, clear the desired check box. To redisplay a greyed out item, reselect the check box.
+</p>
 
-   <a name="changedisplayconcepts"/>
+<ul><li><h2>
+<a id="sharesave" name="sharesave" class="anchor" href="#sharesave" aria-hidden="true"></a>Sharing and saving visualizations</h2></li></ul>
+<p align="justify">EcoPortal provides two options for sharing or saving a fully-formed visualization: you can send a digital image (screenshot) to anyone with a computer, or you can export a visualization to another EcoPortal user. To take a screenshot, click the <b>Screenshot</b> button in the upper-right corner of your visualization. You will be presented with options to save the image to your computer. To export a visualization to another EcoPortal user, open the Sharing section of the tools menu. Click the <b>Export</b> button and copy the specially-formatted text. You can then paste the text into an email. To import a visualization, open the <b>Sharing</b> section of the tools menu. Click the Import button, paste the specially-formatted text and click <b>Apply</b> The visualization will load in EcoPortal where you can view it as is or start manipulating it.
+</p>
 
-   * ## Changing how concepts are displayed
-     When visualizing semantic resource information, you can adjust how concepts are displayed from the tools menu. To open the tools menu, click Menu in the upper-right corner of your visualization.
-
-
-      <a name="layouts"/>
-
-      * ## Layouts
-        You can adjust the style of graph used to optimize the display of your visualization and to make it easier to view related information. The Layouts portion of the tools menu displays six different layouts:
-
-     1. **Center Layout**: This layout centers the concept that you used to start the visualization and positions all other concepts around it.
-     2. **Circle Layout**:  This layout displays the concepts in a circle.
-     3. **Vertical Layout**: This layout displays the concepts and child/parent relationships organized vertically.
-     4. **Horizontal Layout**: This layout displays the concepts and child/parent relationships organized horizontally.
-     5. **Force-Directed Layout**: This layout positions the concepts so that all the edges are of more or less equal length and with as few crossing edges as possible. Use the Force-Directed Layout when working with clusters of data to optimize the display of related groups of information.
-     6. **Radial Layout**: This layout displays the concepts outwards radially according to their hierarchy in the tree.
-
-
-      <a name="adjustdisplayedge"/>
-
-      * ## Adjusting the display of edges between concepts
-        The relationships among concepts are displayed as edges between nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, EcoPortal will display any other types of relationships defined by the semantic resource. If desired, you can change the colors used by the various types of edges. You can also temporarily filter (remove) certain edge types from your visualization: this may be useful when working with a complex visualization.
-        To change the color of an edge type, open the **Edge Types Displayed** section of the tools menu. This section displays all the different edge types used in your visualization. Click the line associated with the desired edge and a color pallet will open where you can select a new color. Once you have selected a color, click the Choose button at the bottom of the palette and the color will be applied to the visualization.
-        To filter an edge type in your visualization, open the **Edge Types Displayed** section of the tools menu and clear the desired check box. This will remove all lines associated with that type of edge from the visualization. To add them back in, reselect the check box.
-
-
-      <a name="controldisplayconcepts"/>
-
-      * ## Controlling the display of concepts and semantic resources
-        You can grey out multiple concepts or remove one or more concepts from a visualization. To do this, open the Semantic resources and Concepts Displayed section of the tools menu. This section displays all the semantic resources used in your visualization: each concept displayed is listed under the name of its semantic resource. When working with large numbers of concepts, use the **Plus (+)** and **Minus (-)** icons to expand or condense each semantic resource.
-
-        To grey out an item, clear the check box. That item will be greyed out in your visualization. To redisplay a greyed out concept or semantic resource, reselect the check box.
-If you would like to remove the item fully, after clearing the check box, click the **X** in the upper-right corner of the Semantic resources and Concepts Displayed section of the tools menu. This removes the concepts from the visualization—you can use the Undo tool to revert this change.
-
-
-      <a name="worknodeexpansion"/>
-
-      * ## Working with node expansions
-
-        Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains filtering options for working with Expansion Sets so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
-To view the Expansion Sets in your visualization, open the **Node Expansions Displayed section** of the tools menu. This section displays all the Expansion Sets generated as you work with your visualization. Under each set is a list of all the concepts affected by that change: use the **Plus (+)** and **Minus (-)** icons to expand or condense each set. To grey out a concept or an entire Expansion Set, clear the desired check box. To redisplay a greyed out item, reselect the check box.
-
-   <a name="sharesave"/>
-
-   * ## Sharing and saving visualizations
-     
-     EcoPortal provides two options for sharing or saving a fully-formed visualization: you can send a digital image (screenshot) to anyone with a computer, or you can export a visualization to another EcoPortal user. To take a screenshot, click the **Screenshot** button in the upper-right corner of your visualization. You will be presented with options to save the image to your computer. To export a visualization to another EcoPortal user, open the Sharing section of the tools menu. Click the **Export** button and copy the specially-formatted text. You can then paste the text into an email. To import a visualization, open the **Sharing** section of the tools menu. Click the Import button, paste the specially-formatted text and click **Apply**. The visualization will load in EcoPortal where you can view it as is or start manipulating it.
-
-   <a name="viewmappings"/>
-
-   * ## Viewing an overview of the mappings to a Semantic Resource
-
-     You can visualize a summary of semantic resources mapped to a specified semantic resource by clicking the **Mappings** tab from the EcoPortal Home page.
+<ul><li><h2>
+<a id="viewmappings" name="viewmappings" class="anchor" href="#viewmappings" aria-hidden="true"></a>Viewing an overview of the mappings to a Semantic Resource</h2></li></ul>
+<p align="justify">You can visualize a summary of semantic resources mapped to a specified semantic resource by clicking the <b>Mappings</b> tab from the EcoPortal Home page.
 Semantic resource nodes are displayed as two circles, with the inner circle representing the number of concepts mapped to the central semantic resource, and the outer circle representing the total number of concepts. You can use the slider to control the display of mapped semantic resources based on the total number of mapped nodes. You can hover over a node to display key information about the semantic resource, including the percentage of the semantic resource that is mapped with the specified semantic resource on the Mappings page.
+</p>
+
+<ul><li><h2>
+Semantic Resource Metrics in Ecoportal</h2></li></ul>
+<p align="justify">This section describes the metrics that EcoPortal calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the <a href="https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#bioportal-metadata"><b>BioPortal Ontology Metadata</b></a>. There are two groups of metrics:
+</p>
+<ul>
+<li><b>Statistical</b> metrics;</li>
+<li><b>Quality-control</b> and <b>quality-assurance</b> metrics.
+</ul>
+<p align="justify">Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in <b>OBO</b> format). 
+</p>
+<h3><b>Statistical Metrics</b></h3>
+<p align="justify">We calculate the following statistics on each semantic resource in EcoPortal:</p>
+<ul>
+<li><b>number of classes</b>: the number of named (not anonymous) classes in the semantic resource;</li>
+<li><b>number of properties</b>: the number of properties or slots in the semantic resource;</li>
+<li><b>number of individuals</b>: the number of individuals in the semantic resource;</li>
+<li><b>maximum depth</b>: the maximum depth of the hierarchy tree:
+<ul><li>for <b>OWL</b>, <b>RDFS</b>, <b>Protege</b>, and <b>RRF</b> ontologies, we consider only the "is-a" relationship as a hierarchical relationship;</li>
+<li>for <b>OBO</b> format ontologies, we consider the following relationships as hierarchical relationships: "is-a", "has-part", "inverse" of "develops-from".</li></ul></li>
+<li><b>average number of siblings</b>: the average number of siblings at one level in the tree;</li>
+<li><b>maximum number of siblings</b>: the maximum number of siblings in the semantic resource.</li>
 
 
-   * ## Semantic Resource Metrics in Ecoportal
-     This section describes the metrics that EcoPortal calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the [**BioPortal Ontology Metadata**](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#bioportal-metadata). There are two groups of metrics:  
 
-       - **Statistical** metrics 
-       - **Quality-control** and **quality-assurance** metrics  
-     
-       Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in **OBO** format). 
 
-      * ## Statistical Metrics
-        We calculate the following statistics on each semantic resource in EcoPortal:
-
-         - **number of classes**: the number of named (not anonymous) classes in the semantic resource.
-         - **number of properties**: the number of properties or slots in the semantic resource.
-         - **number of individuals**: the number of individuals in the semantic resource.
-         - **maximum depth**: the maximum depth of the hierarchy tree.
-           - For **OWL**, **RDFS**, **Protege**, and **RRF** ontologies, we consider only the `is-a` relationship as a hierarchical relationship
-           - For **OBO** format ontologies, we consider the following relationships as hierarchical relationships: `is-a`, `has-part`, `inverse` of `develops-from`
-         - **average number of siblings**: the average number of siblings at one level in the tree.
-         - **maximum number of siblings**: the maximum number of siblings in the semantic resource.
 
       * ## Quality-Control and Quality-Assurance Metrics
         We calculate the following metrics that may give some indication of the quality of the semantic resource and help semantic resource authors improve the quality. To improve their usefulness, we limit the size of lists for any one of these metrics to 200. Semantic resources with more than 200 classes in a category will still have the total number of classes in that category counted, but no list will be available.
