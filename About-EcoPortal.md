@@ -25,7 +25,8 @@ This page describes the general information about EcoPortal:
 
 ## Why EcoPortal and how it works?
 <p align="justify">
-In the last decade, ecological research groups and infrastructures have contributed to the production of core and domain ontologies as well as of controlled vocabularies to facilitate data discovery, integration and interoperability
+In the last decade, ecological research groups and infrastructures have contributed to the production of core and domain ontologies as well as of controlled vocabularies to increase data discovery, integration and interoperability.
+To make easy finding and using all these semantic resources
 
 To address the today’s ecological challenges, it is necessary to use data coming from different disciplines and providers. The data discovery, integration and interoperability are highly labour-intensive and often ambiguous in semantic terms. To improve the location, interpretation and integration of data based on its inherent meaning, vocabularies can help in harmonizing and enriching descriptions of data, providing a formal mechanism for the definition of terms and their relationships. To satisfy these emerging needs LifeWatch ERIC developed a Semantic Resources Catalogue (EcoPortal) focused on the Biodiversity and Ecosystem Research.
  
