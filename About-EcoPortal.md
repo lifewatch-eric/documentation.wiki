@@ -72,9 +72,8 @@ TODO
     </td>
     <td align="center" width="300" height="300">
       <h3>Ilaria Rosati</h3>
-      <p>Data Manager - LifeWatch Italy<p/>
-      <p>Research Institute on Terrestrial Ecosystems - National Research CouncilC<p/>
-      <p>Research Council</p>
+      <p>Data Scientist - LifeWatch Italy<p/>
+      <p>Research Institute on Terrestrial Ecosystems - National Research Council<p/>
       <address>
        <a href="mailto:ilaria.rosati@cnr.it">ilaria.rosati@cnr.it</a>
       </address>
@@ -104,16 +103,6 @@ TODO
   </tr>
   <tr>
     <td align="center" width="200" height="200">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/lucia-vaira.png" alt="vaira"/>
-    </td>
-    <td align="center" width="300" height="300">
-      <h3>Lucia Vaira</h3>
-      <p>LifeWatch ERIC Web Portal Officer<p/>
-      <address>
-       <a href="mailto:lucia.vaira@lifewatch.eu">lucia.vaira@lifewatch.eu</a>
-      </address>
-    </td>
-    <td align="center" width="200" height="200">
          <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/pierfrancesco-tommasino.jpg" alt="tommasino"/>
     </td>
     <td align="center" width="300" height="300">
@@ -121,6 +110,16 @@ TODO
       <p>Research fellow - LifeWatch ERIC<p/>
       <address>
        <a href="mailto:tommasinofrancesco93@gmail.com">tommasinofrancesco93@gmail.com</a>
+      </address>
+    </td>
+    <td align="center" width="200" height="200">
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/.png" alt="vaira"/>
+    </td>
+    <td align="center" width="300" height="300">
+      <h3> </h3>
+      <p> <p/>
+      <address>
+       <a href=" "> </a>
       </address>
     </td>
   </tr>
