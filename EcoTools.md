@@ -142,16 +142,12 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 <ol>
   <li><b>Layout</b>: this tool allows you to control the <a href="#layouts">layout of the visualization</a>.</li>
   <li><b>Node Utilities</b>: this tool allows you to <a href="#searchconcepts">search for a concept</a> in your visualization or to <a href="#addconceptvisualization">add a concept by its EcoPortal identifier</a>.</li>
-  <li>Sharing</b>: this tool allows you to export a visualization for <a href="#sharesave">sharing with others</a>, or import a visualization that someone sent you.</li>
+  <li><b>Sharing</b>: this tool allows you to export a visualization for <a href="#sharesave">sharing with others</a>, or import a visualization that someone sent you.</li>
+<li><b>Edge Types Displayed</b>: this option displays a list of all the <a href="#adjustdisplayedge">different concept relationships in your visualization</a>. It also allows you to change the colors of the lines used for each relationship, and dim (grey out) or remove the concepts associated with certain types of relationships.</li>
+<li><b>Semantic resources and Concepts Displayed</b>: this option displays a <a href="#adjustdisplayedge">list of all the the concepts and semantics resources</a> displayed in your visualization. It also allows you to dim (grey out) or remove the concepts or semantic resources displayed.</li>
+<li><b>Node Expansions Displayed</b>: this option displays a <a href="#worknodeexpansions">list of Expansion Sets</a> —groupings of concepts that you added to the visualization at a specific moment in time. It allows you to dim (grey out) or remove the concepts or semantic resources displayed without having to select one concept at a time.</li>
+<li><b>Minimap</b>: this option displays a small overview of your visualization and is handy when you are working with many concepts, especially if they scroll off the screen. You can drag the grey box to focus your visualization on a particular area of interest.</li>
 </ol>
-     1. **Layout**:  This tool allows you to control the [layout of the visualization](#layouts).
-     2. **Node Utilities**: This tool allows you to [search for a concept](#searchconcepts) in your visualization or [add a concept by its EcoPortal identifier](#addconceptvisualization).
-     3. **Sharing**: This option allows you to export a visualization for [sharing with others](#sharesave), or import a visualization that someone sent you.
-     4. **Edge Types Displayed**: This option displays a list of all the [different concept relationships in your visualization](#adjustdisplayedge). It also allows you to change the colors of the lines used for each relationship, and dim (grey out) or remove the concepts associated with certain types of relationships. 
-     5. **Semantic resources and Concepts Displayed**: This option displays a [list of all the concepts and semantics resources](#controldisplayconcepts) displayed in your visualization. It also allows you to dim (grey out) or remove the concepts or semantic resources displayed.
-     6. **Node Expansions Displayed**: This option displays a [list of Expansion Sets](#worknodeexpansions)—groupings of concepts that you added to the visualization at a specific moment in time. It allows you to dim (grey out) or remove the concepts or semantic resources displayed without having to select one concept at a time.
-     7. **Minimap**: This displays a small overview of your visualization and is handy when you are working with many concepts, especially if they scroll off the screen. You can drag the grey box to focus your visualization on a particular area of interest.
-
 
       <a name="undoingredoingactions"/>
 
