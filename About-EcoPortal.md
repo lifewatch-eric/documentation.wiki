@@ -112,13 +112,13 @@ TODO
       </address>
     </td>
     <td align="center" width="200" height="200">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/pierfrancesco-tommasino.jpg" alt="tommasino"/>
+         <img src="" alt=""/>
     </td>
     <td align="center" width="300" height="300">
-      <h3>Pierfrancesco Tommasino</h3>
-      <p>LifeWatch ERIC Research Fellow<p/>
+      <h3></h3>
+      <p><p/>
       <address>
-       <a href="mailto:tommasinofrancesco93@gmail.com">tommasinofrancesco93@gmail.com</a>
+       <a href=""></a>
       </address>
     </td>
   </tr>
