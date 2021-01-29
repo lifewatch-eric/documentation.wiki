@@ -109,7 +109,7 @@ To view the notes for a particular term, navigate to the semantic resource and t
 
    * ## Viewing and editing notes
 
-<p align="justify">To view all notes for a semantic resource, choose the semantic resource from the Browse page and then select "Notes" from the drop-down list.
+<p align="justify">To view all notes for a semantic resource, choose the semantic resource from the "Browse" page and then select "Notes" from the dropdown list.
 To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Notes" tab in the right-hand panel.
 </p>
 
@@ -139,12 +139,12 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 </div>
 <br/><br/>
 
-<p align="justify">When visualizing a semantic resource, you can display a menu of tools that allow you to work with and customize your visualization. To open the tools menu, click Menu in the upper-right corner of your visualization.
+<p align="justify">When visualizing a semantic resource, you can display a menu of tools that allows you to work with and customize your visualization. To open the tools menu, click "Menu" in the upper-right corner of your visualization.
 </p>
 <div align="justify">
 <ol>
   <li><b>Layout</b>: this tool allows you to control the <a href="#layouts">layout of the visualization</a>.</li>
-  <li><b>Node Utilities</b>: this tool allows you to <a href="#searchconcepts">search for a concept</a> in your visualization or to <a href="#addconceptvisualization">add a concept by its EcoPortal identifier</a>.</li>
+  <li><b>Node Utilities</b>: this tool allows you to <a href="#searchconcepts">search for a concept</a> in your visualization or to <a href="#addconceptvisualization">add a concept by using its EcoPortal identifier</a>.</li>
   <li><b>Sharing</b>: this tool allows you to export a visualization for <a href="#sharesave">sharing with others</a>, or import a visualization that someone sent you.</li>
 <li><b>Edge Types Displayed</b>: this option displays a list of all the <a href="#adjustdisplayedge">different concept relationships in your visualization</a>. It also allows you to change the colors of the lines used for each relationship, and dim (grey out) or remove the concepts associated with certain types of relationships.</li>
 <li><b>Semantic resources and Concepts Displayed</b>: this option displays a <a href="#adjustdisplayedge">list of all the the concepts and semantics resources</a> displayed in your visualization. It also allows you to dim (grey out) or remove the concepts or semantic resources displayed.</li>
@@ -156,17 +156,16 @@ You can also display the "Term Neighbourhood", which contains the immediate pare
 <ul><li><h2>
 <a id="undoingredoingactions" name="undoingredoingactions" class="anchor" href="#undoingredoingactions" aria-hidden="true"></a>Undoing and redoing actions</h2></li></ul>
 <p align="justify">EcoPortal provides a few options for backing out of or reapplying a change to a visualization. To move back or forward one step, click the large back or forward arrow in the top-left portion of the Visualization panel. To go back or forward several steps, click the small arrow to display a dropdown list of previously performed or previously undone actions.<br/>
-Please note that the undo and redo tools do not work with the check box-style filters in the tools menu. However, undo/redo will work if you have removed a concept, semantic resource, or node expansion from the tools menu. In addition, the tools do not work with color changes, nor with layout changes that are not followed by the addition or removal of a node---this way, moving a single node repeatedly won't make a long and useless undo list.
+Please note that the undo and redo tools do not work with the check box-style filters in the tools menu. However, undo/redo will work if you have removed a concept, semantic resource, or node expansion from the tools menu. Moreover, the tools do not work with color changes, nor with layout changes that are not followed by the addition or removal of a node. In this way, moving a single node repeatedly will not make a long and useless undo list.
 </p>
 
 <ul><li><h2>
 <a id="viewinformationconcept" name="viewinformationconcept" class="anchor" href="#viewinformationconcept" aria-hidden="true"></a>Viewing information about a concept or relationship</h2></li></ul>
-<p align="justify">You can click a concept to display detailed information about it and the semantic resource it resides in.
-You can also hover over a line to <a href="#adjustdisplayedge">determine the type of relationship</a> between two concepts.
+<p align="justify">You can click a concept to display detailed information about it and the semantic resource that resides in. You can also hover on a line to <a href="#adjustdisplayedge">determine the type of relationship</a> between two concepts.
 </p>
 <ul><li><h2>
 <a id="searchconcepts" name="searchconcepts" class="anchor" href="#searchconcepts" aria-hidden="true"></a>Searching for concepts</h2></li></ul>
-<p align="justify">When working with visualization, you can search for a concept that is displayed in the graph. To do this, open the <b>Node Utilities</b> section of the tools menu and paste or type the characters or full name you’d like to locate in the visualization. Click the <b>Locate Node</b> button. EcoPortal briefly highlights the matching concepts using an animated blue circle.
+<p align="justify">When working with visualization, you can search for a concept that is displayed in the graph. To do this, open the <b>Node Utilities</b> section of the tools menu and paste or type the characters or full name you would like to locate in the visualization. Click the <b>Locate Node</b> button. EcoPortal briefly highlights the matching concepts using an animated blue circle.
 </p>
 <ul><li><h2>
 <a id="displayconcepts" name="displayconcepts" class="anchor" href="#displayconcepts" aria-hidden="true"></a>Displaying other concepts</h2></li></ul>
@@ -177,9 +176,10 @@ You can also hover over a line to <a href="#adjustdisplayedge">determine the typ
 <li><b>Expand Concepts</b>: this option displays the children of the concept, if applicable.</li>
 <li><b>Expand Mappings</b>: this option displays any mappings related to the concept, if applicable.</li>
 <li><b>Refocus Node</b>: this will regenerate the visualization using the selected concept as the focus. All other nodes will be removed.
-<li><b>Dim Node</b>: this option greys out the concept. For more information, see <a href="#removeconceptvisualization">Removing a mapping or concept from a visualization</a>.
+<li><b>Dim Node</b>: this option greys out the concept. For more information, see <a href="#removeconceptvisualization">Removing a mapping or concept from a visualization</a>.</li>
+</ol>
 </div>
-<p align="justify">This makes it possible to visualize multiple semantic resources at once and see the relationships between them. To make it easier to see relationships, EcoPortal uses <a href="#controldisplayconcepts">colors to identify semantic resources</a>. However, depending on how many semantic resources you are working with, some colors may be duplicated. Each time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains options for <a href="#worknodeexpansion">working with Expansion Sets</a> so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
+<p align="justify">This makes it possible to visualize multiple semantic resources at once and see the relationships among them. To make it easier to see relationships, EcoPortal uses <a href="#controldisplayconcepts">colors to identify semantic resources</a>. However, depending on how many semantic resources you are working with, some colors may be duplicated. Every time you expand a concept or display mappings, EcoPortal treats this as an Expansion Set. The tools menu contains options for <a href="#worknodeexpansion">working with Expansion Sets</a> so that you can easily reduce or increase the complexity of visualization without having to manually adjust the display of multiple nodes.
 </p>
 <ul><li><h2>
 <a id="addconceptvisualization" name="addconceptvisualization" class="anchor" href="#addconceptvisualization" aria-hidden="true"></a>Adding a concept to a visualization using its unique ID</h2></li></ul>
