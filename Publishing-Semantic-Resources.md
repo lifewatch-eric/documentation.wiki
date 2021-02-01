@@ -18,36 +18,35 @@
 <a name="submitresource"/>
 
 * ## Submitting a Semantic Resource 
-  If you haven’t already signed up for an account at the EcoPortal website, you’ll need to do that first:   
 
-    - Login EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F)
-    - Registration EcoPortal: [link](http://ecoportal.lifewatchitaly.eu/accounts/new)  
-   
-  Once you have an account and are logged in, navigate to the Browse page:  
-
-    - http://ecoportal.lifewatchitaly.eu/ontologies
-
-  and click the "[Submit New Ontology](http://ecoportal.lifewatchitaly.eu/ontologies/new)" button.  
-    In the resulting form, you’ll be asked to fill out some [metadata](#ecoportalmetadata) about your semantic resource, e.g., name, acronym, etc. If you do not want the public to see your semantic resource, you can specify it as private, then indicate what accounts should have access to it.
-
-  Once you’ve filled out the form, click the "Create ontology" button. This will create the semantic resource summary page for your semantic resource. Note that so far you are only describing the semantic resource in general terms, not submitting a specific file.
-
-  Finally on the summary page, you can click the "Add submission” link. This new submission form is where you’ll be able to specify your semantic resource file, as well as things like the description of this update, the version number, and so on.
-
-  Once you have created the semantic resource submission, usually right away you can access its basic information and possibly its classes, if there are not too many of them. More detailed indexing takes place asynchronously, often scheduled at night. All of that should be finished by the next day (Pacific Time); if not, send an email to the support list.
-
+<p align="justify">In order to submit a semantic resource, you need to sign up for an account at the EcoPortal website:</p>
+<div align?"justify">
+<ul>
+<li>Login EcoPortal: <a href="http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F" target="_blank">link</a></li>
+<li>Registration EcoPortal: <a href="http://ecoportal.lifewatchitaly.eu/accounts/new" target="_blank">link</a></li>
+</ul>
+</div>   
+<p align="justify">Once you have an account and are logged in, navigate to the Browse page: <a href="http://ecoportal.lifewatchitaly.eu/ontologies" target="_blank">http://ecoportal.lifewatchitaly.eu/ontologies</a> and click the <a href="http://ecoportal.lifewatchitaly.eu/ontologies/new">Submit New Ontology </a>button. 
+<br/>
+In the resulting form, you will be asked to fill out some <a href="#ecoportalmetadata">metadata</a> about your semantic resource, e.g., name, acronym, etc. If you do not want the public to see your semantic resource, you can specify it as private, then indicate what accounts should have access to it.
+<br/>
+Once you have ve filled out the form, click the "Create ontology" button. This will create the semantic resource summary page for your semantic resource. Note that so far you are only describing the semantic resource in general terms, not submitting a specific file. Finally on the summary page, you can click the "Add submission” link. This new submission form is where you will be able to specify your semantic resource file, as well as things like the description of this update, the version number, and so on.
+<br/>
+Once you have created the semantic resource submission, usually right away you can access its basic information and possibly its classes, if there are not too many of them. More detailed indexing takes place asynchronously, often scheduled at night. All of that should be finished by the next day (Pacific Time); if not, send an email to the support list.
+</p>
 
 <a name="ecoportalmetadata"/>
 
 * ## EcoPortal Metadata
-  This document outlines the design of the metadata representation in **EcoPortal**. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.    
-    
-  **Note**: EcoPortal being customization of [OntoPortal](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) uses as metadata schema those belonging to BioPortal available at the following [link](https://www.bioontology.org/wiki/BioPortal_Metadata), moreover other metadata have been added in order to use them for [DATACITE](https://datacite.org/) which will be described in detail in the EcoPortal Metadata section.
-
-  We have implemented significant changes (compared to **NCBO BioPortal**) in terms of metadata for publishing semantic resources.  
-  In **EcoPortal** we have extended the [BioPortal Metadata](https://www.bioontology.org/wiki/BioPortal_Metadata) set with [DataCite Metadata Schema](https://schema.datacite.org/). We preferred to integrate only the metadata necessary to obtain the [DOI (Digital object identifier)](https://www.doi.org/), that is a unique identifier in the world that allows to identify any digital resource whatever it is.
-        The [DataCite Metadata Schema 4.3 Released on August 16, 2019](https://schema.datacite.org/meta/kernel-4.3/) has been integrated into EcoPortal.
-  The minimum set of metadata required to obtain the **DOI** is as follows:  
+<p align="justify">This document outlines the design of the metadata representation in **EcoPortal**. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.    
+<br/>
+<b>Note</b>: EcoPortal, being a customization of <a href="https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance" target="_blank">OntoPortal</7a>, uses as metadata schema those belonging to BioPortal available at the following <a href="https://www.bioontology.org/wiki/BioPortal_Metadata" target="_blank">link</a>, moreover other metadata have been added in order to use them for <a href="https://datacite.org/" target="_blank">DATACITE</a> which will be described in detail in the EcoPortal Metadata section.
+<br/>
+We have implemented significant changes (compared to <b>NCBO BioPortal</b> in terms of metadata for publishing semantic resources.  
+In <b>EcoPortal</b> we have extended the <a href="https://www.bioontology.org/wiki/BioPortal_Metadata" target="_blank">BioPortal Metadata</a> set with <a href="https://schema.datacite.org/" target="_blank">DataCite Metadata Schema</a>. We preferred to integrate only the metadata necessary to obtain the <a href="https://www.doi.org/" target="_blank">DOI (Digital object identifier)</a>, that is a unique identifier in the world that allows to identify any digital resource whatever it is.
+<br/>
+The <a href="https://schema.datacite.org/meta/kernel-4.3/" target="_blank">DataCite Metadata Schema 4.3 Released on August 16, 2019</a> has been integrated into EcoPortal. The minimum set of metadata required to obtain the <b>DOI</b> is as follows: 
+</p> 
   <table>
          <tr>
           <th>ID</th>
