@@ -113,6 +113,8 @@ To view the notes for a particular term, navigate to the semantic resource and t
 To view the notes for a particular term, navigate to the semantic resource and term (using the "Browse" tab and select the terms item from the dropdown) and then select the "Notes" tab in the right-hand panel.
 </p>
 
+
+
        > Note: This section contains information on all the functions concerning visualization (Classes> Visualization). It must be updated in the hypothesis that the migration to OntoPortal 3.0 is carried out. 
 
    <a name="displayconceptsmappings"/>
