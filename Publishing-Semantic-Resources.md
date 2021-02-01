@@ -536,22 +536,25 @@ The <a href="https://schema.datacite.org/meta/kernel-4.3/" target="_blank">DataC
 </ul>
 <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifierLabel.png" alt="identifierList"/>
 <ul>
-<li><<b>DOI</b>: if you have the DOI for that semantic resource, select DOI and enter it in the Identifier field.</li>
-<li><<b>Other</b>: if you have another type of identifier, select Other and enter it in the Identifier field.</li>
-<li><<b>None</b>: if you do not have the DOI for that semantic resource, you can select the tick(<b>I want require a DOI</b>) to request the DOI from the EcoPortal administration.</li>
+<li><b>DOI</b>: if you have the DOI for that semantic resource, select DOI and enter it in the Identifier field.</li>
+<li><b>Other</b>: if you have another type of identifier, select Other and enter it in the Identifier field.</li>
+<li><b>None</b>: if you do not have the DOI for that semantic resource, you can select the tick(<b>I want require a DOI</b>) to request the DOI from the EcoPortal administration.</li>
 </ul>
 <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifier.png" alt="identifier"/>
-    
 
-
-     
-    - [**Creator**](#id_2), [**creatorName**](#id_2.1), [**nameType**](#id_2.2.1), [**givenName**](#id_2.2), [**familyName**](#id_2.3), [**nameIdentifier**](#id_2.4), [**nameIdentifierSchememe**](#id_2.4.1), [**schemeURI**](#id_2.4.2), [**affiliation**](#id_2.5), [**affiliationIdentifier**](#id_2.5.1), [**affiliationIdentifierSche**](#id_2.5.2), [**SchemeURI**](#id_2.5.3)
-      ![creatorsPerson](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsPerson.png)
-      ![creatorsOrganization](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsOrganization.png)
-    - [**Title**](#id_3), [**titleType**](#id_3.1)
-      ![titles](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/titles.png)
-    - [**Publisher**](#id_4), [**PublicationYear**](#id_5), [**ResourceType**](#id_10), [**resourceTypeGeneral**](#id_10.1)
-      ![publisher-publication-resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/publisher-publication-resource.png)
+<ul>
+<li><a href="#id_2"><b>Creator</b></a>, <a href="#id_2.1"><b>creatorName</b></a>, <a href="#id_2.2.1"><b>nameType</b></a>, <a href="#id_2.2.2"><b>givenName</b></a>, <a href="#id_2.3"><b>familyName</b></a>, <a href="#id_2.4"><b>nameIdentifier</b></a>, <a href="#id_2.4.1"><b>nameIdentifierSchememe</b></a>, <a href="#id_2.4.2"><b>schemeURI</b></a>, <a href="#id_2.5"><b>affiliation</b></a>, <a href="#id_2.5.1"><b>affiliationIdentifier</b></a>, <a href="#id_2.5.2"><b>affiliationIdentifierSche</b></a>, <a href="#id_2.5.3"><b>SchemeURI</b></a></li>
+</ul>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsPerson.png" alt="creatorsPerson"/>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsOrganization.png" alt="creatorsOrganization"/>
+<ul>
+<li><a href="#id_3"><b>Title</b></a>, <a href="#id_3.1"><b>titleType</b></a></li>
+</ul>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/titles.png" alt="titles"/>
+<ul>
+<li><a href="#id_4"><b>Publisher</b></a>, <a href="#id_5"><b>PublicationYear</b></a>, <a href="#id_10"><b>ResourceType</b></a>, <a href="#id_10.1"><b>resourceTypeGeneral</b></a></li>
+</ul>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/publisher-publication-resource.png" alt="publisher-publication-resource"/>
   
 
 <a name="howtoupdate"/>
