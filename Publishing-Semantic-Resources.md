@@ -119,16 +119,15 @@ The <a href="https://schema.datacite.org/meta/kernel-4.3/" target="_blank">DataC
          </tr>
   </table>  
 
-  Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.  
-
-  Note: The fourth column, Cardinality, indicates cardinality/quantity constraints for the properties as follows:   
-
-    - 0-&#8734; = optional and repeatable  
-    - 0-1 = optional, but not repeatable  
-    - 1-&#8734; = required and repeatable
-    - 1 = required, but not repeatable  
-  ***
- 
+<p align="justify">Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.  
+<br/> Note: The fourth column, Cardinality, indicates cardinality/quantity constraints for the properties as follows: 
+</p>
+<ul>
+<li>0-&#8734; = optional and repeatable</li>
+<li>0-1 = optional, but not repeatable</li>
+<li>1-&#8734; = required and repeatable</li>
+<li>1 = required, but not repeatable </li>
+</ul> 
 
   <table>
     <tr>
