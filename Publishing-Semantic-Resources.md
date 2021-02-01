@@ -38,7 +38,7 @@ Once you have created the semantic resource submission, usually right away you c
 <a name="ecoportalmetadata"/>
 
 * ## EcoPortal Metadata
-<p align="justify">This document outlines the design of the metadata representation in **EcoPortal**. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.    
+<p align="justify">This document outlines the design of the metadata representation in <b>EcoPortal</b>. The metadata includes the description of the semantic resource themselves (and their versions), mappings, reviews, marginal notes, projects, and users. The document describes the requirements for metadata presentation, the architecture and the details of implementing this architecture and accessing it in EcoPortal.    
 <br/>
 <b>Note</b>: EcoPortal, being a customization of <a href="https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance" target="_blank">OntoPortal</7a>, uses as metadata schema those belonging to BioPortal available at the following <a href="https://www.bioontology.org/wiki/BioPortal_Metadata" target="_blank">link</a>, moreover other metadata have been added in order to use them for <a href="https://datacite.org/" target="_blank">DATACITE</a> which will be described in detail in the EcoPortal Metadata section.
 <br/>
@@ -119,7 +119,7 @@ The <a href="https://schema.datacite.org/meta/kernel-4.3/" target="_blank">DataC
          </tr>
   </table>  
 
-<p align="justify">Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.  
+<p align="justify">Some of the above properties have sub-attributes. All the properties and sub-properties integrated into <b>EcoPortal</b> are listed below.  
 <br/><b>Note</b>: The fourth column, Cardinality, indicates cardinality/quantity constraints for the properties as follows: 
 </p>
 <ul>
