@@ -24,6 +24,7 @@
 <a name="ecoportalapi"/>
 
 # Programming with the EcoPortal API
+<div align="center">
 Documentation about how to use the EcoPortal REST API to access information is available here:
  - http://ecoportal.lifewatch.eu:8080/documentation   
 
