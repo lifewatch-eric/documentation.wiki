@@ -41,13 +41,13 @@ To request the creation of a project in <b>VocBench EcoPortal</b> the user has t
 <li><b>Existing semantic resource?</b>: in this field the <b>name</b> and <b>acronym</b> of the semantic resource published in <b>EcoPortal</b> must be reported. E.g. <a href="http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS" target="_blank">Fish Traits Thesaurus (FISHTRAITS)</a>. By default the last submission in EcoPortal is loaded, otherwise specify the version from which to start editing in VocBench. <b>NOTE</b>: to request editing of an EcoPortal semantic resource, you must be the <a href="https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#submitting-a-semantic-resource" target="_blank">owner of that resource</a>.</li>
 <li><b>New semantic resource?</b>: if instead you want to create a new project that will be deployed in EcoPortal, the user must fill in this field by entering the name of the project that will be created by the administrator. E.g. FISHTRAITS. <b>NOTE</b>: in this case it is advisable to specify the <b>name</b> that will be used in EcoPortal as the name of the project.</li>
 <li><b>BaseURI</b>: the user fills in this field if he has fill in the "New semantic resource" field as it is necessary to specify it for the creation of a project. If instead the "Existing semantic resource" field has been filled in, the user does not need to specify it.</li>
-<li><b>Model</b>: in this field the user enters the model of the new project which can be <a href="https://www.w3.org/TR/owl-features/" target"_blank">OWL</a> or <a href="https://www.w3.org/TR/skos-reference/" target"_blank">SKOS</a>.<b>NOTE</b>: To understand the support of the SKOS model in EcoPortal we recommend reading the following <a href="#skossupport">section</a>.
+<li><b>Model</b>: in this field the user enters the model of the new project which can be <a href="https://www.w3.org/TR/owl-features/" target"_blank">OWL</a> or <a href="https://www.w3.org/TR/skos-reference/" target"_blank">SKOS</a>. <b>NOTE</b>: To understand the support of the SKOS model in EcoPortal we recommend reading the following <a href="#skossupport">section</a>.
 </li>
 </ul>
 <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/registration-VocBench.png" alt="registration-VocBench-Form"/>
 </li>
 <li>If the user is already registered in VocBench EcoPortal and wants to request a new project, it is possible to fill in the form on the <a href="https://vocbench.lifewatchitaly.eu/vocbench3/#/Home" target"_blank">HomePage</a> by pressing the "Request Project" button.
-Projects in VocBench created by the administrator for users have the following default settings:
+Projects in VocBench created by the administrator for users have the following default settings:<br/>
 <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/createProject.png" alt="createProjectConf"/>
 </li>
 </ul>
