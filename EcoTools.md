@@ -46,7 +46,7 @@
 
 ## Home Page
 ![EcoPortal](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoPortal.png)
-**EcoPortal** provides access to ecological semantic resources and to tools for working with them. EcoPortal allows you to:
+**EcoPortal** provides access to ecological semantic resources and tools for working with them. EcoPortal allows you to:
  * [browse](#browse) the semantic resources;
  * [search](#search) for a term across multiple semantic resources;
  * [browse mappings](#mappings) among terms in different semantic resources;
@@ -57,7 +57,7 @@
  * [create and edit semantic resources](#vocbench) with Vocbench Editor.
 
 <p align="justify">
-All information available through the EcoPortal website is also available through the <a href="http://ecoportal.lifewatch.eu:8080/documentation" target="_blank">EcoPortal Web service REST API</a>. Please see <a href="./../Developer" target="_blank">REST API documentation</a>for more information.
+All information available through the EcoPortal website is also available through the <a href="http://ecoportal.lifewatch.eu:8080/documentation" target="_blank">EcoPortal Web service REST API</a>. Please see <a href="./../Developer" target="_blank">REST API documentation</a> for more information.
 </p>
 
 
@@ -473,7 +473,7 @@ To cite the NCBO Ontology Recommender, please use: <a href="https://jbiomedsem.b
 <a id="annotator" name="annotator" class="anchor" href="#annotator" aria-hidden="true"></a>Annotator</h2></li>
 <p align="justify">To <b>generate annotations</b> for text, simply enter text in the box and press the submit button. The system matches words in the text to terms in semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and ids.
 <br/>
-In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF) the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. You use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match.
+In addition to the direct matches, the user may <b>expand the set of matches</b> by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF) the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. You use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match.
 <br/>
 To generate annotations programmatically see the <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator" target="_blank">REST API documentation</a>.
 <br/>
@@ -499,7 +499,7 @@ The "VocBench tool" is present in the portal within the NavBar "Tool" menu.
 The official documentation of VocBench can be consulted at the following <a href="http://vocbench.uniroma2.it/doc/" target="_blank">link</a>.
 For a detailed description of the VocBench version for EcoPortal, please refer to the following <a href="https://github.com/lifewatch-eric/documentation/wiki/Creating-and-Editing-Semantic-Resources" target="_blank">page</a>.
 <br/>
-Note: At this moment it is not possible to make a single registration on EcoPortal and VocBench for now you have to register for both services. Improvement in <a href="https://ontoportal.org/ontoportal-virtual-appliance-release-3-0-is-here/" target="_blank">OntoPortal3.0</a>.
+<b>Note</b>: At this moment it is not possible to make a single registration on EcoPortal and VocBench for now you have to register for both services. Improvement in <a href="https://ontoportal.org/ontoportal-virtual-appliance-release-3-0-is-here/" target="_blank">OntoPortal3.0</a>.
 </p>
 </ul>
   
