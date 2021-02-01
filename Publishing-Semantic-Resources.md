@@ -120,7 +120,7 @@ The <a href="https://schema.datacite.org/meta/kernel-4.3/" target="_blank">DataC
   </table>  
 
 <p align="justify">Some of the above properties have sub-attributes. All the properties and sub-properties integrated into **EcoPortal** are listed below.  
-<br/> Note: The fourth column, Cardinality, indicates cardinality/quantity constraints for the properties as follows: 
+<br/><b>Note</b>: The fourth column, Cardinality, indicates cardinality/quantity constraints for the properties as follows: 
 </p>
 <ul>
 <li>0-&#8734; = optional and repeatable</li>
@@ -527,16 +527,23 @@ The <a href="https://schema.datacite.org/meta/kernel-4.3/" target="_blank">DataC
           </td>
           </tr>
   </table>
+<p align="justify">In <b>EcoPortal</b> the user enters the DataCite metadata after clicking the <a href="http://ecoportal.lifewatchitaly.eu/ontologies/new" target="_blank">Submit New Ontology</a> button on the <a href="http://ecoportal.lifewatchitaly.eu/ontologies" target="_blank">Ontology Browser page</a>.
+<br/>Once the information relating to the loaded semantic resource has been entered, the form <b>NEW METADATA</b> is shown where the user must fill in to add the DataCite metadata: 
+</p>
+<div align="justify">
+<ul>
+<li><a href="#id_1"><b>Identifier</b></a>, <a href="#id_1.1"><b>identifierType</b></a>: the user can select in the Type field:</li>
+</ul>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifierLabel.png" alt="identifierList"/>
+<ul>
+<li><<b>DOI</b>: if you have the DOI for that semantic resource, select DOI and enter it in the Identifier field.</li>
+<li><<b>Other</b>: if you have another type of identifier, select Other and enter it in the Identifier field.</li>
+<li><<b>None</b>: if you do not have the DOI for that semantic resource, you can select the tick(<b>I want require a DOI</b>) to request the DOI from the EcoPortal administration.</li>
+</ul>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifier.png" alt="identifier"/>
+    
 
-  In **EcoPortal** the user enters the DataCite metadata after clicking the ["Submit New Ontology"](http://ecoportal.lifewatchitaly.eu/ontologies/new) button on the [Ontology Browser page](http://ecoportal.lifewatchitaly.eu/ontologies).
-  Once the information relating to the loaded semantic resource has been entered, the form **"NEW METADATA"** is shown where the user must fill in to add the DataCite metadata: 
-    - [**Identifier**](#id_1), [**identifierType**](#id_1.1):  
-      The user can select in the Type field:
-      ![identifierList](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifierLabel.png)
-      - **DOI**: If you have the DOI for that semantic resource, select DOI and enter it in the Identifier field.
-      - **Other**: If you have another type of identifier, select Other and enter it in the Identifier field.
-      - **None**: If you do not have the DOI for that semantic resource, you can select the tick(**I want require a DOI**) to request the DOI from the EcoPortal administration.
-        ![identifier](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/identifier.png)
+
      
     - [**Creator**](#id_2), [**creatorName**](#id_2.1), [**nameType**](#id_2.2.1), [**givenName**](#id_2.2), [**familyName**](#id_2.3), [**nameIdentifier**](#id_2.4), [**nameIdentifierSchememe**](#id_2.4.1), [**schemeURI**](#id_2.4.2), [**affiliation**](#id_2.5), [**affiliationIdentifier**](#id_2.5.1), [**affiliationIdentifierSche**](#id_2.5.2), [**SchemeURI**](#id_2.5.3)
       ![creatorsPerson](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/DataCiteMetadata/creatorsPerson.png)
