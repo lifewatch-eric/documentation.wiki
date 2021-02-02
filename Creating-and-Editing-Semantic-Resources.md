@@ -29,12 +29,14 @@
 ***
 <a name="createupdatevocbench"/>
 
-# Creating and Editing Semantic Resource in VocBench
+# Creating and Editing Semantic Resource in VocBench  
+
 <p align="justify">At this moment <a href="https://vocbench.lifewatchitaly.eu/vocbench3/" target="_blank">VocBench EcoPortal</a> is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of <a href="http://vocbench.uniroma2.it/doc/user/roles_adm.jsf" target="_blank">Project Manager</a> to the user who has requested it.
 <br/>
 To request the creation of a project in <b>VocBench EcoPortal</b> the user has two possibilities:
 </p>
-<div align="justify"
+
+<div align="justify">
 <ul>
 <li>If the user wants to use VocBench EcoPortal for the first time he must register at the following <a href="https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0" target="_blank">link</a>. When filling in the form, the user, in addition to reporting some personal data, must specify the following fields:
 <ul>
@@ -46,16 +48,17 @@ To request the creation of a project in <b>VocBench EcoPortal</b> the user has t
 </ul>
 <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/registration-VocBench.png" alt="registration-VocBench-Form"/>
 </li>
-<li>If the user is already registered in VocBench EcoPortal and wants to request a new project, it is possible to fill in the form on the <a href="https://vocbench.lifewatchitaly.eu/vocbench3/#/Home" target"_blank">HomePage</a> by pressing the "Request Project" button.
-Projects in VocBench created by the administrator for users have the following default settings:<br/>
-<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/createProject.png" alt="createProjectConf"/>
-</li>
-</ul>
+</div>
+
+If the user is already registered in VocBench EcoPortal and wants to request a new project, it is possible to fill in the form on the [HomePage](https://vocbench.lifewatchitaly.eu/vocbench3/#/Home) by pressing the "Request Project" button. VocBench EcoPortal at this time not supporting any communication between user and administration, the sending of the completed form will be carried out by your PC default Email client with a preformatted email.
+
+![requestProject](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/requestProject.png)
  
 
-
-
  
+Projects in VocBench created by the administrator for users have the following default settings:  
+
+![createProjectConf](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/createProject.png)  
 
   - **Project Name**: the name of the project chosen by the user.Any name which can be stored as a folder in the file system is a valid project name. There cannot be projects with the same name.
   - **BaseURI**: any valid ontology URI is accepted. If the uri ends with no trailing # nor /, the default namespace will end with a #. If the URI ends with /, the default namespace will be the same as the baseuri.
