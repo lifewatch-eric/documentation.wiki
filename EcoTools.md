@@ -230,6 +230,96 @@ The types of widgets available within EcoPortal are:
   * ### Details Area 
     In the detail area you can view the EcoPortal metadata schema present for the selected semantic resource. The metadata reported under the Details heading are taken from [metadata schema provided by BioPortal](https://www.bioontology.org/wiki/BioPortal_Metadata):
 
+    <table>
+      <tr>
+        <td>
+           ACRONYM  
+        </td>
+        <td>
+           The semantic resource acronym
+        </td>
+      </tr>
+      <tr>
+        <td>
+           VISIBILITY  
+        </td>
+        <td>
+           Resource visibility: Private or Public. You will only read Private if you have access to that resource.
+        </td>
+      </tr>
+      <tr>
+        <td>
+           DESCRIPTION  
+        </td>
+        <td>
+           Description of the resource
+        </td>
+      </tr>
+      <tr>
+        <td>
+           STATUS  
+        </td>
+        <td>
+           Resource release status: alpha, pre-production. production, etc.
+        </td>
+      </tr>
+      <tr>
+        <td>
+           FORMAT  
+        </td>
+        <td>
+           Resource format: SKOS,OWL,UMLS,OBO
+        </td>
+      </tr>
+      <tr>
+        <td>
+           CONTACT  
+        </td>
+        <td>
+           Contact information for the resource authors
+        </td>
+      </tr>
+      <tr>
+        <td>
+           HOME PAGE  
+        </td>
+        <td>
+           The homepage for the resource:URL
+        </td>
+      </tr>
+      <tr>
+        <td>
+           PUBLICATIONS PAGE  
+        </td>
+        <td>
+           Resource publication page:URL
+        </td>
+      </tr>
+      <tr>
+        <td>
+           DOCUMENTATION PAGE  
+        </td>
+        <td>
+           Resource documentation page:URL
+        </td>
+      </tr>
+      <tr>
+        <td>
+           CATEGORIES  
+        </td>
+        <td>
+           Categories to which the resource belongs
+        </td>
+      </tr>
+      <tr>
+        <td>
+           GROUPS  
+        </td>
+        <td>
+           Groups to which the resource belongs
+        </td>
+      </tr>
+    </table>
 
 
 
