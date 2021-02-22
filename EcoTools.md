@@ -75,9 +75,9 @@ Moreover, you can also see the EcoPortal statistics such as number of published 
          -  About us: to read information in relation to who we are, what LifeWatch ERIC is and what EcoPortal is.
          -  Team: to see the EcoPortal team members
          -  Project: to view selected projects which make use of EcoPortal resources. To add your project to this list, click the "Create New Project" button. You must be logged into EcoPortal to create a new project. 
-      4. **About - shortcuts** to access our social media channels.
+      4. **Connect** - shortcuts to access our social media channels.
 
-**EcoPortal** provides access to ecological semantic resources and tools for working with them. EcoPortal allows you to:
+EcoPortal provides access to ecological semantic resources and tools for working with them. EcoPortal allows you to:
  * [browse](#browse) the semantic resources;
  * [search](#search) for a term across multiple semantic resources;
  * [publish](#publish) a semantic resource;
