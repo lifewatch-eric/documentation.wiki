@@ -140,7 +140,7 @@ All information available through the EcoPortal website is also available throug
      - Upload Date: date of last submission  
    Furthermore, once logged into EcoPortal, in the "Account Settings" section, you can select only the semantic resources that you need to see without viewing others. 
    
-   ![Custom semantic resource set](TODO)  
+   ![Custom semantic resource set: in Settings Page Account](TODO)  
 
    To access semantic resources programmatically, see our [Resources REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints) (then take a look under Media Types). You will be able to see semantic resources that are marked “Public” because submitters have the facility to control who can browse the terms in their semantic resources by marking them with “Public” or “Private” visibility. In order to browse the terms in these private resources you have to be [logged](#loginecoportal) into EcoPortal and have access to the semantic resource. In particular:
      - for **private semantic resources**, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter and you must be registered in EcoPortal. Private semantic resources will not be indexed in the search.
@@ -149,13 +149,48 @@ All information available through the EcoPortal website is also available throug
    In the same browser page, you will find the “Publish New Semantic Resource” button on the upper-left part of the page, but you need to be logged in to EcoPortal to perform this operation. Once you click the button, you have to select the required fields (marked with a red *) as described in [”How to publish a semantic resource”](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#howtopublish).  
 
    Once opened the selected semantic resource, the summary page will show the different areas:  
-     1.
-     1.
-     1.
-     1.
-     1.
-     1.
-     1. 
+     1. [menu area](#menuarea)
+     2. [details area](#detailsarea)
+     3. [download area](#downloadarea)
+     4. [metrics area](#metricsarea)
+     5. [submission area](#submissionarea)
+     6. [views area](#viewsarea)
+     7. [project area](#projectarea)
+   
+   ![Summary page semantic resource](TODO)  
+
+
+   <a name="menuarea"/>
+
+  * ### Menu Area 
+    The menu area allows you to: 
+      - View classes
+      - View properties
+      - View and edit notes
+      - View and edit mappings
+      - Select a widget  
+
+     **Classes**
+
+     ![Classes Page](TODO)  
+     
+     In the summary page of the semantic resource, when clicking on Tab **Classes**, you will see:
+       - on the top of the left column a search field for classes and concepts discovery; below  the navigation tree of the concepts or interactive classes, whether it is ontology or controlled vocabulary;
+       - on the right column an area with Details, Visualization, Notes and Mappings related to the selected class/concept:  
+         - **Details**: tab showing properties and relationships associated with the selected class/concept. The properties shown will differ according to the representation model of the resource (SKOS; OWL, UMLS; OBO). The custom properties are also displayed, for example: ID, created, definition, etc.
+         - **Visualization**: EcoPortal displays semantic resources as a graph in which the resource concepts are represented by nodes and the relationships among concepts are displayed as edges among the nodes. By default, the most basic directional relationships (parent/child relationships) are identified by a solid navy-blue line with an arrow pointing to the child concept. Mappings are identified by a solid light-grey line. However, depending on the construction of your semantic resource, EcoPortal can display other types of relationships.  
+
+           ![Visualization Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/displaysconceptsmappings.png)  
+
+         - **Notes**: tab showing all the notes issued by EcoPortal users in relation to the selected class/concept. You must be logged in to be able to issue generic comments or proposals regarding new classes, new relationships or to change properties.
+         - **Class Mappings**:tab showing all the mappings associated with the selected class/concept. For each mapping you can see:
+             - mapping to: the name of the selected class/concept mapped to the class/concept of another resource;
+             - semantic resource: the semantic resource of the mapped class/concept;
+             - source: the mapping algorithm.  
+            Mappings with source equal to [LOOM](TODO) are automatically identified by EcoPortal. 
+            Furthermore, you can click on the "Create new Mapping" button to manually insert mappings by filling in the following fields: target semantic resource or view; target class; details; comment; mapping relation type.
+
+
 
 
 
