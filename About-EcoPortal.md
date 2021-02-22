@@ -1,4 +1,4 @@
-<div style="text-align:justify">
+<div align="justify">
 This page contains general information about EcoPortal
 ***
 
