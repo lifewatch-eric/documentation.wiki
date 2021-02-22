@@ -1,7 +1,30 @@
 
 # EcoPortal Help Desk Documentation
 
-Welcome to EcoPortal documentation wiki.
+Welcome to the **EcoPortal public wiki**. This wiki provides user guides and technical documentation for software developed by EcoPortal.
+Note that this EcoPortal documentation was last updated in February 2021.
+Please visit our [main site](http://ecoportal.lifewatchitaly.eu/) for more information about EcoPortal.
+
+**Software:**  
+Here a list of software developed and maintained by the LifeWatch ERIC Service Centre:
+  - [EcoPortal](http://ecoportal.lifewatchitaly.eu/) - a web-based application for accessing and sharing semantic resources in the ecological domain.
+  - [EcoPortal REST API](http://ecoportal.lifewatchitaly.eu:8080/) - a RESTful API to access EcoPortal content.
+  - [EcoPortal Virtual Appliance](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) - which contains EcoPortal and the EcoPortal REST API, runs on Linux. Ecoportal uses OntoPortal Virtual Appliance v2.5. 
+
+**Documentation:**  
+Here is a list of documentation maintained by the LifeWatch ERIC Service Centre:
+  - [EcoPortal wiki] - navigate through the macro areas to find in detail all the user guides and technical documentation.
+  - [EcoPortal Help](http://ecoportal.lifewatchitaly.eu/help) - get help with the user interface and instructions for commonly performed tasks.
+  - [EcoPortal REST API Documentation](http://ecoportal.lifewatchitaly.eu:8080/documentation/) - see a list of available endpoints with usage instructions.
+  - [EcoPortal Virtual Appliance](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) - read a Get Started guide and installation instructions.
+
+**Mail Support:**  
+  - [Mail support](http://ecoportal.lifewatchitaly.eu/feedback?location=http%253A%252F%252Fecoportal.lifewatchitaly.eu%252F&pop=true) - support is available for Questions, Error reports, Feature requests, Semantic resource submissions, etc.
+
+**Semantic Resources Development Projects:**  
+Here are some of the semantic resources development projects that LifeWatch Italy participated in:
+  - FISHTRAITS 
+
 
 <table align="center">
   <tr>
