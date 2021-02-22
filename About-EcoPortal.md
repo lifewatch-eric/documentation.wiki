@@ -55,7 +55,7 @@ You agree that we may terminate or suspend your access to EcoPortal and any acco
 <a name="howtocite"/>
 
 ## How to Cite EcoPortal
-**LifeWatch ERIC 2020**. Ecoportal, the repository of semantic resources for the ecological domain. [http://ecoportal.lifewatch.eu](http://ecoportal.lifewatch.eu)
+LifeWatch ERIC 2020. Ecoportal, the repository of semantic resources for the ecological domain. [http://ecoportal.lifewatch.eu](http://ecoportal.lifewatch.eu)
 
 ***
 
