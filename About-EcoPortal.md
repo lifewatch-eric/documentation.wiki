@@ -1,5 +1,6 @@
 <div align="justify">
-This page contains general information about EcoPortal
+This page contains general information about EcoPortal:
+
 ***
 
 > - [What is EcoPortal and who developed it?](#what)
