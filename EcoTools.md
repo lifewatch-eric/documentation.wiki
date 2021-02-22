@@ -137,9 +137,9 @@ Furthermore, once logged into EcoPortal, in the "Account Settings" section, you 
 * for **private semantic resources**, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter and you must be registered in EcoPortal. Private semantic resources will not be indexed in the search;
 * for **public semantic resource**, the resources are accessible and can be viewed by all users even if they are not logged in.  
    
-   In the same browser page, you will find the “Publish New Semantic Resource” button on the upper-left part of the page, but you need to be logged in to EcoPortal to perform this operation. Once you click the button, you have to select the required fields (marked with a red *) as described in [”How to publish a semantic resource”](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#howtopublish).  
+In the same browser page, you will find the “Publish New Semantic Resource” button on the upper-left part of the page, but you need to be logged in to EcoPortal to perform this operation. Once you click the button, you have to select the required fields (marked with a red *) as described in [”How to publish a semantic resource”](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#howtopublish).  
 
-   Once opened the selected semantic resource, the summary page will show the different areas:  
+Once opened the selected semantic resource, the summary page will show the different areas:  
      1. [menu area](#menuarea)
      2. [details area](#detailsarea)
      3. [download area](#downloadarea)
