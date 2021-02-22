@@ -20,7 +20,7 @@
 * ## Submitting a Semantic Resource 
 
 <p align="justify">In order to submit a semantic resource, you need to sign up for an account at the EcoPortal website:</p>
-<div align?"justify">
+<div align ="justify">
 <ul>
 <li>Login EcoPortal: <a href="http://ecoportal.lifewatchitaly.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F" target="_blank">link</a></li>
 <li>Registration EcoPortal: <a href="http://ecoportal.lifewatchitaly.eu/accounts/new" target="_blank">link</a></li>
