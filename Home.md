@@ -22,7 +22,7 @@ Here is a list of documentation maintained by the LifeWatch ERIC Service Centre:
   - [Mail support](http://ecoportal.lifewatchitaly.eu/feedback?location=http%253A%252F%252Fecoportal.lifewatchitaly.eu%252F&pop=true) - support is available for Questions, Error reports, Feature requests, Semantic resource submissions, etc.
 
 **Semantic Resources Development Projects:**  
-Here are some of the semantic resources development projects that LifeWatch Italy participated in:
+Here are some of the semantic resources development projects in which LifeWatch ERIC has participated in:
   - FISHTRAITS 
 
 ***
