@@ -223,7 +223,7 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
        - https://www.w3.org/TR/2009/NOTE-skos-primer-20090818/#secscheme
        - https://www.w3.org/TR/skos-reference/#schemes  
 
-     If your vocabulary declares more than one concept scheme, all of the top concepts will be aggregated and displayed as root level concepts. The EcoPortal user interface does not  provide support for grouping top level concepts by concept scheme. It is highly recommended to declare an owl:Ontology, especially for metadata annotations.  
+     If your vocabulary declares more than one concept scheme, all of the top concepts will be aggregated and displayed as root level concepts. The EcoPortal user interface does not  provide support for grouping top level concepts by concept scheme. It is highly recommended to declare an `owl:Ontology`, especially for metadata annotations.  
 
    <a name="skoshierarchy"/>
 
@@ -235,7 +235,7 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
        `skos:prefLabel "mammals"@en;`  
        `skos:broader ex:animals.`  
 
-     Other properties used to denote hierarchical relationships like skos:broaderTransitive`, and `skos:narrowerTranstive`, are ignored.    
+     Other properties used to denote hierarchical relationships like `skos:broaderTransitive`, and `skos:narrowerTranstive`, are ignored.    
 
   <a name="skosmetrics"/>
 
