@@ -134,8 +134,8 @@ Furthermore, once logged into EcoPortal, in the "Account Settings" section, you 
    ![Custom semantic resource set: in Settings Page Account](TODO)  
 
    To access semantic resources programmatically, see our [Resources REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints) (then take a look under Media Types). You will be able to see semantic resources that are marked “Public” because submitters have the facility to control who can browse the terms in their semantic resources by marking them with “Public” or “Private” visibility. In order to browse the terms in these private resources you have to be [logged](#loginecoportal) into EcoPortal and have access to the semantic resource. In particular:
-     - for **private semantic resources**, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter and you must be registered in EcoPortal. Private semantic resources will not be indexed in the search.
-     - for **public semantic resource**: the resources are accessible and can be viewed by all users even if they are not logged in.  
+* for **private semantic resources**, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter and you must be registered in EcoPortal. Private semantic resources will not be indexed in the search;
+* for **public semantic resource**, the resources are accessible and can be viewed by all users even if they are not logged in.  
    
    In the same browser page, you will find the “Publish New Semantic Resource” button on the upper-left part of the page, but you need to be logged in to EcoPortal to perform this operation. Once you click the button, you have to select the required fields (marked with a red *) as described in [”How to publish a semantic resource”](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#howtopublish).  
 
