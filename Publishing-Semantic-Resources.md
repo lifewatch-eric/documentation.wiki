@@ -1,3 +1,5 @@
+<div align="justify">
+
 ***
 
 > - [How to publish?](#howtopublish)
@@ -34,11 +36,11 @@
     - **Categories**: you can select the categories to which the resource belongs, for example to improve the search tools.
     - **View**: you can check "this semantic resource is a view of" if you want to create a new semantic resource as a [view](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#viewarea) of a selected semantic resource from the dropdown field.
 
-    You can also check the "**Subscribe to email notifications for new notes**" box if you are interested in updates from users of the EcoPortal community.
+    You can also check the "Subscribe to email notifications for new notes" box if you are interested in updates from users of the EcoPortal community.
 
     ![Publish New Semantci Resource Page](TODO)
 
-    Once you have filled out the form, click the "**Create semantic resource**" button in order to create the summary page for your semantic resource. Finally, on the summary page, clicking on the "**Add submission**” link you can fill in the new submission form where you will be able to specify:  
+    Once you have filled out the form, click the "Create semantic resource" button in order to create the summary page for your semantic resource. Finally, on the summary page, clicking on the "Add submission” link you can fill in the new submission form where you will be able to specify:  
     - **Format**: semantic resource format (OBO,OWL,SKOS,UMLS);
     - **Status**: submission release status (Alpha, Beta, Production, Retired);
     - **Release Date**: date of issue of the submission;
@@ -343,7 +345,7 @@
      - 1-&#8734; = required and repeatable
      - 1 = required, but not repeatable
 
-   In this metadata form, you can also ask for a **DOI** for the semantic resource that you are publishing. 
+   In this metadata form, you can also ask for a DOI for the semantic resource that you are publishing. 
 As you can see in the picture below, there are different options:
      - if you do not have the DOI for that semantic resource, you can request it by selecting “None” in the Type field and selecting the checkbox “I want to request a DOI”;
      - if you already have the DOI for that semantic resource, select “DOI” in the Type field and enter the DOI in the Identifier field;
@@ -355,10 +357,10 @@ As you can see in the picture below, there are different options:
 <a name="updateresource"/>
 
 # How to update the semantic resource?
-If you are logged in as a manager of the semantic resource and you access the **summary page** in the menu area, the following sections will appear:
-  - **Edit settings**
-  - **Add submission**
-  - **Edit Submission**
+If you are logged in as a manager of the semantic resource and you access the summary page in the menu area, the following sections will appear:
+  - Edit settings
+  - Add submission
+  - Edit submission
 
 <a name="editsettings"/>
 
@@ -378,5 +380,5 @@ If you are logged in as a manager of the semantic resource and you access the **
   This section allows you to update the metadata for the latest submission of your semantic resource, by editing the information on the metadata form. Moreover, you can also replace the URL or the local file if you made a mistake when you have submitted. Once you have edited the form, click on the "Save Submission" button. If you do not change the "Location" settings of the resource, only the changes to the metadata will be saved.
 
 
-
+</div>
 
