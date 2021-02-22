@@ -1,4 +1,4 @@
-
+<div style="text-align:justify">
 This page contains general information about EcoPortal
 ***
 
@@ -150,3 +150,4 @@ You can use the [form](http://ecoportal.lifewatchitaly.eu/feedback?location=http
 
 If you are interested and would like to join our information mailing list, please subscribe to our user mailing list when creating you account.
 ***
+</div>
