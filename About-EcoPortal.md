@@ -80,7 +80,8 @@ LifeWatch ERIC 2020. Ecoportal, the repository of semantic resources for the eco
          <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/ilaria-rosati.jpg" alt="rosati"/>
     </td>
     <td align="center" width="300" height="300">
-      <h3>Ilaria Rosati</h3>
+      <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/ilaria-rosati.jpg" alt="rosati"/>
+<h3>Ilaria Rosati</h3>
       <p>Data Scientist - LifeWatch Italy<p/>
       <p>Research Institute on Terrestrial Ecosystems - National Research Council<p/>
       <address>
