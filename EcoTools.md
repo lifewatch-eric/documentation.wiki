@@ -128,7 +128,8 @@ All information available through the EcoPortal website is also available throug
      - Projects: number of projects where the semantic resource is used
      - Notes: number of notes issued for that semantic resource
      - Upload Date: date of last submission  
-   Furthermore, once logged into EcoPortal, in the "Account Settings" section, you can select only the semantic resources that you need to see without viewing others. 
+
+Furthermore, once logged into EcoPortal, in the "Account Settings" section, you can select only the semantic resources that you need to see without viewing others. 
    
    ![Custom semantic resource set: in Settings Page Account](TODO)  
 
