@@ -48,14 +48,49 @@
 The EcoPortal Home Page is constituted by:
   - a header that includes the logo on the left and the navigation bar to the right;
   - two calls to actions and some statistical information as plain content;
-  - a footer that includes all the support information.
+  - a footer that includes all the support information.  
+
 ![EcoPortal](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoPortal.png)
 
+  - **NavBar Ecoportal**  
+    The navigation bar on the upper right side of the web page includes 4 menu items to navigate within EcoPortal:
+      1. **Login** - to access the login/registration form.
+         If you are already logged in, your username will be displayed here. 
+      2. **Tools** - to access the list of tools provided by EcoPortal, that are:
+         - Browse(link)
+         - Search
+         - Publish
+         - Annotator
+         - Mappings
+         - Recommender
+         - VocBench
+      3. **Support** - to ask for support in relation to questions, error reports, feedback, etc. by means of a user-friendly contact form.
+      4. **About Us** - information in relation to who we are, what **LifeWatch ERIC** is and what **EcoPortal** is.  
 
+The Home Page contains two sections where you can quickly view or query the available resources. In particular:  
+  - you can quickly search for terms by entering a class name into the "Search for a class" field in the form to be redirected to the page showing the results;
+  - you can start entering free text in the "Find a semantic resource" field in order to quickly find the resource you are interested in by using the autocompletion functionality and then selecting the summary page;   
+
+Moreover, you can also see the EcoPortal statistics such as number of published resources, number of classes, etc.
+
+  - **Footer**  
+    The footer includes all EcoPortal support links, divided into 4 sections:  
+      1. **Products**:
+         -  EcoPortal REST API(link): to access the API Documentation of EcoPortal.
+      2. **Support**:
+         -  Contact Us: to ask for support in relation to questions, error reports, feedback, etc. by means of a user-friendly contact form
+         -  Help: to access information on how to get started and how to find documentation
+         -  EcoPortal Wiki Documentation: to access this online documentation.
+      3. **About**:
+         -  About us: to read information in relation to who we are, what LifeWatch ERIC is and what EcoPortal is.
+         -  Team: to see the EcoPortal team members
+         -  Project: to view selected projects which make use of EcoPortal resources. To add your project to this list, click the "Create New Project" button. You must be logged into EcoPortal to create a new project. 
+      4. **About - shortcuts** to access our social media channels.
 
 **EcoPortal** provides access to ecological semantic resources and tools for working with them. EcoPortal allows you to:
  * [browse](#browse) the semantic resources;
  * [search](#search) for a term across multiple semantic resources;
+ * [publish](#publish) a semantic resource;
  * [browse mappings](#mappings) among terms in different semantic resources;
  * [receive recommendations](#recommender) on which semantic resources are most relevant for a given corpus;
  * [annotate text](#annotator) with terms from semantic resources;
@@ -87,23 +122,45 @@ All information available through the EcoPortal website is also available throug
 
 # Tools
 
-This page describes the general information about the tools available on EcoPortal:
-
-
 <a name="browse"/>
 
 * ## Browse 
+  The Browser tool allows you to search semantic resources. When you open the browser page, to find a semantic resource you have two options:
+    1. you can go through the list and select the semantic resource to see more detailed information;
+    2. you can start typing the semantic resource name or abbreviation in the “Search…” field.  
+   
+   ![Browse page screen](TODO)  
 
-<p align="justify">
-Browse our library of ecological semantic resources and submit your own semantic resource. This page displays some summary information about each semantic resource. More detailed summary information is available on the summary page of each semantic resource. You can reach this page by clicking on the semantic resource name link.
-<br/>To quickly find a particular semantic resource, start typing the semantic resource name or abbreviation in the “Filter by Text” field. You can also narrow the list of semantic resources shown by selecting a specific “category” (a domain) or a “group” to which the semantic resource belongs to. 
-<br/>To <b>submit a semantic resource</b> you have to click on “Submit New Ontology” button. You must be logged in EcoPortal in order to submit a semantic resource. 
-<br/>You can also subscribe <b>to receive RSS updates</b> when any semantic resource in the system changes by clicking the subscribe link. You can subscribe to updates for a particular semantic resource from the summary page of that semantic resource. To go to the summary page, simply click on the semantic resource name link.
-<br/>If submitters want to control who can browse the terms in their semantic resources, they can mark such semantic resources with visibility “Private” or “Licensed”. In order to browse the terms in these semantic resources you must be <a href="#loginecoportal">logged</a> in EcoPortal and have access to the semantic resource.
-<br/>For <b>private semantic resources</b>, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter (contact information is available on the semantic resource summary page). <br/>For <b>licensed semantic resource</b>, the submitter indirectly controls the access. When you attempt to access a licensed semantic resource, the system will prompt you to enter the license information required by the submitter. Once you put the required information, the system will allow you to access that licensed semantic resource. 
-</br>Moreover, there are <b>"summary only" semantic resources</b>. The terms for such semantic resources are not available in EcoPortal at all. You should contact the submitter for more information about these semantic resources.
-<br/>To access semantic resources programmatically, see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints" target="_blank">Resources REST API documentation</a> (then take a look under Media Types).
-</p>
+   In both cases, you can further refine your search by using the filters provided on the left-hand side of the page. To add a filter to your search, click the checkbox or filter label. Upon selecting the filter, the search will be updated to show results which contain the selected filter. Repeat the process to add additional filters.
+   Moreover, you can sort the list by choosing the desired criteria (upper right side of the list of resource):
+     - Popular: number of visits to the semantic resource
+     - Size: by the number of classes or concepts
+     - Projects: the number of projects where the semantic resource is used
+     - Notes: the number of notes issued for that semantic resource
+     - Upload Date: date of last submission  
+   Furthermore, once logged into EcoPortal, in the "Account Settings" section, you can select only the semantic resources that you need to see without viewing others. 
+   
+   ![Custom semantic resource set](TODO)  
+
+   To access semantic resources programmatically, see our [Resources REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints) (then take a look under Media Types). You will be able to see semantic resources that are marked “Public” because submitters have the facility to control who can browse the terms in their semantic resources by marking them with “Public” or “Private” visibility. In order to browse the terms in these private resources you have to be [logged](#loginecoportal) into EcoPortal and have access to the semantic resource. In particular:
+     - for **private semantic resources**, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter and you must be registered in EcoPortal. Private semantic resources will not be indexed in the search.
+     - for **public semantic resource**: the resources are accessible and can be viewed by all users even if they are not logged in.  
+   
+   In the same browser page, you will find the “Publish New Semantic Resource” button on the upper-left part of the page, but you need to be logged in to EcoPortal to perform this operation. Once you click the button, you have to select the required fields (marked with a red *) as described in [”How to publish a semantic resource”](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#howtopublish).  
+
+   Once opened the selected semantic resource, the summary page will show the different areas:  
+     1.
+     1.
+     1.
+     1.
+     1.
+     1.
+     1. 
+
+
+
+
+
    <a name="vieweditmappings"/>
 
    * ## Viewing and editing mappings
