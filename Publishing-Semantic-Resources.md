@@ -107,7 +107,7 @@
           <code>Creator</code>
        </td>
        <td>
-          The main researchers/institution/organization involved in producing the resource, in priority order.
+          The main researchers / institution / organization involved in producing the resource, in priority order.
        </td>
        <td align="center">
           1..&#8734;
