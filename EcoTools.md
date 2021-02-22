@@ -124,9 +124,9 @@ All information available through the EcoPortal website is also available throug
    In both cases, you can further refine your search by using the filters provided on the left-hand side of the page. To add a filter to your search, click the checkbox or filter label. Upon selecting the filter, the search will be updated to show results which contain the selected filter. Repeat the process to add additional filters.
    Moreover, you can sort the list by choosing the desired criteria (upper right side of the list of resource):
      - Popular: number of visits to the semantic resource
-     - Size: by the number of classes or concepts
-     - Projects: the number of projects where the semantic resource is used
-     - Notes: the number of notes issued for that semantic resource
+     - Size: number of classes or concepts
+     - Projects: number of projects where the semantic resource is used
+     - Notes: number of notes issued for that semantic resource
      - Upload Date: date of last submission  
    Furthermore, once logged into EcoPortal, in the "Account Settings" section, you can select only the semantic resources that you need to see without viewing others. 
    
