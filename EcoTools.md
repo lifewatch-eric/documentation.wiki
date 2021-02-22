@@ -219,7 +219,7 @@ The types of widgets available within EcoPortal are:
        - **Jump To**: type a class in the selected semantic resource and jump to it in EcoPortal;
        - **Form Autocomplete**: fill in a field in your form with a class from the selected semantic resource; 
        - **Visualization**: display a visualization for a given class/concept in the selected semantic resource;
-       - ** Tree Widget**: display a tree for classes in the selected semantic resource with a search field.
+       - **Tree Widget**: display a tree for classes in the selected semantic resource with a search field.
      You can use the widgets only if you are registered in EcoPortal with an associated [API-KEY](TODO).  
 
      ![Widgets page](TODO) 
@@ -321,8 +321,160 @@ The types of widgets available within EcoPortal are:
       </tr>
     </table>
 
+    In the **Additional Metadata** section, instead, you will find the [DataCite Metadata Schema v4.3](https://schema.datacite.org/) needed to obtain the [DOI (Digital Object Identifier)](https://www.doi.org/):
 
+    <table>
+      <tr>
+        <td>
+           IDENTIFIER  
+        </td>
+        <td>
+           The DOI (Digital Object Identifier) or other identifier (e.g., PID) of the resource if it exists with the  format “10.1234/foo”.
+        </td>
+      </tr>
+      <tr>
+        <td>
+           IDENTIFIER TYPE  
+        </td>
+        <td>
+           Controlled List Value: DOI, Other
+        </td>
+      </tr>
+      <tr>
+        <td>
+           RELEASE DATE  
+        </td>
+        <td>
+           Date on which the resource is published / released on EcoPortal
+        </td>
+      </tr>
+      <tr>
+        <td>
+           CREATORS  
+        </td>
+        <td>
+          The main researchers/institution/organization involved in producing the resource, in priority order. May be a corporate/institutional or personal name.
+        </td>
+      </tr>
+      <tr>
+        <td>
+           TITLES  
+        </td>
+        <td>
+           A name or title by which a resource is known. The title is a controlled list of values: AlternativeTitle, Subtitle, TranslatedTitle, Other.
+        </td>
+      </tr>
+      <tr>
+        <td>
+           PUBLISHER  
+        </td>
+        <td>
+           The name of the entity that holds, archives, publishes prints, distributes, releases, issues, or produces the resource. This property will be used to formulate the citation, so consider the prominence of the role. In EcoPortal, if a DOI is requested, the publisher will always be: LifeWatch ERIC.
+        </td>
+      </tr>
+      <tr>
+        <td>
+          PUBLICATION YEAR 
+        </td>
+        <td>
+          The year when the data was or will be made publicly available.
+        </td>
+      </tr>
+      <tr>
+        <td>
+           RESOURCE TYPE
+        </td>
+        <td>
+           A description of the resource. E.g.: Controlled Vocabulary, Ontology.
+        </td>
+      </tr>
+      <tr>
+        <td>
+           RESOURCE TYPE GENERAL
+        </td>
+        <td>
+           The general type of a resource.
+        </td>
+      </tr>
+    </table>
 
+   <a name="downloadarea"/>
+
+  * ### Download Area 
+    On the right side of the summary page and above the metrics area there are two buttons for downloading metadata:
+      - Json (DATACITE) button provides the DataCite metadata;
+      - Json (ECOPORTAL) button provides all EcoPortal metadata.
+
+      ![DownloadArea](TODO)
+
+   <a name="metricsarea"/>
+
+  * ### Metrics Area 
+    This section describes the metrics that **EcoPortal** calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the [BioPortal Ontology Metadata](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#bioportal-metadata). There are two groups of metrics:  
+      - statistical metrics;
+      - quality-control and quality-assurance metrics.
+     Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in OBO format).  
+
+     ![Metrics Table](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/metrics_Fish_Traits_thesaurus.png)
+
+     **Statistical Metrics** are calculated on each semantic resource:  
+
+       - **number of classes**: the number of named (not anonymous) classes in the semantic resource;
+       - **number of individuals**: the number of individuals in the semantic resource;
+       - **number of properties**: the number of properties or slots in the semantic resource;
+       - **maximum depth**: the maximum depth of the hierarchy tree: 
+         - for OWL, RDFS, Protege, and RRF ontologies, we consider only the "is-a" relationship as a hierarchical relationship;
+         - for OBO format ontologies, we consider the following relationships as hierarchical relationships: "is-a", "has-part", "inverse" and "develops-from";
+       - **maximum number of children**: the maximum number of children in the semantic resource;
+       - **average number of children**: the average number of children at one level in the tree.
+
+     **Quality-Control and Quality-Assurance Metrics** provide some indication of the quality of the semantic resource and help semantic resource authors to improve their quality. To improve their usefulness, we limit the size of lists for any one of these metrics to 200. Semantic resources with more than 200 classes in a category will still have the total number of classes in that category counted, but no list will be available. 
+
+       - **classes with a single child**: a list of classes that have only one subclass in the is-a hierarchy. While technically there is no problem in having only one subclass, this situation often indicates that either the hierarchy is under-specified, or the distinction between the class and the subclass is not appropriate;
+       - **classes with more than 25 children**: a list of classes that have more than direct subclasses. A class that has more than 25 subclasses is a candidate for which additional distinctions and categorization are needed;
+       - **classes with no definition**: a list of classes that have no value for the definition property. For ontologies in OBO and RRF formats, the property for definition is part of the language. For OWL ontologies, the authors specify this property as part of the ontology metadata (the default is "skos:definition").
+
+     For more details about the metrics generation, please visit [https://www.bioontology.org/wiki/Ontology_Metrics](https://www.bioontology.org/wiki/Ontology_Metrics).
+     EcoPortal users will be able to access semantic resource metrics in two ways:
+       - through the EcoPortal user interface, in the metrics area of the summary page (see example [here](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS))
+       - through a dedicated REST service that returns a JSON 
+
+     In relation to the **REST** access, for example, the following **REST service** can be used:   
+
+     http://ecoportal.lifewatch.eu:8080/ontologies/FISHTRAITS/metrics?apikey=YourAPIKey  
+
+     The service returns a **JSON** that contains the version id for the semantic resource and the values for the metrics: 
+
+     `    {
+     "id": "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1/metrics",
+     "classes": 2,
+     "individuals": 220,
+     "created": "2019-05-27T07:00:40-07:00",
+     "properties": 0,
+     "maxDepth": 0,
+     "maxChildCount": 2,
+     "averageChildCount": 2,
+     "classesWithOneChild": 0,
+     "classesWithMoreThan25Children": 0,
+     "classesWithNoDefinition": 2,
+     "submission": [
+            "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1"
+     ],
+    "@id": "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1/metrics",
+    "@type": "http://data.bioontology.org/metadata/Metrics",
+    "links": {
+            "ontology": "http://193.204.79.110:8080/ontologies/FISHTRAITS",
+            "submission": "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1",
+    "@context": {
+            "ontology": "http://data.bioontology.org/metadata/Ontology",
+            "submission": "http://data.bioontology.org/metadata/OntologySubmission"
+      }
+    },
+    "@context": {
+            "@vocab": "http://data.bioontology.org/metadata/"
+     }
+    }
+`
 
    <a name="vieweditmappings"/>
 
