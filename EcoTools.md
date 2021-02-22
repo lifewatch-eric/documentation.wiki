@@ -190,7 +190,45 @@ All information available through the EcoPortal website is also available throug
             Mappings with source equal to [LOOM](TODO) are automatically identified by EcoPortal. 
             Furthermore, you can click on the "Create new Mapping" button to manually insert mappings by filling in the following fields: target semantic resource or view; target class; details; comment; mapping relation type.
 
+           ![Class Mappings Page](TODO)  
 
+     **Properties**  
+     In the summary page of the selected semantic resource, when clicking on **Tab Properties**, you can see all the properties used within the selected semantic resource. The same as for the Classes tab, the interactive property tree is shown on the left, while the property details are shown on the right.
+     
+     ![Property details Page](TODO)  
+
+     **Notes**  
+     In the Notes tab you can see all the comments or proposals issued by registered EcoPortal users. You can add comments or proposals only if you are registered and logged in by clicking on the "Add Comment" and "Add Proposal" buttons.  
+
+     ![Notes section details Page](TODO)  
+
+       - **Add a new comment:** you can send a comment to the owner of the resource by specifying the subject and writing a free text comment.  
+         ![Add new comment form](TODO)  
+       - **Add a new proposal:** you can send a proposal to the owner of the resource to modify or create new relationships or classes/concepts.  
+         ![Add new proposal form](TODO)  
+       - **Subscribe/Unsubscribe to notes emails:** you can subscribe to receive emails whenever comments or proposals from other users are provided by clicking on the "Subscribe to notes emails" link. You can manage your subscriptions on the “Account Settings” page and click on “Unsubscribe” link to stop receiving emails.	
+
+     **Mappings**  
+     In the **Mappings tab** you can see all mappings of the selected semantic resource. The table includes two columns: Semantic Resource and Mappings. The first identifies the semantic resource where mappings were found, and the second shows the number of mappings. You can click on a semantic resource to see all the mappings found.
+
+     ![Mappings Page Resource](TODO)  
+
+     **Widgets**   
+     In the **Widgets tab** you can see different types of widgets that you can use within a web page.
+The types of widgets available within EcoPortal are:
+       - **Jump To**: type a class in the selected semantic resource and jump to it in EcoPortal;
+       - **Form Autocomplete**: fill in a field in your form with a class from the selected semantic resource; 
+       - **Visualization**: display a visualization for a given class/concept in the selected semantic resource;
+       - ** Tree Widget**: display a tree for classes in the selected semantic resource with a search field.
+     You can use the widgets only if you are registered in EcoPortal with an associated [API-KEY](TODO).  
+
+     ![Widgets page](TODO) 
+
+
+   <a name="detailsarea"/>
+
+  * ### Details Area 
+    In the detail area you can view the EcoPortal metadata schema present for the selected semantic resource. The metadata reported under the Details heading are taken from [metadata schema provided by BioPortal](https://www.bioontology.org/wiki/BioPortal_Metadata):
 
 
 
