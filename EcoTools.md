@@ -13,7 +13,7 @@
 >       * [Widget](#widgetstab)
 >     * [Details Area](#detailsarea)  
 >     * [Download Area](#downloadarea) 
->     * [Metrics Area](#metricarea)
+>     * [Metrics Area](#metricsarea)
 >     * [Submission Area](#submissionarea)
 >     * [View Area](#viewarea)  
 >     * [Project Area](#projectarea)
