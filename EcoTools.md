@@ -559,79 +559,59 @@ The types of widgets available within EcoPortal are:
 
     There are mappings of the following types in EcoPortal:
       - **identical**, the same:<a href="https://www.w3.org/2002/07/owl#sameAs/">owl:sameAs</a>
-        - **Definition** from <a href="https://www.w3.org/TR/owl-ref/#sameAs-def">OWL</a>): "owl:sameAs" is used to state that two URI references refer to the same individual.  
+        - **Definition** from <a href="https://www.w3.org/TR/owl-ref/#sameAs-def">OWL</a>): "`owl:sameAs`" is used to state that two URI references refer to the same individual.  
       - **related** (but not necessarily similar):<a href="https://www.w3.org/2000/01/rdf-schema#seeAlso">rdfs:seeAlso</a>
-        - **Definition** (from <a href="https://www.w3.org/TR/2000/CR-rdf-schema-20000327/#s2.3.4">RDFS</a>): the property "rdfs:seeAlso" specifies a resource that might provide additional information about the subject resource.  
+        - **Definition** (from <a href="https://www.w3.org/TR/2000/CR-rdf-schema-20000327/#s2.3.4">RDFS</a>): the property "`rdfs:seeAlso`" specifies a resource that might provide additional information about the subject resource.  
       - **related match**:<a href="https://www.w3.org/2004/02/skos/core#relatedMatch">skos:relatedMatch</a>  
-        - **Definition** (from <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS-REFERENCE</a>): the property "skos:relatedMatch" is used to state an associative mapping link between two concepts; "skos:relatedMatch" is a sub-property of "skos:mappingRelation".  
-        - **Symmetry** "skos:relatedMatch" is an instance of "owl:SymmetricProperty"; for bidirectional mappings between "<conceptA>" and "<conceptB>" that are "rdf:type skos:Concept":
+        - **Definition** (from <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS-REFERENCE</a>): the property "skos:relatedMatch" is used to state an associative mapping link between two concepts; "`skos:relatedMatch`" is a sub-property of "`skos:mappingRelation`".  
+        - **Symmetry** "`skos:relatedMatch`" is an instance of "`owl:SymmetricProperty`"; for bidirectional mappings between `<conceptA>` and `<conceptB>` that are "rdf:type skos:Concept":
           - `<conceptA> skos:relatedMatch <conceptB>`
           - `<conceptB> skos:relatedMatch <conceptA>`
       - **close match**:<a href="https://www.w3.org/2004/02/skos/#closeMatch">skos:closeMatch</a>
-        - **Definition** (from <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS-REFERENCE</a>): the property "skos:closeMatch" is used to link two concepts that are sufficiently similar that they can be used interchangeably in some information retrieval applications. In order to avoid the possibility of "compound errors" when combining mappings across more than two concept schemes, "skos:closeMatch" is not declared to be a transitive property. The "skos:closeMatch" is a sub-property of "skos:mappingRelation".  
-        - **Symmetry** "skos:closeMatch" is an instance of "owl:SymmetricProperty"; for bidirectional mappings between "<conceptA>" and "<conceptB>" that are "rdf:type skos:Concept":
+        - **Definition** (from <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS-REFERENCE</a>): the property "skos:closeMatch" is used to link two concepts that are sufficiently similar that they can be used interchangeably in some information retrieval applications. In order to avoid the possibility of "compound errors" when combining mappings across more than two concept schemes, "`skos:closeMatch`" is not declared to be a transitive property. The "`skos:closeMatch`" is a sub-property of "`skos:mappingRelation`".  
+        - **Symmetry** "`skos:closeMatch`" is an instance of "`owl:SymmetricProperty`"; for bidirectional mappings between `<conceptA>` and `<conceptB>` that are "rdf:type skos:Concept":
           - `<conceptA> skos:closeMatch <conceptB>`
           - `<conceptB> skos:closeMatch <conceptA>`   
       - **exact match**: <a href="https://www.w3.org/2004/02/skos/#exactMatch">skos:exactMatch</a>
-        - **Definition** (from <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS-REFERENCE</a>): the property "skos:exactMatch" is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications. The "skos:exactMatch" it is a sub-property of "skos:closeMatch" and, in addition, it is an instance of "owl:TransitiveProperty". Also, "skos:exactMatch" is disjoint with each of the properties "skos:relatedMatch", "skos:broadMatch" and "skos:narrowMatch".
-        - **Symmetry** "skos:exactMatch" is an instance of "owl:SymmetricProperty"; for bidirectional mappings between "<conceptA>" and "<conceptB>" that are "rdf:type skos:Concept":
+        - **Definition** (from <a href="https://www.w3.org/TR/skos-reference/#mapping">SKOS-REFERENCE</a>): the property "`skos:exactMatch`" is used to link two concepts, indicating a high degree of confidence that the concepts can be used interchangeably across a wide range of information retrieval applications. The "`skos:exactMatch`" it is a sub-property of `skos:closeMatch` and, in addition, it is an instance of `owl:TransitiveProperty`. Also, "`skos:exactMatch`" is disjoint with each of the properties "`skos:relatedMatch`", "`skos:broadMatch`" and "`skos:narrowMatch`".
+        - **Symmetry** "`skos:exactMatch`" is an instance of "owl:SymmetricProperty"; for bidirectional mappings between "`<conceptA>`" and "`<conceptB>`" that are "`rdf:type skos:Concept`":
           - `<conceptA> skos:exactMatch <conceptB>`
           - `<conceptB> skos:exactMatch <conceptA>`
 
+<a name="recommender"/>
 
-<ul><li><h2>
-<a id="recommender" name="recommender" class="anchor" href="#recommender" aria-hidden="true"></a>Recommender</h2></li>
-<p align="justify">The Recommender takes as input a text or a list of keywords and suggests appropriate semantic resources for it. The semantic resource ranking algorithm used by the Recommender evaluates the adequacy of each semantic resource to the input using a combination of four evaluation criteria:</p>
-<div align="justify"><ul>
-<li><b>Coverage</b>: at what extent the semantic resource represents the input? The Recommender invokes the NCBO Annotator service to obtain all the annotations for the input and then uses those annotations to compute a coverage score for each semantic resource.</li>
-<li><b>Acceptance</b>: how well-known and trusted is the semantic resource by the ecological community? The number of visits to the semantic resource page in EcoPortal and the presence or absence of the semantic resource in UMLS are used to compute an acceptance score for each semantic resource.</li>
-<li><b>Detail of knowledge</b>: what is the level of detail provided by the semantic resource for the input data? It is computed using the number of definitions, synonyms and properties of the semantic resource classes that cover the input data.</li>
-<li><b>Specialization</b>: how specialized is the semantic resource to the input data’s domain? It is calculated using the number and type of the annotations done with the semantic resource and the position of each annotated class in the semantic resource hierarchy. The result is normalized by the size of the semantic resource, in order to identify small semantic resources that are specialized to the input data.</li>
-</ul></div>
-<br/>
-<p align="justify">For each of these four criteria, a score is computed. Then, the scores obtained are weighted and aggregated into a final score for the semantic resource. The default weights used to aggregate the scores can be changed at the advanced options section.
-<br/>
-Note that besides the output of the semantic resource, which returns a ranked list of semantic resources, the Recommender also has an semantic resource sets output, which allows to find those semantic resource sets that improve the coverage provided by individual semantic resources.
-<br/>
-To retrieve semantic resource recommendations programmatically, please see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_recommender" target="_blank">Ontology Recommender REST API documentation</a>.
-<br/>
-To cite the NCBO Ontology Recommender, please use: <a href="https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0128-y" target="_blank">Martínez-Romero, M., Jonquet, C., O’Connor, M. J., Graybeal, J., Pazos, A., Musen, M. A. (2017). NCBO Ontology Recommender 2.0: An Enhanced Approach For Biomedical Ontology Recommendation. Journal of Biomedical Semantics, 8(21), 1-22</a>
-</p>
-</ul>
-<ul><li><h2>
-<a id="annotator" name="annotator" class="anchor" href="#annotator" aria-hidden="true"></a>Annotator</h2></li>
-<p align="justify">To <b>generate annotations</b> for text, simply enter text in the box and press the submit button. The system matches words in the text to terms in semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and ids.
-<br/>
-In addition to the direct matches, the user may <b>expand the set of matches</b> by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF) the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. You use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match.
-<br/>
-To generate annotations programmatically see the <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator" target="_blank">REST API documentation</a>.
-<br/>
-Further information about the workings of the Annotator is available at <a href="https://www.ncbi.nlm.nih.gov/pubmed/19761568" target="_blank">Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14 </a>
-</p>
-</ul>
-<ul><li><h2>
-<a id="projects" name="projects" class="anchor" href="#projects" aria-hidden="true"></a>Projects</h2></li>
-<p align="justify">This page shows selected projects which make use of EcoPortal technology. To add your project to this list press the "Create New Project" button. You must be logged in to EcoPortal to create a new project. 
-</p>
-</ul>
-<ul><li><h2>
-<a id="vocbench" name="vocbench" class="anchor" href="#vocbench" aria-hidden="true"></a>Vocbench</h2></li>
-<p align="justify">Vocbench is a web-based, multilingual, collaborative development platform for managing <a href="https://www.w3.org/TR/owl2-overview/" target="_blank">OWL</a> ontologies, <a href="https://www.w3.org/TR/skos-reference/" target="_blank">SKOS</a>(/[<a href="https://www.w3.org/TR/skos-reference/skos-xl.html/" target="_blank">XL</a>) thesauri, <a href="https://www.w3.org/2016/05/ontolex/" target="_blank">Ontolex-lemon</a> lexicons and generic RDF datasets.
-<br/>
-Designed to meet the needs of semantic web and linked data environments, VocBench development has also been driven by the feedback gathered from a <a href="http://vocbench.uniroma2.it/support/community.jsf" target="_blank">community of users</a> made of public organizations, companies and independent users looking for open source solutions for maintaining their ontologies, thesauri, code lists and authority resources.
-<br/>
- VocBench business and data access layers are realized by <a href="http://semanticturkey.uniroma2.it/" target="_blank">Semantic Turkey</a>, an open-source platform for Knowledge Acquisition and Management realized by the <a href="http://art.uniroma2.it/" target="_blank">ART Research Group</a> at the <a href="http://www.uniroma2.it/" target="_blank">University of Rome Tor Vergata</a>].
-EcoPortal uses Vocbench as an editor for its resources with a customized version (v.8.0.2-beta.0).
-<br/>
-The "VocBench tool" is present in the portal within the NavBar "Tool" menu.
-<br/>
-The official documentation of VocBench can be consulted at the following <a href="http://vocbench.uniroma2.it/doc/" target="_blank">link</a>.
-For a detailed description of the VocBench version for EcoPortal, please refer to the following <a href="https://github.com/lifewatch-eric/documentation/wiki/Creating-and-Editing-Semantic-Resources" target="_blank">page</a>.
-<br/>
-<b>Note</b>: At this moment it is not possible to make a single registration on EcoPortal and VocBench for now you have to register for both services. Improvement in <a href="https://ontoportal.org/ontoportal-virtual-appliance-release-3-0-is-here/" target="_blank">OntoPortal3.0</a>.
-</p>
-</ul>
+* ## Recommender 
   
+  The Recommender tool allows you to get recommendations for the most relevant semantic resources based on an excerpt from a ecological text or a list of keywords The semantic resource ranking algorithm used by the Recommender evaluates the appropriateness of each semantic resource to the input using a combination of four evaluation criteria:
+    - **Coverage**: to what extent does the semantic resource represent the input? The Recommender invokes the Annotator service to obtain all the annotations for the input and then uses those annotations to compute a coverage score for each semantic resource.
+    - **Acceptance**: how well-known and trusted by the ecological community is the semantic resource? The number of visits to the semantic resource page in EcoPortal and the presence or absence of the semantic resource in UMLS are used to compute an acceptance score for each semantic resource.
+    - **Detail of knowledge**: what is the level of detail provided by the semantic resource for the input data? It is computed using the number of definitions, synonyms and properties of the semantic resource classes that cover the input data.
+    - **Specialization**: how specialized is the semantic resource to the input data’s domain? This is calculated using the number and type of the annotations done with the semantic resource and the position of each annotated class in the semantic resource hierarchy. The result is normalized by the size of the semantic resource, in order to identify small semantic resources that are specialized to the input data.  
+
+  For each of these four criteria, a score is computed. Then, the scores obtained are weighted and aggregated into a final score for the semantic resource.    
+  The default weights used to aggregate the scores can be changed in the advanced options section. 
+  Note that besides the output of the semantic resource, which returns a ranked list of semantic resources, the Recommender also has a semantic resource sets output, which allows you to find those semantic resource sets that improve the coverage provided by individual semantic resources. 
+  To retrieve semantic resource recommendations programmatically, please see our [Semantic Resource Recommender REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_recommender).  
+  For more details about the workings of the Recomender and to cite it , please visit [Martínez-Romero, M., Jonquet, C., O’Connor, M. J., Graybeal, J., Pazos, A., Musen, M. A. (2017). NCBO Ontology Recommender 2.0: An Enhanced Approach For Biomedical Ontology Recommendation. Journal of Biomedical Semantics, 8(21), 1-22](https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0128-y)
+
+
+<a name="annotator"/>
+
+* ## Annotator 
+  
+  The Annotator tool allows you to **generate annotations** by entering or pasting free text in the box and clicking on the “Get Annotations” button.
+  The system matches words in the text to terms in the semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and IDs. 
+  In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF) the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. Use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match. 
+  To generate annotations programmatically see the <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator" target="_blank">REST API documentation</a>.
+  For more details about the workings of the Annotator, please visit <a href="https://www.ncbi.nlm.nih.gov/pubmed/19761568" target="_blank">Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14</a>
+
+
+<a name="vocbench"/>
+
+* ## Vocbench 
+  The Vocbench tool allows you to manage [OWL](https://www.w3.org/TR/owl2-overview/) ontologies, [SKOS](https://www.w3.org/TR/skos-reference/)(/[XL](https://www.w3.org/TR/skos-reference/skos-xl.html/)) thesauri, [Ontolex-lemon lexicons](https://www.w3.org/2016/05/ontolex/) and generic RDF datasets. It is a web-based, multilingual, collaborative development platform, designed to meet the needs of semantic web and linked data environments. VocBench business and data access layers are realized by Semantic Turkey, an open-source platform for Knowledge Acquisition and Management realized by the [ART Research Group](http://art.uniroma2.it/) at the [University of Rome Tor Vergata](http://www.uniroma2.it/). EcoPortal uses Vocbench as an editor for its resources with a customized version (v.8.0.2-beta.0). 
+  The official documentation of VocBench can be consulted at the following [link](http://vocbench.uniroma2.it/doc/). For a detailed description of the VocBench version for EcoPortal, please refer to the following [page](https://github.com/lifewatch-eric/documentation/wiki/Creating-and-Editing-Semantic-Resources).  
+  **Note**: At this moment it is not possible to make a single registration on EcoPortal and VocBench. For now, you have to register separately for both services.
 
   <a name="loginvb"/>
 
