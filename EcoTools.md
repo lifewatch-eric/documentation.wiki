@@ -134,8 +134,8 @@ All information available through the EcoPortal website is also available throug
    ![Custom semantic resource set: in Settings Page Account](TODO)  
 
    To access semantic resources programmatically, see our [Resources REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints) (then take a look under Media Types). You will be able to see semantic resources that are marked “Public” because submitters have the facility to control who can browse the terms in their semantic resources by marking them with “Public” or “Private” visibility. In order to browse the terms in these private resources you have to be [logged](#loginecoportal) into EcoPortal and have access to the semantic resource. In particular:
-* for **private semantic resources**, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter and you must be registered in EcoPortal. Private semantic resources will not be indexed in the search;
-* for **public semantic resource**, the resources are accessible and can be viewed by all users even if they are not logged in.  
+     - for **public semantic resource**, the resources are accessible and can be viewed by all users even if they are not logged in;
+     - for **private semantic resources**, the submitter directly controls the access. In order to gain access to a specific private semantic resource you have to contact the submitter and you must be registered in EcoPortal. Private semantic resources will not be indexed in the search.
    
    In the same browser page, you will find the “Publish New Semantic Resource” button on the upper-left part of the page, but you need to be logged in to EcoPortal to perform this operation. Once you click the button, you have to select the required fields (marked with a red *) as described in [”How to publish a semantic resource”](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#howtopublish).  
 
@@ -167,7 +167,7 @@ All information available through the EcoPortal website is also available throug
 
      ![Classes Page](TODO)  
      
-     In the summary page of the semantic resource, when clicking on Tab **Classes**, you will see:
+     In the summary page of the semantic resource, when clicking on Tab Classes, you will see:
        - on the top of the left column a search field for classes and concepts discovery; below  the navigation tree of the concepts or interactive classes, whether it is ontology or controlled vocabulary;
        - on the right column an area with Details, Visualization, Notes and Mappings related to the selected class/concept:  
          - **Details**: tab showing properties and relationships associated with the selected class/concept. The properties shown will differ according to the representation model of the resource (SKOS; OWL, UMLS; OBO). The custom properties are also displayed, for example: ID, created, definition, etc.
@@ -188,7 +188,7 @@ All information available through the EcoPortal website is also available throug
      <a name="propertiestab"/>
 
      **Properties**  
-     In the summary page of the selected semantic resource, when clicking on **Tab Properties**, you can see all the properties used within the selected semantic resource. The same as for the Classes tab, the interactive property tree is shown on the left, while the property details are shown on the right.
+     In the summary page of the selected semantic resource, when clicking on Properties Tab, you can see all the properties used within the selected semantic resource. The same as for the Classes Tab, the interactive property tree is shown on the left, while the property details are shown on the right.
      
      ![Property details Page](TODO)  
 
@@ -208,14 +208,14 @@ All information available through the EcoPortal website is also available throug
      <a name="mappingstab"/>
 
      **Mappings**  
-     In the **Mappings tab** you can see all mappings of the selected semantic resource. The table includes two columns: Semantic Resource and Mappings. The first identifies the semantic resource where mappings were found, and the second shows the number of mappings. You can click on a semantic resource to see all the mappings found.
+     In the Mappings Tab you can see all mappings of the selected semantic resource. The table includes two columns: Semantic Resource and Mappings. The first identifies the semantic resource where mappings were found, and the second shows the number of mappings. You can click on a semantic resource to see all the mappings found.
 
      ![Mappings Page Resource](TODO)  
 
      <a name="widgetstab"/>
 
      **Widgets**   
-     In the **Widgets tab** you can see different types of widgets that you can use within a web page.
+     In the Widgets Tab you can see different types of widgets that you can use within a web page.
 The types of widgets available within EcoPortal are:
        - **Jump To**: type a class in the selected semantic resource and jump to it in EcoPortal;
        - **Form Autocomplete**: fill in a field in your form with a class from the selected semantic resource; 
@@ -411,7 +411,7 @@ The types of widgets available within EcoPortal are:
    <a name="metricsarea"/>
 
   * ### Metrics Area 
-    This section describes the metrics that **EcoPortal** calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the [BioPortal Ontology Metadata](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#bioportal-metadata). There are two groups of metrics:  
+    This section describes the metrics that EcoPortal calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the [BioPortal Ontology Metadata](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#bioportal-metadata). There are two groups of metrics:  
       - statistical metrics;
       - quality-control and quality-assurance metrics.
      Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in OBO format).  
@@ -437,8 +437,8 @@ The types of widgets available within EcoPortal are:
 
      For more details about the metrics generation, please visit [https://www.bioontology.org/wiki/Ontology_Metrics](https://www.bioontology.org/wiki/Ontology_Metrics).
      EcoPortal users will be able to access semantic resource metrics in two ways:
-       - through the EcoPortal user interface, in the metrics area of the summary page (see example [here](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS))
-       - through a dedicated REST service that returns a JSON 
+       - through the EcoPortal user interface, in the metrics area of the summary page (see example [here](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS));
+       - through a dedicated REST service that returns a JSON.
 
      In relation to the **REST** access, for example, the following **REST service** can be used:   
 
@@ -491,7 +491,7 @@ The types of widgets available within EcoPortal are:
 
      In the submission area all submissions made for that resource are available. The table includes four columns:
 
-       - **Submission**: shows the version loaded in EcoPortal with the labels next to it. The labels assigned automatically by the portal are parsed (the resource has been parsed), indexed (the resource has been indexed), metrics (the metrics for that resource have been calculated) and annotator (the resource is ready to annotate some text via [API](http://ecoportal.lifewatchitaly.eu:8080/documentation#nav_annotator) or the [Annotator tools](http://ecoportal.lifewatchitaly.eu/annotator)). **EcoPortal** indexes the latest submission. The previous submissions will show the "Archived" label, which means that submission will no longer be published;
+       - **Submission**: shows the version loaded in EcoPortal with the labels next to it. The labels assigned automatically by the portal are parsed (the resource has been parsed), indexed (the resource has been indexed), metrics (the metrics for that resource have been calculated) and annotator (the resource is ready to annotate some text via [API](http://ecoportal.lifewatchitaly.eu:8080/documentation#nav_annotator) or the [Annotator tools](http://ecoportal.lifewatchitaly.eu/annotator)). EcoPortal indexes the latest submission. The previous submissions will show the "Archived" label, which means that submission will no longer be published;
        - **Release date**: shows the date (`mm/dd/yy`) when the new resource was released (manually set by the user);
        - **Upload date**: shows the date (`mm/dd/yy`) when the resource was published on EcoPortal for the first time (automatically set by the system);
        - **Downloads**: permits download of the resource in different formats SKOS, OBO, UMLS, OWL, CSV, RDF/XML, depending on the format of the resource. Furthermore, when more submissions are made for a resource, the system allows an automatic download report (Diff) of the differences between the submitted versions.
@@ -500,8 +500,8 @@ The types of widgets available within EcoPortal are:
 
   * ### Views Area 
     In this area you can see the views for the selected semantic resource or create a new view. A view provides a manageable portion of a larger semantic resource for localized applications and users, if you are creating a resource as a view it means that:
-      - it allows the precise extraction of sub-resources of a larger resource,
-      - it allows for localized personalization and use of the larger portion of a resource,
+      - it allows the precise extraction of sub-resources of a larger resource;
+      - it allows for localized personalization and use of the larger portion of a resource;
       - it enables the interoperability between large semantic resources and applications.
      Each displayed view is linked for an easy consultation.
 
@@ -520,7 +520,7 @@ The types of widgets available within EcoPortal are:
   You can use the advanced search options for including in your search:
     - **Property Values**: named association between two entities. Examples are "definition" (a relationship between a class and some text) and "part of" (a relationship between two classes).
     - **Obsolete Classes**: a class that the authors of the semantic resource have flagged as being obsolete and which they recommend that people not use.   These classes are often left in semantic resources (rather than removing them entirely) so that existing systems that depend on them will continue to function.
-    - **Semantic Resource Views**: Search only semantic resource views.  
+    - **Semantic Resource Views**: search only semantic resource views.  
 
   Moreover, you can narrow your search by selecting “exact matches” and/or “classes with definitions”. Finally, you can type in the "Categories" field to select one or more categories and/or you can also select a set of semantic resources from the "select from list" field. The search will be refined according to only the categories and semantic resources selected.
 
@@ -542,9 +542,9 @@ The types of widgets available within EcoPortal are:
 <a name="mappings"/>
 
 * ## Mappings 
-  **The Mappings tool** allows you  to associate two or more terms in different semantic resources. This association typically, but not always, represents a degree of similarity between the terms. The author of the mapping defines the semantics of a particular mapping. It is also usual for a mapping to be bi-directional, but again, this is not required. 
+  The Mappings tool allows you  to associate two or more terms in different semantic resources. This association typically, but not always, represents a degree of similarity between the terms. The author of the mapping defines the semantics of a particular mapping. It is also usual for a mapping to be bi-directional, but again, this is not required. 
   To browse mappings for a semantic resource, select the semantic resource from the drop-down menu. You will then see a table showing all semantic resources for which at least one mapping exists between that semantic resource and the semantic resource you selected. Select a semantic resource from this table to browse the mappings between the two semantic resources. 
-  To <b>access mappings programmatically</b>, please see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#Mapping">Mappings REST API documentation</a>.
+  To access mappings programmatically, please see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#Mapping">Mappings REST API documentation</a>.
 
 
   <a name="mappingsources"/>
