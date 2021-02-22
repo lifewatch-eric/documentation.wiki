@@ -53,7 +53,7 @@ The EcoPortal Home Page is constituted by:
          - Recommender
          - VocBench
       3. **Support** - to ask for support in relation to questions, error reports, feedback, etc. by means of a user-friendly contact form.
-      4. **About Us** - information in relation to who we are, what **LifeWatch ERIC** is and what **EcoPortal** is.  
+      4. **About Us** - information in relation to who we are, what LifeWatch ERIC is and what EcoPortal is.  
 
 The Home Page contains two sections where you can quickly view or query the available resources. In particular:  
   - you can quickly search for terms by entering a class name into the "Search for a class" field in the form to be redirected to the page showing the results;
