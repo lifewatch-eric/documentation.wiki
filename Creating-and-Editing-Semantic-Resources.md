@@ -31,6 +31,21 @@
 
 # Creating and Editing Semantic Resource in VocBench  
 
+<a href="https://vocbench.lifewatchitaly.eu/vocbench3/" target="_blank">VocBench EcoPortal</a> is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources in the ecological domain. To create a new project in VocBench EcoPortal you have two possibilities:
+  1. If you are not registered you have to do it at the following [link](https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0). 
+     After filling in some personal data, and if you already have a semantic resource published in EcoPortal, insert into “Existing semantic resource?” the full name and acronym, e.g., [Fish Traits Thesaurus (FISHTRAITS)](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS). By default, the last version on EcoPortal is loaded, otherwise you have to specify the version from which to start editing in VocBench. NOTE: to request editing of an EcoPortal semantic resource, you must be the owner of that resource.
+Otherwise, in order to  create a new semantic resource, you have to specify: 
+       - **New semantic resource**: the name of the project, e.g., Fish Traits Thesaurus. NOTE: it is suggested to specify the full name that will be used in EcoPortal;
+       - **BaseURI**: the URL necessary for the creation of a project;
+       - **Model**: the model of the new project which can be [OWL](https://www.w3.org/TR/owl-features/) or [SKOS](https://www.w3.org/TR/skos-reference/). NOTE: To understand the support of the SKOS model in EcoPortal we recommend reading the following [section](#skossupport). 
+
+  2. If you are already registered, click on the "Request Project" button in the [Home Page](https://vocbench.lifewatchitaly.eu/vocbench3/#/Home) and fill in the form as specified above.
+After this, the administrator will create a new project assigning you the role of [Project Manager](http://vocbench.uniroma2.it/doc/user/roles_adm.jsf). The administrator will specify all technical details needed for the creation of the new project, e.g., lexicalisation, history, validation and blacklisting and the type of the repository access, whch is a remote triple store like GraphDB store.  
+Then in the list of projects, there should be a new item for the (empty) project. The open folder indicates that the project is open, but it may be necessary to click on the radio button on the left to access the project.
+
+
+
+
 <p align="justify">At this moment <a href="https://vocbench.lifewatchitaly.eu/vocbench3/" target="_blank">VocBench EcoPortal</a> is an active service on the EcoPortal platform that allows you to edit and publish specific semantic resources of ecological domain. For this reason the user does not have the possibility to create their own semantic resources without the approval of the administration. The creation of a project in VocBench EcoPortal is the responsibility of the administration which, once the project has been created, assigns the role of <a href="http://vocbench.uniroma2.it/doc/user/roles_adm.jsf" target="_blank">Project Manager</a> to the user who has requested it.
 <br/>
 To request the creation of a project in <b>VocBench EcoPortal</b> the user has two possibilities:
