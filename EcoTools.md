@@ -1,3 +1,4 @@
+<div align="justify">
 ***
 
 > - [Home Page](#homepage)  
@@ -625,3 +626,4 @@ The types of widgets available within EcoPortal are:
 
        Registration VocBench EcoPortal: [link](https://vocbench.lifewatchitaly.eu/vocbench3/#/Registration/0)
 
+</div>
