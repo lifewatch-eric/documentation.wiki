@@ -16,7 +16,7 @@ This page contains general information about EcoPortal:
 
 ## What is EcoPortal and who developed it?
 
-EcoPortal is a repository for semantic resources in the ecological domain, developed by <a href="https://www.lifewatch.eu/" target="_blank">LifeWatch ERIC</a>, [link](https://www.lifewatch.eu){:target="_blank"} for different kinds of stakeholders (researchers, vocabularies managers, data managers, ontologists, etc.). EcoPortal supports the community in the creation, management, mapping and alignment of its semantic resources and subsequently also of its data. 
+EcoPortal is a repository for semantic resources in the ecological domain, developed by [LifeWatch ERIC](https://www.lifewatch.eu/), [link](https://www.lifewatch.eu/){:target="_blank"} for different kinds of stakeholders (researchers, vocabularies managers, data managers, ontologists, etc.). EcoPortal supports the community in the creation, management, mapping and alignment of its semantic resources and subsequently also of its data. 
 
 ***
 
