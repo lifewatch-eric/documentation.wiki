@@ -5,30 +5,18 @@
 >   * [Registration EcoPortal](#registrationecoportal)
 > - [Tools](#tools)
 >   * [Browse](#browse) 
->     * [Viewing and editing Mappings](#vieweditmappings)  
->     * [Viewing and editing notes](#vieweditnotes)  
->     * [How EcoPortal displays concepts and mappings](#displayconceptsmappings) 
->     * [Viewing concepts and Mappings](#viewconceptsmappings)
->       * [Undoing and redoing actions](#undoingredoingactions)
->       * [Viewing information about a concept or relationship](#viewinformationconcept)
->     * [Searching for concepts](#searchconcepts)
->     * [Displaying other concepts](#displayconcepts)  
->       * [Adding a concept to a visualization using its unique ID](#addconceptvisualization)
->       * [Removing a concept from a visualization](#removeconceptvisualization)
->     * [Changing how concepts are displayed](#changedisplayconcepts)
->       * [Layouts](#layouts)
->       * [Adjusting the display of edges between concepts](#adjustdisplayedge)
->       * [Controlling the display of concepts and semantic resources](#controldisplayconcepts)
->       * [Working with node expansions](#worknodeexpansion)
->     * [Sharing and saving visualizations](#sharesave)  
->     * [Viewing an overview of the mappings to an semantic resource](#viewmappings)  
->     * [Semantic resource Metrics in EcoPortal](#semantic-resource-metrics-in-ecoportal)  
->       * [Statistical Metrics](#statistical-metrics)
->       * [Quality-Control and Quality-Assurance Metrics](#quality-control-and-quality-assurance-metrics)
->       * [Metrics computation and semantic resource metadata](#metrics-computation-and-semantic-resource-metadata)
->       * [Representing metrics](#representing-metrics)
->       * [Accessing metrics](#accessing-metrics)
->       * [REST service access](#rest-service-access)
+>     * [Menu Area](#menuarea)  
+>       * [Classes](#classestab)
+>       * [Properties](#propertiestab)
+>       * [Notes](#notestab)
+>       * [Mappings](#mappingstab)
+>       * [Widget](#widgettab)
+>     * [Details Area](#detailsarea)  
+>     * [Download Area](#downloadarea) 
+>     * [Metrics Area](#metricarea)
+>     * [Submission Area](#submissionarea)
+>     * [View Area](#viewarea)  
+>     * [Project Area](#projectarea)
 >   * [Search](#search) 
 >   * [Mappings](#mappings) 
 >     * [Mapping Sources](#mappingsources)  
@@ -169,6 +157,8 @@ All information available through the EcoPortal website is also available throug
       - View and edit notes
       - View and edit mappings
       - Select a widget  
+     
+     <a name="classestab"/>
 
      **Classes**
 
@@ -192,10 +182,14 @@ All information available through the EcoPortal website is also available throug
 
            ![Class Mappings Page](TODO)  
 
+     <a name="propertiestab"/>
+
      **Properties**  
      In the summary page of the selected semantic resource, when clicking on **Tab Properties**, you can see all the properties used within the selected semantic resource. The same as for the Classes tab, the interactive property tree is shown on the left, while the property details are shown on the right.
      
      ![Property details Page](TODO)  
+
+     <a name="notestab"/>
 
      **Notes**  
      In the Notes tab you can see all the comments or proposals issued by registered EcoPortal users. You can add comments or proposals only if you are registered and logged in by clicking on the "Add Comment" and "Add Proposal" buttons.  
@@ -208,10 +202,14 @@ All information available through the EcoPortal website is also available throug
          ![Add new proposal form](TODO)  
        - **Subscribe/Unsubscribe to notes emails:** you can subscribe to receive emails whenever comments or proposals from other users are provided by clicking on the "Subscribe to notes emails" link. You can manage your subscriptions on the “Account Settings” page and click on “Unsubscribe” link to stop receiving emails.	
 
+     <a name="mappingstab"/>
+
      **Mappings**  
      In the **Mappings tab** you can see all mappings of the selected semantic resource. The table includes two columns: Semantic Resource and Mappings. The first identifies the semantic resource where mappings were found, and the second shows the number of mappings. You can click on a semantic resource to see all the mappings found.
 
      ![Mappings Page Resource](TODO)  
+
+     <a name="widgetstab"/>
 
      **Widgets**   
      In the **Widgets tab** you can see different types of widgets that you can use within a web page.
@@ -445,7 +443,8 @@ The types of widgets available within EcoPortal are:
 
      The service returns a **JSON** that contains the version id for the semantic resource and the values for the metrics: 
 
-     `    {
+     ```json 
+     {
      "id": "http://193.204.79.110:8080/ontologies/FISHTRAITS/submissions/1/metrics",
      "classes": 2,
      "individuals": 220,
@@ -474,7 +473,42 @@ The types of widgets available within EcoPortal are:
             "@vocab": "http://data.bioontology.org/metadata/"
      }
     }
-`
+     ```  
+
+     If a given semantic resource has more than 200 classes identified for any single metric, then that metric will provide an error message in place of the class list. Two states are available:
+       - **limitpassed**: it means that the 200-class limit was reached and passed. When this error  presents, it is followed by the total number of classes in the semantic resource that matches this metric;
+       - **alltriggered**: it means that every class in the semantic resource matched this metric. 
+
+
+   <a name="submissionarea"/>
+
+  * ### Submission Area 
+      
+    ![SubmissionArea](TODO)
+
+     In the submission area all submissions made for that resource are available. The table includes four columns:
+
+       - **Submission**: shows the version loaded in EcoPortal with the labels next to it. The labels assigned automatically by the portal are parsed (the resource has been parsed), indexed (the resource has been indexed), metrics (the metrics for that resource have been calculated) and annotator (the resource is ready to annotate some text via [API](http://ecoportal.lifewatchitaly.eu:8080/documentation#nav_annotator) or the [Annotator tools](http://ecoportal.lifewatchitaly.eu/annotator)). **EcoPortal** indexes the latest submission. The previous submissions will show the "Archived" label, which means that submission will no longer be published;
+       - **Release date**: shows the date (`mm/dd/yy`) when the new resource was released (manually set by the user);
+       - **Upload date**: shows the date (`mm/dd/yy`) when the resource was published on EcoPortal for the first time (automatically set by the system);
+       - **Downloads**: permits download of the resource in different formats SKOS, OBO, UMLS, OWL, CSV, RDF/XML, depending on the format of the resource. Furthermore, when more submissions are made for a resource, the system allows an automatic download report (Diff) of the differences between the submitted versions.
+
+   <a name="viewsarea"/>
+
+  * ### Views Area 
+    In this area you can see the views for the selected semantic resource or create a new view. A view provides a manageable portion of a larger semantic resource for localized applications and users, if you are creating a resource as a view it means that:
+      - it allows the precise extraction of sub-resources of a larger resource,
+      - it allows for localized personalization and use of the larger portion of a resource,
+      - it enables the interoperability between large semantic resources and applications.
+     Each displayed view is linked for an easy consultation.
+
+   <a name="projectarea"/>
+
+  * ### Project Area 
+    In this area you can see the projects using the selected semantic resource or create a new project. Each project displayed is linked for easy consultation.
+
+
+
 
    <a name="vieweditmappings"/>
 
