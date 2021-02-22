@@ -69,7 +69,8 @@ LifeWatch ERIC 2020. Ecoportal, the repository of semantic resources for the eco
          <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.png" alt="fiore"/>
     </td>
     <td align="center" width="300" height="300">
-      <h3>Nicola Fiore</h3>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/nicola-fiore.png" alt="fiore"/>      
+<h3>Nicola Fiore</h3>
       <p>LifeWatch ERIC Service Centre ICT Coordinator<p/>
      <address>
        <a href="mailto:nicola.fiore[at]lifewatch.eu">nicola.fiore[at]lifewatch.eu</a>
@@ -92,7 +93,8 @@ LifeWatch ERIC 2020. Ecoportal, the repository of semantic resources for the eco
          <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/lucia-vaira.png" alt="vaira"/>
     </td>
     <td align="center" width="300" height="300">
-      <h3>Lucia Vaira</h3>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/lucia-vaira.png" alt="vaira"/>      
+<h3>Lucia Vaira</h3>
       <p>LifeWatch ERIC Web Portal Officer<p/>
       <address>
        <a href="mailto:lucia.vaira[at]lifewatch.eu">lucia.vaira[at]lifewatch.eu</a>
@@ -102,7 +104,8 @@ LifeWatch ERIC 2020. Ecoportal, the repository of semantic resources for the eco
          <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/claudio-cruschi.jpg" alt="cruschi"/>
     </td>
     <td align="center" width="300" height="300">
-      <h3>Claudio Cruschi</h3>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/claudio-cruschi.jpg" alt="cruschi"/>      
+<h3>Claudio Cruschi</h3>
       <p>Senior Software Engineer Consultant<p/>
       <address>
        <a href="mailto:c.cruschi[at]elif.it">c.cruschi[at]elif.it</a>
@@ -114,7 +117,8 @@ LifeWatch ERIC 2020. Ecoportal, the repository of semantic resources for the eco
          <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/pierfrancesco-tommasino.jpg" alt="tommasino"/>
     </td>
     <td align="center" width="300" height="300">
-      <h3>Pierfrancesco Tommasino</h3>
+<img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/pierfrancesco-tommasino.jpg" alt="tommasino"/>      
+<h3>Pierfrancesco Tommasino</h3>
       <p>LifeWatch ERIC Research Fellow<p/>
       <address>
        <a href="mailto:pierfrancesco.tommasino[at]iret.cnr.it">pierfrancesco.tommasino[at]iret.cnr.it</a>
