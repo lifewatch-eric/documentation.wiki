@@ -45,7 +45,14 @@
 <a name="homepage"/>
 
 ## Home Page
+The EcoPortal Home Page is constituted by:
+  - a header that includes the logo on the left and the navigation bar to the right;
+  - two calls to actions and some statistical information as plain content;
+  - a footer that includes all the support information.
 ![EcoPortal](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoPortal.png)
+
+
+
 **EcoPortal** provides access to ecological semantic resources and tools for working with them. EcoPortal allows you to:
  * [browse](#browse) the semantic resources;
  * [search](#search) for a term across multiple semantic resources;
