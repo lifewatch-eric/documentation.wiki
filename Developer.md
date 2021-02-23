@@ -1,3 +1,5 @@
+<div align="justify">
+
 ***
 
 > [Programming with the EcoPortal API](#ecoportalapi)
@@ -282,3 +284,5 @@ The EcoPortal REST API to access information is available here:
              - **tree.selectClass(classId)**: activates the class in the tree with the matching URI (classId). This will only work if the class is already visible.
              - **tree.jumpToClass(classId)**: replaces the current tree with a version that is expanded with a path from the root to the given class. This method is triggered when selecting a class from the search field. The provided class will be selected in the tree when the tree returns.
              - **tree.changeOntology(ontologyAcronym)**: replaces the current tree with the roots from the given semantic resource.
+
+</div>
