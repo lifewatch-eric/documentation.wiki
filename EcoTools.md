@@ -210,7 +210,7 @@ All information available through the EcoPortal website is also available throug
      **Mappings**  
      In the Mappings Tab you can see all mappings of the selected semantic resource. The table includes two columns: Semantic Resource and Mappings. The first identifies the semantic resource where mappings were found, and the second shows the number of mappings. You can click on a semantic resource to see all the mappings found.
 
-     ![Mappings Page Resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/mappingsPage.png)  
+     ![Mappings Page Resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/mappingsPageResource.png)  
 
      <a name="widgetstab"/>
 
@@ -546,6 +546,8 @@ The types of widgets available within EcoPortal are:
   To browse mappings for a semantic resource, select the semantic resource from the drop-down menu. You will then see a table showing all semantic resources for which at least one mapping exists between that semantic resource and the semantic resource you selected. Select a semantic resource from this table to browse the mappings between the two semantic resources. 
   To access mappings programmatically, please see our <a href="http://ecoportal.lifewatch.eu:8080/documentation#Mapping">Mappings REST API documentation</a>.
 
+  ![Mappings Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/mappingsPage.png)  
+
 
   <a name="mappingsources"/>
 
@@ -591,6 +593,8 @@ The types of widgets available within EcoPortal are:
     - **Detail of knowledge**: what is the level of detail provided by the semantic resource for the input data? It is computed using the number of definitions, synonyms and properties of the semantic resource classes that cover the input data.
     - **Specialization**: how specialized is the semantic resource to the input data’s domain? This is calculated using the number and type of the annotations done with the semantic resource and the position of each annotated class in the semantic resource hierarchy. The result is normalized by the size of the semantic resource, in order to identify small semantic resources that are specialized to the input data.  
 
+  ![Recommender Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/recommenderPage.png)  
+
   For each of these four criteria, a score is computed. Then, the scores obtained are weighted and aggregated into a final score for the semantic resource.    
   The default weights used to aggregate the scores can be changed in the advanced options section. 
   Note that besides the output of the semantic resource, which returns a ranked list of semantic resources, the Recommender also has a semantic resource sets output, which allows you to find those semantic resource sets that improve the coverage provided by individual semantic resources. 
@@ -607,6 +611,8 @@ The types of widgets available within EcoPortal are:
   In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF) the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. Use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match. 
   To generate annotations programmatically see the <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator" target="_blank">REST API documentation</a>.
   For more details about the workings of the Annotator, please visit <a href="https://www.ncbi.nlm.nih.gov/pubmed/19761568" target="_blank">Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14</a>
+
+  ![Annotator Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/annotatorPage.png)  
 
 
 <a name="vocbench"/>
