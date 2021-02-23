@@ -38,7 +38,7 @@
 
     You can also check the "Subscribe to email notifications for new notes" box if you are interested in updates from users of the EcoPortal community.
 
-    ![Publish New Semantci Resource Page](TODO)
+    ![Publish New Semantci Resource Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/publishNewSemanticResource.png)
 
     Once you have filled out the form, click the "Create semantic resource" button in order to create the summary page for your semantic resource. Finally, on the summary page, clicking on the "Add submission” link you can fill in the new submission form where you will be able to specify:  
     - **Format**: semantic resource format (OBO,OWL,SKOS,UMLS);
@@ -49,7 +49,7 @@
     - **Documentation Page**: URL of the resource documentation if it exists;
     - **Publications Page**: URL of articles or other products (e.g. book, book chapter, report) in which the semantic resource is referenced (e.g. DOI of a scientific article).
 
-    ![Add new Submission Page](TODO)
+    ![Add new Submission Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/addNewSubmission.png)
 
     Once you have created the semantic resource submission, usually right away you can access its basic information and possibly its classes, if there are not too many of them. More detailed indexing takes place asynchronously, often scheduled at night. All of that should be finished by the next day (Pacific Time); if not, please send an email to the support list. 
 
