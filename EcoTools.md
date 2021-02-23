@@ -524,7 +524,7 @@ The types of widgets available within EcoPortal are:
 
   Moreover, you can narrow your search by selecting “exact matches” and/or “classes with definitions”. Finally, you can type in the "Categories" field to select one or more categories and/or you can also select a set of semantic resources from the "select from list" field. The search will be refined according to only the categories and semantic resources selected.
 
-  ![Class Search page](TODO)
+  ![Class Search page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/searchPage.png)
 
   Because of performance concerns, the search returns only the top 100 matches.
   The search result will display the matched terms and their associated semantic resource. For each search result you can also see (links in green):  
