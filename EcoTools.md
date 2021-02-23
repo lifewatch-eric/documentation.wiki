@@ -148,7 +148,7 @@ All information available through the EcoPortal website is also available throug
      6. [views area](#viewsarea)
      7. [project area](#projectarea)
    
-   ![Summary page semantic resource](TODO)  
+   ![Summary page semantic resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/summaryPage.png)  
 
 
    <a name="menuarea"/>
