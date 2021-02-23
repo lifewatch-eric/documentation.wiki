@@ -190,12 +190,12 @@ The EcoPortal REST API to access information is available here: http://ecoportal
        <a name="semanticresourcevisualizationwidget"/>
 
        * ### Semantic resource visualization widget
-         To add a widget visualizing your semantic resource in your HTML page, copy the code from the Widget page of your semantic resource of interest. Here is an example:
+         To add a widget visualizing your semantic resource in your HTML page, copy the code from the Widget page of your semantic resource of interest. Here is an example:  
 
-         <pre><code class="xml">
+         <code class="xml">
                   &lt;iframe src="http://ecoportal.lifewatchitaly.eu/widgets/visualization/?ontology=FISHTRAITS&class=SELECT_CLASS&apikey=YOUR_API_KEY"frameborder="0"&gt;
                   &lt;/iframe&gt;
-         </code></pre>
+         </code>
 
        <a name="ecoportalsemanticresourcetreewidget"/>
 
