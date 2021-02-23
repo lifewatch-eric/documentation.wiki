@@ -34,9 +34,11 @@ Otherwise, in order to  create a new semantic resource, you have to specify:
        - **BaseURI**: the URL necessary for the creation of a project;
        - **Model**: the model of the new project which can be [OWL](https://www.w3.org/TR/owl-features/) or [SKOS](https://www.w3.org/TR/skos-reference/). NOTE: To understand the support of the SKOS model in EcoPortal we recommend reading the following [section](#skossupport). 
 
-![Registration VocBench](TODO)
+     ![Registration VocBench](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/registration-VocBench.png)
 
   2. If you are already registered, click on the "Request Project" button in the [Home Page](https://vocbench.lifewatchitaly.eu/vocbench3/#/Home) and fill in the form as specified above.  
+
+     ![Request new Project](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/VocBench/requestProject.png)
 
 After this, the administrator will create a new project assigning you the role of [Project Manager](http://vocbench.uniroma2.it/doc/user/roles_adm.jsf). The administrator will specify all technical details needed for the creation of the new project, e.g., lexicalisation, history, validation and blacklisting and the type of the repository access, whch is a remote triple store like GraphDB store.  
 Then in the list of projects, there should be a new item for the (empty) project. The open folder indicates that the project is open, but it may be necessary to click on the radio button on the left to access the project.
