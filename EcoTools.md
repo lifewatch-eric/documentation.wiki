@@ -537,7 +537,7 @@ The types of widgets available within EcoPortal are:
 <a name="publish"/>
 
 * ## Publish 
-  The Publish tool allows you to publish a new semantic resource. For details see the [dedicated section of the documentation](#TODO).
+  The Publish tool allows you to publish a new semantic resource. For details see the [dedicated section of the documentation](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#howtopublish).
 
 <a name="mappings"/>
 
