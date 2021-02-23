@@ -119,7 +119,7 @@ All information available through the EcoPortal website is also available throug
     1. you can go through the list and select the semantic resource to see more detailed information;
     2. you can start typing the semantic resource name or abbreviation in the “Search…” field.  
    
-   ![Browse page screen](TODO)  
+   ![Browse page screen](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/browsePage.png)  
 
    In both cases, you can further refine your search by using the filters provided on the left-hand side of the page. To add a filter to your search, click the checkbox or filter label. Upon selecting the filter, the search will be updated to show results which contain the selected filter. Repeat the process to add additional filters.
    Moreover, you can sort the list by choosing the desired criteria (upper right side of the list of resource):
@@ -131,7 +131,7 @@ All information available through the EcoPortal website is also available throug
 
    Furthermore, once logged into EcoPortal, in the "Account Settings" section, you can select only the semantic resources that you need to see without viewing others. 
    
-   ![Custom semantic resource set: in Settings Page Account](TODO)  
+   ![Custom semantic resource set: in Settings Page Account](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/customSemanticResourceSet.png)  
 
    To access semantic resources programmatically, see our [Resources REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_resource_endpoints) (then take a look under Media Types). You will be able to see semantic resources that are marked “Public” because submitters have the facility to control who can browse the terms in their semantic resources by marking them with “Public” or “Private” visibility. In order to browse the terms in these private resources you have to be [logged](#loginecoportal) into EcoPortal and have access to the semantic resource. In particular:
      - for **public semantic resource**, the resources are accessible and can be viewed by all users even if they are not logged in;
@@ -165,7 +165,7 @@ All information available through the EcoPortal website is also available throug
 
      **Classes**
 
-     ![Classes Page](TODO)  
+     ![Classes Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/classesPage.png)  
      
      In the summary page of the semantic resource, when clicking on Tab Classes, you will see:
        - on the top of the left column a search field for classes and concepts discovery; below  the navigation tree of the concepts or interactive classes, whether it is ontology or controlled vocabulary;
@@ -183,26 +183,26 @@ All information available through the EcoPortal website is also available throug
             Mappings with source equal to [LOOM](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#mappingsources) are automatically identified by EcoPortal. 
             Furthermore, you can click on the "Create new Mapping" button to manually insert mappings by filling in the following fields: target semantic resource or view; target class; details; comment; mapping relation type.
 
-           ![Class Mappings Page](TODO)  
+           ![Class Mappings Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/classMappingsTab.png)  
 
      <a name="propertiestab"/>
 
      **Properties**  
      In the summary page of the selected semantic resource, when clicking on Properties Tab, you can see all the properties used within the selected semantic resource. The same as for the Classes Tab, the interactive property tree is shown on the left, while the property details are shown on the right.
      
-     ![Property details Page](TODO)  
+     ![Property details Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/propertyPage.png)  
 
      <a name="notestab"/>
 
      **Notes**  
      In the Notes tab you can see all the comments or proposals issued by registered EcoPortal users. You can add comments or proposals only if you are registered and logged in by clicking on the "Add Comment" and "Add Proposal" buttons.  
 
-     ![Notes section details Page](TODO)  
+     ![Notes section details Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/notesSectionDetailPage.png)  
 
        - **Add a new comment:** you can send a comment to the owner of the resource by specifying the subject and writing a free text comment.  
-         ![Add new comment form](TODO)  
+         ![Add new comment form](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/addComment.png)  
        - **Add a new proposal:** you can send a proposal to the owner of the resource to modify or create new relationships or classes/concepts.  
-         ![Add new proposal form](TODO)  
+         ![Add new proposal form](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/addProposal.png)  
        - **Subscribe/Unsubscribe to notes emails:** you can subscribe to receive emails whenever comments or proposals from other users are provided by clicking on the "Subscribe to notes emails" link. You can manage your subscriptions on the “Account Settings” page and click on “Unsubscribe” link to stop receiving emails.	
 
      <a name="mappingstab"/>
@@ -210,7 +210,7 @@ All information available through the EcoPortal website is also available throug
      **Mappings**  
      In the Mappings Tab you can see all mappings of the selected semantic resource. The table includes two columns: Semantic Resource and Mappings. The first identifies the semantic resource where mappings were found, and the second shows the number of mappings. You can click on a semantic resource to see all the mappings found.
 
-     ![Mappings Page Resource](TODO)  
+     ![Mappings Page Resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/mappingsPage.png)  
 
      <a name="widgetstab"/>
 
@@ -223,7 +223,7 @@ The types of widgets available within EcoPortal are:
        - **Tree Widget**: display a tree for classes in the selected semantic resource with a search field.
      You can use the widgets only if you are registered in EcoPortal with an associated [API-KEY](https://github.com/lifewatch-eric/documentation/wiki/Developer#apikey).  
 
-     ![Widgets page](TODO) 
+     ![Widgets page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/widgetPage.png) 
 
 
    <a name="detailsarea"/>
@@ -406,7 +406,7 @@ The types of widgets available within EcoPortal are:
       - Json (DATACITE) button provides the DataCite metadata;
       - Json (ECOPORTAL) button provides all EcoPortal metadata.
 
-      ![DownloadArea](TODO)
+      ![DownloadArea](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/downloadArea.png)
 
    <a name="metricsarea"/>
 
@@ -487,7 +487,7 @@ The types of widgets available within EcoPortal are:
 
   * ### Submission Area 
       
-    ![SubmissionArea](TODO)
+    ![SubmissionArea](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/submissionArea.png)
 
      In the submission area all submissions made for that resource are available. The table includes four columns:
 
