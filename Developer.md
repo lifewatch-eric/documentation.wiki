@@ -6,7 +6,7 @@
 >     * [Semantic resource Web Services](#semantic-resource-web-services)  
 >     * [Annotator Web Service](#annotator-web-service)  
 >   - [EcoPortal Widgets](#ecoportalwidgets)  
->     * [How to use NCBO Widgets](#howtouseecoportalwidgets)  
+>     * [How to use EcoPortal Widgets](#howtouseecoportalwidgets)  
 >     * [Types of EcoPortal Widgets and use cases](#typesecoportalwidgets)  
 >       * [Term-selection field on a form](#termselectionfield)  
 >         * [Auto-generated hidden form elements](#hiddenformelements)  
