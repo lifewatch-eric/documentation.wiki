@@ -47,13 +47,13 @@ The EcoPortal Home Page is constituted by:
       1. **Login** - to access the login/registration form.
          If you are already logged in, your username will be displayed here. 
       2. **Tools** - to access the list of tools provided by EcoPortal, that are:
-         - Browse(link)
-         - Search
-         - Publish
-         - Annotator
-         - Mappings
-         - Recommender
-         - VocBench
+         - [Browse](#browse)
+         - [Search](#search)
+         - [Publish](#publish)
+         - [Annotator](#annotator)
+         - [Mappings](#mappings)
+         - [Recommender](#recommender)
+         - [VocBench](#vocbench)
       3. **Support** - to ask for support in relation to questions, error reports, feedback, etc. by means of a user-friendly contact form.
       4. **About Us** - information in relation to who we are, what LifeWatch ERIC is and what EcoPortal is.  
 
