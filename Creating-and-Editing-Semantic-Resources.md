@@ -1,3 +1,5 @@
+<div align="justify">
+
 ***
 > - [Creating and Editing Semantic Resource in VocBench](#createupdatevocbench)
 > - [EcoPortal Deployer for VocBench 3](#ecoportaldeployervb)
@@ -335,4 +337,4 @@ of the **OntoPortal Deployer** should match the version identifier of the data d
      Needed for a complete, parseable RDF file!
      >  `</rdf:RDF>`
 
-   
+</div>   
