@@ -34,8 +34,7 @@ All the content that the EcoPortal uses (and more!) is available via REST servic
   - search across all semantic resources in EcoPortal;
   - get hierarchy information for EcoPortal semantic resources (such as parents, children, or siblings of a class, roots or leaves of a class hierarchy).
 
-The EcoPortal REST API to access information is available here:  
-  - http://ecoportal.lifewatch.eu:8080/documentation   
+The EcoPortal REST API to access information is available here: http://ecoportal.lifewatch.eu:8080/documentation   
 
    <a name="apikey"/>
 
@@ -51,7 +50,7 @@ The EcoPortal REST API to access information is available here:
      There are several ways in which you can use the EcoPortal technology for your own website or in your application. Here some use cases:
        - I have a list of terms that were used to annotate a dataset, how can I see if any of these terms exist in standard semantic resources? Use the [“Search” web service](http://ecoportal.lifewatchitaly.eu:8080/documentation#nav_search) to search terms in all EcoPortal semantic resources. If you have a limited number of terms, searching each one individually via the EcoPortal Search tool with the user interface may be sufficient. Otherwise, for a long list of terms, use the “Search” web service directly.
 
-       - I would like to find all the terms mapped from my semantic resource to other semantic resources in EcoPortal. Use the [“Mapping” web service](http://ecoportal.lifewatchitaly.eu:8080/documentation#Mapping) to find terms in other EcoPortal semantic resources that are similar to the terms in your semantic resource. These mappings include mappings include those generated manually (**DbXrefs**) and programatically (**LOOM**).
+       - I would like to find all the terms mapped from my semantic resource to other semantic resources in EcoPortal. Use the [“Mapping” web service](http://ecoportal.lifewatchitaly.eu:8080/documentation#Mapping) to find terms in other EcoPortal semantic resources that are similar to the terms in your semantic resource. These mappings include mappings include those generated manually (DbXrefs) and programatically (LOOM).
 
        - I have a web form including text fields which I would like to populate with semantic resource terms, e.g., to select relevant terms from a specific EcoPortal semantic resource. Use the [“Autocomplete” widget](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#widgetstab). Click on the "Get Code" button for the code and instructions on how to add this JavaScript to your web form.
 
@@ -72,9 +71,9 @@ The EcoPortal REST API to access information is available here:
 
      * ## How to use EcoPortal Widgets
        You can add any EcoPortal widget to your HTML page or web form by following these steps:
-          - find the semantic resource that you are interested in by browsing the list of [EcoPortal semantic resources](http://ecoportal.lifewatchitaly.eu/ontologies) (e.g., Fish Traits Thesaurus)
-          - click on the semantic resource name to get to the page with [Details for that semantic resource](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS) (e.g., the Details for Fish Traits Thesaurus)
-          - in the semantic resource details page, go to the “Widgets” tab;
+          - find the semantic resource that you are interested in by browsing the list of [EcoPortal semantic resources](http://ecoportal.lifewatchitaly.eu/ontologies) (e.g., Fish Traits Thesaurus);
+          - click on the semantic resource name to get to the page with [Details for that semantic resource](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS) (e.g., the Details for Fish Traits Thesaurus);
+          - in the semantic resource details page, go to the Widgets tab;
           - select the widget that you want to use;
           - click the button below the widget to get usage instructions.
 
@@ -84,9 +83,9 @@ The EcoPortal REST API to access information is available here:
        - **[Term-selection field on a form](#termselectionfield)**: you can add a text field to your web form that will allow users to enter a term from a controlled vocabulary (e.g., terms from a single semantic resource)
           - **Example use case**: let us suppose that you are running a tissue microarray database and that users can upload sample descriptions to your database by means of a web form. Usually, there is a field to specify the diagnosis related to the tissue sample that the user is filling in. This field is often a text-box or a dropdown menu, populated with a list of controlled terms. The free text-box is prone to errors, while the dropdown becomes unmanageable with too many terminologies. The EcoPortal term-selection widget allows users to easily select a term from an ontology or a controlled vocabulary to fill in the specific field. For example, when the user starts typing "fish", the term "fish traits'' pops up.
           - **What does the term-selection field get you**:
-              - Auto-complete the text field so that you don't need to type the whole term
-              - The controlled vocabulary provides consistency in the manner in which different users use a specific term
-              - When a new version of your controlled vocabulary becomes available in EcoPortal, the widget will automatically use that new version.  
+              - auto-complete the text field so that you don't need to type the whole term;
+              - the controlled vocabulary provides consistency in the manner in which different users use a specific term;
+              - when a new version of your controlled vocabulary becomes available in EcoPortal, the widget will automatically use that new version.  
 
        - **[Semantic resource search widget](#semanticresourcesearchwidget)**: you can add a search box to your website that will allow users to search a specific EcoPortal semantic resource. When the user selects the term of interest (with the help of the auto-complete feature), she/he can move directly to the EcoPortal summary page of the corresponding concept.
        - **[Semantic resource visualization widget](#semanticresourcevisualizationwidget)**: you can put a widget on your website that shows your semantic resource of interest, or a part of it, and obtain the same result as in the  ["Visualize" tab in EcoPortal](http://ecoportal.lifewatchitaly.eu/ontologies/STY/?p=classes&conceptid=http%3A%2F%2Fpurl.bioontology.org%2Fontology%2FSTY%2FT071#visualization).
@@ -96,7 +95,7 @@ The EcoPortal REST API to access information is available here:
 
        * ### Term-selection field on a form
          To add a field to your web form that allows users to retrieve a term from the semantic resource of interest, do the following:
-            - download the [form_complete.js](http://ecoportal.lifewatchitaly.eu/javascripts/widgets/form_complete.js) file and put it on your server
+            - download the [form_complete.js](http://ecoportal.lifewatchitaly.eu/javascripts/widgets/form_complete.js) file and put it on your server;
             - in the header of the page where you want the field, include the form_complete.js file;
             - in the form, specify the field class in the following format: `bp_form_complete-{semantic_resource_acronym_list}-{value}`
               - **Example:** `bp_form_complete-FISHTRAITS-uri` will use FISH TRAITS Thesaurus (the acronym is FISHTRAITS) and will put the term URI in the field after the user selects the term from the pull-down list
@@ -155,8 +154,8 @@ The EcoPortal REST API to access information is available here:
 
        * ### Semantic resource search widget
          To add a search widget to your HTML page that allows users to search for a specific semantic resource: 
-           - download the [quick_jump.js](http://bioportal.bioontology.org/javascripts/widgets/quick_jump.js) file and put it on your server
-           - Copy the code below and paste it to your HTML page.  
+           - download the [quick_jump.js](http://bioportal.bioontology.org/javascripts/widgets/quick_jump.js) file and put it on your server;
+           - copy the code below and paste it to your HTML page.  
 
              <pre><code class="xml">
               &lt;div id="bp_quick_jump"&gt;&lt;/div&gt;
@@ -271,7 +270,7 @@ The EcoPortal REST API to access information is available here:
          <a name="publicmethods"/>
 
          * ### Public Methods
-           There are a variety of methods to call on the object that is returned when calling **NCBOTree**(). They can be used to get information about the state of the tree or to programmatically interact with it.
+           There are a variety of methods to call on the object that is returned when calling NCBOTree(). They can be used to get information about the state of the tree or to programmatically interact with it.
 
            `var tree = $("#tree").data("NCBOTree");`  
            OR  
@@ -280,9 +279,9 @@ The EcoPortal REST API to access information is available here:
            `var tree = document.getElementById("tree").NCBOTree;`  
 
            Once you have the tree instance, you can call the following methods:
-             - **tree.selectedClass()**: returns an object that represents the currently-selected class. The object includes attributes for ID, prefLabel, and URL. URL is the REST location of the class, and performing an **HTTP GET** on that URL will provide a **JSON** representation of the class;
-             - **tree.selectClass(classId)**: activates the class in the tree with the matching URI (classId). This will only work if the class is already visible.
-             - **tree.jumpToClass(classId)**: replaces the current tree with a version that is expanded with a path from the root to the given class. This method is triggered when selecting a class from the search field. The provided class will be selected in the tree when the tree returns.
+             - **tree.selectedClass()**: returns an object that represents the currently-selected class. The object includes attributes for ID, prefLabel, and URL. URL is the REST location of the class, and performing an HTTP GET on that URL will provide a JSON representation of the class;
+             - **tree.selectClass(classId)**: activates the class in the tree with the matching URI (classId). This will only work if the class is already visible;
+             - **tree.jumpToClass(classId)**: replaces the current tree with a version that is expanded with a path from the root to the given class. This method is triggered when selecting a class from the search field. The provided class will be selected in the tree when the tree returns;
              - **tree.changeOntology(ontologyAcronym)**: replaces the current tree with the roots from the given semantic resource.
 
 </div>
