@@ -104,9 +104,9 @@ The EcoPortal REST API to access information is available here: http://ecoportal
               - **OR** you can use 'all' to search across all EcoPortal semantic resource:
               `bp_form_complete-all-uri`  
             - you can use the following parameters to select which value will be placed into the user-visible input field: 
-              - `uri` : put the complete URI of the term (e.g., [TODO](rename baseURI));
-              - `shortid `:  put the short id of the term, as used in EcoPortal (e.g., [TODO](rename local name));
-              - `name ` : put the preferred name of the term (e.g., "Trait");
+              - `uri` : put the complete URI of the term (e.g., http://thesauri.lifewatchitaly.eu/FishTraits/?tema=5);
+              - `shortid `:  put the short id of the term, as used in EcoPortal (e.g., "?tema=5");
+              - `name ` : put the preferred name of the term (e.g., "Fish Trait");
 
          <a name="hiddenformelements"/>
 
