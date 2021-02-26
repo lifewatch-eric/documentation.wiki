@@ -413,7 +413,8 @@ The types of widgets available within EcoPortal are:
   * ### Metrics Area 
     This section describes the metrics that EcoPortal calculates for the semantic resources in its repository. EcoPortal calculates metrics when the semantic resource is uploaded and will store them as part of the [BioPortal Ontology Metadata](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#bioportal-metadata). There are two groups of metrics:  
       - statistical metrics;
-      - quality-control and quality-assurance metrics.
+      - quality-control and quality-assurance metrics.  
+
      Some metrics are meaningful only for semantic resources in a specific representation language (e.g., there are no individuals to count in the ontologies in OBO format).  
 
      ![Metrics Table](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/metrics_Fish_Traits_thesaurus.png)
