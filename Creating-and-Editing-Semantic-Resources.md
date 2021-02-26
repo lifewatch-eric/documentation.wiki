@@ -179,7 +179,7 @@ To understand in detail the different aspects of the user experience on VocBench
     ![verification.png](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoportalDeployer/test/verification.png)
 
     The semantic resource submission may not immediately appear on the EcoPortal web application in the list of the semantic resource submissions. Submissions are handled asynchronously: at first, we might see that the submission has just been Uploaded, but subsequently we should see that it is marked with Parsed, Indexed, Metrics and Annotator.
-    In some circumstances, the new submission may not be visible at all just inside the web page. In this case, we can verify that EcoPortal has received the submission by retrieving the submissions using the [REST API](https://www.postman.com/downloads/).
+    In some circumstances, the new submission may not be visible at all just inside the web page. In this case, we can verify that EcoPortal has received the submission by retrieving the submissions using the [REST API](http://ecoportal.lifewatchitaly.eu:8080/documentation#Ontology).
 
 <a name="skossupport"/>
 
