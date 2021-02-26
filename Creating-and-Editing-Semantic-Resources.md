@@ -13,7 +13,6 @@
 >      * [Hierarchy in SKOS vocabularies](#skoshierarchy)
 >      * [Metrics data for SKOS vocabularies](#skosmetrics)
 >      * [SKOS-XL](#skosxl)
->      * [SKOS mapping properties](#skosmapping)
 >    - [Example of valid SKOS](#examplevalidskos)
 >      * [Example header](#exampleheader)
 >      * [Example semantic resource description](#exampledescrption)
@@ -254,11 +253,6 @@ To understand in detail the different aspects of the user experience on VocBench
   * ### SKOS-XL  
     Currently EcoPortal offers no support for the [SKOS eXtension for Labels (SKOS-XL)](https://www.w3.org/TR/skos-reference/#xl). A suggested workaround for SKOS vocabularies that make use of SKOS-XL, is to dump the value of labels (i.e., `skosxl:literalForm` of `skosxl:*Label instances`) into the corresponding `skos:*Label` property.
    
-
-  <a name="skosmapping"/>
-
-  * ### SKOS mapping properties  
-    At this time, EcoPortal doesn't use SKOS mapping properties, i.e., `skos:*Match`, to populate the mapping repository. One-to-one mappings between SKOS concepts need to be uploaded separately via the EcoPortal REST API.
 
 
 <a name="examplevalidskos"/>
