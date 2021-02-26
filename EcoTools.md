@@ -20,12 +20,12 @@
 >     * [View Area](#viewarea)  
 >     * [Project Area](#projectarea)
 >   * [Search](#search) 
+>   * [Publish](#publish) 
+>   * [Annotator](#annotator) 
 >   * [Mappings](#mappings) 
 >     * [Mapping Sources](#mappingsources)  
 >     * [Mapping Relationship](#mappingrelationships)  
 >   * [Recommender](#recommender) 
->   * [Annotator](#annotator) 
->   * [Projects](#projects) 
 >   * [Vocbench](#vocbench)
 >     * [Login VocBench EcoPortal](#loginvb)
 >     * [Registration VocBench EcoPortal](#registrationvb)
@@ -539,6 +539,20 @@ The types of widgets available within EcoPortal are:
 * ## Publish 
   The Publish tool allows you to publish a new semantic resource. For details see the [dedicated section of the documentation](https://github.com/lifewatch-eric/documentation/wiki/Publishing-Semantic-Resources#howtopublish).
 
+
+<a name="annotator"/>
+
+* ## Annotator 
+  
+  The Annotator tool allows you to **generate annotations** by entering or pasting free text in the box and clicking on the “Get Annotations” button.
+  The system matches words in the text to terms in the semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and IDs. 
+  In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF), the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. Use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match. 
+  To generate annotations programmatically, see the <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator" target="_blank">REST API documentation</a>.
+  For more details about the workings of the Annotator, please visit <a href="https://www.ncbi.nlm.nih.gov/pubmed/19761568" target="_blank">Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14</a>
+
+  ![Annotator Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/annotatorPage.png)  
+
+
 <a name="mappings"/>
 
 * ## Mappings 
@@ -600,19 +614,6 @@ The types of widgets available within EcoPortal are:
   Note that besides the output of the semantic resource, which returns a ranked list of semantic resources, the Recommender also has a semantic resource sets output, which allows you to find those semantic resource sets that improve the coverage provided by individual semantic resources. 
   To retrieve semantic resource recommendations programmatically, please see our [Semantic Resource Recommender REST API documentation](http://ecoportal.lifewatch.eu:8080/documentation#nav_recommender).  
   For more details about the workings of the Recomender and to cite it , please visit [Martínez-Romero, M., Jonquet, C., O’Connor, M. J., Graybeal, J., Pazos, A., Musen, M. A. (2017). NCBO Ontology Recommender 2.0: An Enhanced Approach For Biomedical Ontology Recommendation. Journal of Biomedical Semantics, 8(21), 1-22](https://jbiomedsem.biomedcentral.com/articles/10.1186/s13326-017-0128-y)
-
-
-<a name="annotator"/>
-
-* ## Annotator 
-  
-  The Annotator tool allows you to **generate annotations** by entering or pasting free text in the box and clicking on the “Get Annotations” button.
-  The system matches words in the text to terms in the semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and IDs. 
-  In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF), the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. Use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match. 
-  To generate annotations programmatically, see the <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator" target="_blank">REST API documentation</a>.
-  For more details about the workings of the Annotator, please visit <a href="https://www.ncbi.nlm.nih.gov/pubmed/19761568" target="_blank">Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14</a>
-
-  ![Annotator Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/annotatorPage.png)  
 
 
 <a name="vocbench"/>
