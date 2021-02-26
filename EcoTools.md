@@ -115,7 +115,7 @@ All information available through the EcoPortal website is also available throug
 <a name="browse"/>
 
 * ## Browse 
-  The Browser tool allows you to search semantic resources. When you open the browser page to find a semantic resource you have two options:
+  The Browser tool allows you to search semantic resources. When you open the browser page to find a semantic resource, you have two options:
     1. you can go through the list and select the semantic resource to see more detailed information;
     2. you can start typing the semantic resource name or abbreviation in the “Search…” field.  
    
