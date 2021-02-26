@@ -23,7 +23,13 @@ Here is a list of documentation maintained by the LifeWatch ERIC Service Centre:
 
 **Semantic Resources Development Projects:**  
 Here are some of the semantic resources development projects in which LifeWatch ERIC has participated in:
-  - FISHTRAITS 
+  - [FISHTRAITS - Fish Traits Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS)
+  - [ENDEMISMS - Endemism Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/ENDEMISMS)
+  - [PHYTOTRAITS - Phytoplankton Traits Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/PHYTOTRAITS)
+  - [MACROALGAETRAITS - Macroalgae Traits Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/MACROALGAETRAITS)
+  - [ALIENSPECIES - Alien Species Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/ALIENSPECIES)
+  - [ZOOPLANKTRAITS - Zooplankton Traits Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/ZOOPLANKTRAITS)
+
 
 ***
 
