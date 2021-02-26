@@ -176,7 +176,7 @@ All information available through the EcoPortal website is also available throug
            ![Visualization Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/UISemanticResources/displaysconceptsmappings.png)  
 
          - **Notes**: tab showing all the notes issued by EcoPortal users in relation to the selected class/concept. You must be logged in to be able to issue generic comments or proposals regarding new classes, new relationships or to change properties.
-         - **Class Mappings**:tab showing all the mappings associated with the selected class/concept. For each mapping you can see:
+         - **Class Mappings**: tab showing all the mappings associated with the selected class/concept. For each mapping you can see:
              - mapping to: the name of the selected class/concept mapped to the class/concept of another resource;
              - semantic resource: the semantic resource of the mapped class/concept;
              - source: the mapping algorithm.  
@@ -208,7 +208,7 @@ All information available through the EcoPortal website is also available throug
      <a name="mappingstab"/>
 
      **Mappings**  
-     In the Mappings Tab you can see all mappings of the selected semantic resource. The table includes two columns: Semantic Resource and Mappings. The first identifies the semantic resource where mappings were found, and the second shows the number of mappings. You can click on a semantic resource to see all the mappings found.
+     In the Mappings Tab you can see all the mappings of the selected semantic resource. The table includes two columns: Semantic Resource and Mappings. The first identifies the semantic resource where mappings are found, and the second shows the number of mappings. You can click on a semantic resource to see all the mappings found.
 
      ![Mappings Page Resource](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/mappingsPageResource.png)  
 
@@ -245,7 +245,7 @@ The types of widgets available within EcoPortal are:
            VISIBILITY  
         </td>
         <td>
-           Resource visibility: Private or Public. You will only read Private if you have access to that resource.
+           Resource visibility: Private or Public. You will only be able to read Private resources if you have previously requested access to them.
         </td>
       </tr>
       <tr>
@@ -346,7 +346,7 @@ The types of widgets available within EcoPortal are:
            RELEASE DATE  
         </td>
         <td>
-           Date on which the resource is published / released on EcoPortal
+           Date on which the resource was published / released on EcoPortal
         </td>
       </tr>
       <tr>
@@ -429,7 +429,7 @@ The types of widgets available within EcoPortal are:
        - **maximum number of children**: the maximum number of children in the semantic resource;
        - **average number of children**: the average number of children at one level in the tree.
 
-     **Quality-Control and Quality-Assurance Metrics** provide some indication of the quality of the semantic resource and help semantic resource authors to improve their quality. To improve their usefulness, we limit the size of lists for any one of these metrics to 200. Semantic resources with more than 200 classes in a category will still have the total number of classes in that category counted, but no list will be available. 
+     **Quality-Control and Quality-Assurance Metrics** provide some indication of the quality of the semantic resource and help semantic resource authors to improve their quality. To improve their usefulness, we limit the size of lists for any one of these metrics to 200. Semantic resources with more than 200 classes in a category will still have the total number of classes in that category counted, but no list will be available. Please notice that:
 
        - **classes with a single child**: a list of classes that have only one subclass in the is-a hierarchy. While technically there is no problem in having only one subclass, this situation often indicates that either the hierarchy is under-specified, or the distinction between the class and the subclass is not appropriate;
        - **classes with more than 25 children**: a list of classes that have more than direct subclasses. A class that has more than 25 subclasses is a candidate for which additional distinctions and categorization are needed;
@@ -499,9 +499,9 @@ The types of widgets available within EcoPortal are:
    <a name="viewsarea"/>
 
   * ### Views Area 
-    In this area you can see the views for the selected semantic resource or create a new view. A view provides a manageable portion of a larger semantic resource for localized applications and users, if you are creating a resource as a view it means that:
+    In this area you can see the views for the selected semantic resource or create a new view. A view provides a manageable portion of a larger semantic resource for localised applications and users. If you are creating a resource as a view it means that:
       - it allows the precise extraction of sub-resources of a larger resource;
-      - it allows for localized personalization and use of the larger portion of a resource;
+      - it allows for localised personalization and use of the larger portion of a resource;
       - it enables the interoperability between large semantic resources and applications.
      Each displayed view is linked for an easy consultation.
 
@@ -552,7 +552,7 @@ The types of widgets available within EcoPortal are:
   <a name="mappingsources"/>
 
   * ### Mapping Sources 
-    Mappings were generated by the **LOOM** algorithm automatically based on close lexical match between preferred names of terms or a preferred name and a synonym. The lexical match involves removing white-spaces and punctuation from labels. Any labels with no more than 3 characters are excluded. These mappings are represented by the mapping relationship "`skos:closeMatch`".
+    Mappings are generated by a **LOOM** algorithm automatically based on close lexical match between preferred names of terms or a preferred name and a synonym. The lexical match involves removing white-spaces and punctuation from labels. Any labels with no more than 3 characters are excluded. These mappings are represented by the mapping relationship "`skos:closeMatch`".
     Mapping for terms with the same URI from different semantic resources are represented by the mapping relationship "`skos:exactMatch`".
     Mappings between semantic resource terms related by an **OBO** xref property. are represented by the mapping relationship "`skos:relatedMatch`". 
     See also [OBO mappings](http://obofoundry.org/index.cgi?show=mappings).
@@ -591,7 +591,7 @@ The types of widgets available within EcoPortal are:
     - **Coverage**: to what extent does the semantic resource represent the input? The Recommender invokes the Annotator service to obtain all the annotations for the input and then uses those annotations to compute a coverage score for each semantic resource.
     - **Acceptance**: how well-known and trusted by the ecological community is the semantic resource? The number of visits to the semantic resource page in EcoPortal and the presence or absence of the semantic resource in UMLS are used to compute an acceptance score for each semantic resource.
     - **Detail of knowledge**: what is the level of detail provided by the semantic resource for the input data? It is computed using the number of definitions, synonyms and properties of the semantic resource classes that cover the input data.
-    - **Specialization**: how specialized is the semantic resource to the input data’s domain? This is calculated using the number and type of the annotations done with the semantic resource and the position of each annotated class in the semantic resource hierarchy. The result is normalized by the size of the semantic resource, in order to identify small semantic resources that are specialized to the input data.  
+    - **Specialisation**: how specialised is the semantic resource to the input data’s domain? This is calculated using the number and type of the annotations done with the semantic resource and the position of each annotated class in the semantic resource hierarchy. The result is normalised by the size of the semantic resource, in order to identify small semantic resources that are specialised to the input data.  
 
   ![Recommender Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/recommenderPage.png)  
 
@@ -608,8 +608,8 @@ The types of widgets available within EcoPortal are:
   
   The Annotator tool allows you to **generate annotations** by entering or pasting free text in the box and clicking on the “Get Annotations” button.
   The system matches words in the text to terms in the semantic resources by doing an exact string comparison (a “direct” match) between the text and semantic resource term names, synonyms, and IDs. 
-  In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF) the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. Use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match. 
-  To generate annotations programmatically see the <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator" target="_blank">REST API documentation</a>.
+  In addition to the direct matches, the user may **expand the set of matches** by including matches from mapped terms and from hierarchical expansion. For most semantic resources (OWL and UMLS RRF), the system performs the hierarchical expansion on the superclass (“is-a”) relationship. For OBO semantic resources the hierarchical expansion also includes the part-of relationship. Use the “number of levels” field to control the number of levels up the hierarchy for which the system will return terms for a given match. 
+  To generate annotations programmatically, see the <a href="http://ecoportal.lifewatch.eu:8080/documentation#nav_annotator" target="_blank">REST API documentation</a>.
   For more details about the workings of the Annotator, please visit <a href="https://www.ncbi.nlm.nih.gov/pubmed/19761568" target="_blank">Shah et al BMC Bioinformatics. 2009 Sep 17;10 Suppl 9:S14</a>
 
   ![Annotator Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/annotatorPage.png)  
@@ -618,7 +618,7 @@ The types of widgets available within EcoPortal are:
 <a name="vocbench"/>
 
 * ## Vocbench 
-  The Vocbench tool allows you to manage [OWL](https://www.w3.org/TR/owl2-overview/) ontologies, [SKOS](https://www.w3.org/TR/skos-reference/)(/[XL](https://www.w3.org/TR/skos-reference/skos-xl.html/)) thesauri, [Ontolex-lemon lexicons](https://www.w3.org/2016/05/ontolex/) and generic RDF datasets. It is a web-based, multilingual, collaborative development platform, designed to meet the needs of semantic web and linked data environments. VocBench business and data access layers are realized by Semantic Turkey, an open-source platform for Knowledge Acquisition and Management realized by the [ART Research Group](http://art.uniroma2.it/) at the [University of Rome Tor Vergata](http://www.uniroma2.it/). EcoPortal uses Vocbench as an editor for its resources with a customized version (v.8.0.2-beta.0). 
+  The Vocbench tool allows you to manage [OWL](https://www.w3.org/TR/owl2-overview/) ontologies, [SKOS](https://www.w3.org/TR/skos-reference/)(/[XL](https://www.w3.org/TR/skos-reference/skos-xl.html/)) thesauri, [Ontolex-lemon lexicons](https://www.w3.org/2016/05/ontolex/) and generic RDF datasets. It is a web-based, multilingual, collaborative development platform, designed to meet the needs of semantic web and linked data environments. VocBench business and data access layers are realized by Semantic Turkey, an open-source platform for Knowledge Acquisition and Management realised by the [ART Research Group](http://art.uniroma2.it/) at the [University of Rome Tor Vergata](http://www.uniroma2.it/). EcoPortal uses Vocbench as an editor for its resources with a customised version (v.8.0.2-beta.0). 
   The official documentation of VocBench can be consulted at the following [link](http://vocbench.uniroma2.it/doc/). For a detailed description of the VocBench version for EcoPortal, please refer to the following [page](https://github.com/lifewatch-eric/documentation/wiki/Creating-and-Editing-Semantic-Resources).  
   **Note**: At this moment it is not possible to make a single registration on EcoPortal and VocBench. For now, you have to register separately for both services.
 
