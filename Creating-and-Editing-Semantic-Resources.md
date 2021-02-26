@@ -168,7 +168,7 @@ To understand in detail the different aspects of the user experience on VocBench
     Our suggestion is not to export the “CURRENT” version that denotes the continually evolving data being edited in a project. Indeed, any submission should be done through the following procedure:  
       - create a dump of the data and assign it a version identifier;
       - temporarily switch to the dumped data;
-      - make the submission using the already described export procedure: the field version in the configuration of the OntoPortal Deployer should match the version identifier of the data dump.
+      - make the submission using the already described export procedure: the field version in the configuration of the **EcoPortal Deployer** should match the version identifier of the data dump.
 
 
 <a name="verification"/>
