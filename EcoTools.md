@@ -59,7 +59,7 @@ The EcoPortal Home Page is constituted by:
 
 The Home Page contains two sections where you can quickly view or query the available resources. In particular:  
   - you can quickly search for terms by entering a class name into the "Search for a class" field in the form to be redirected to the page showing the results;
-  - you can start entering free text in the "Find a semantic resource" field in order to quickly find the resource you are interested in by using the autocompletion functionality and then selecting the summary page;   
+  - you can start entering free text in the "Find a semantic resource" field in order to quickly find the resource you are interested in by using the autocompletion functionality and then selecting the summary page.   
 
 Moreover, you can also see the EcoPortal statistics such as number of published resources, number of classes, etc.
 
