@@ -15,7 +15,7 @@ Here a list of software developed and maintained by the LifeWatch ERIC Service C
 Here is a list of documentation maintained by the LifeWatch ERIC Service Centre:
   - [EcoPortal wiki](#macroAreas) - navigate through the macro areas to find in detail all the user guides and technical documentation.
   - [EcoPortal Help](http://ecoportal.lifewatchitaly.eu/help) - get help with the user interface and instructions for commonly performed tasks.
-  - [EcoPortal REST API Documentation](http://ecoportal.lifewatchitaly.eu:8080/documentation/) - see a list of available endpoints with usage instructions.
+  - [EcoPortal REST API Documentation](http://ecoportal.lifewatchitaly.eu:8080/documentation) - see a list of available endpoints with usage instructions.
   - [EcoPortal Virtual Appliance](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) - read a Get Started guide and installation instructions.
 
 **Mail Support:**  
