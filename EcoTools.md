@@ -84,7 +84,6 @@ EcoPortal provides access to ecological semantic resources and tools for working
  * [browse mappings](#mappings) among terms in different semantic resources;
  * [receive recommendations](#recommender) on which semantic resources are most relevant for a given corpus;
  * [annotate text](#annotator) with terms from semantic resources;
- * [search ecological resources](#resourceindex) for a given term;
  * [browse a selection of projects](#projects) that use EcoPortal resources;
  * [create and edit semantic resources](#vocbench) with Vocbench Editor.
 
