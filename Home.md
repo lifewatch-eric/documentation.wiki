@@ -7,7 +7,7 @@ Please visit our [main site](http://ecoportal.lifewatchitaly.eu/) for more infor
 
 **Software:**  
 Here a list of software developed and maintained by the LifeWatch ERIC Service Centre:
-  - [EcoPortal](http://ecoportal.lifewatchitaly.eu/) - a web-based application for accessing and sharing semantic resources in the ecological domain.
+  - [EcoPortal](http://ecoportal.lifewatch.eu/) - a web-based application for accessing and sharing semantic resources in the ecological domain.
   - [EcoPortal REST API](http://ecoportal.lifewatchitaly.eu:8080/) - a RESTful API to access EcoPortal content.
   - [EcoPortal Virtual Appliance](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) - which contains EcoPortal and the EcoPortal REST API, runs on Linux. Ecoportal uses OntoPortal Virtual Appliance v2.5. 
 
