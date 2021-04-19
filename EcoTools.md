@@ -17,7 +17,7 @@
 >     * [Download Area](#downloadarea) 
 >     * [Metrics Area](#metricsarea)
 >     * [Submission Area](#submissionarea)
->     * [View Area](#viewsarea)  
+>     * [Views Area](#viewsarea)  
 >     * [Project Area](#projectarea)
 >   * [Search](#search) 
 >   * [Publish](#publish) 
