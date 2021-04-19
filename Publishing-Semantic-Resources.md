@@ -34,7 +34,7 @@
     - **Administrators**: you can select the owners of the resource. Please note that users must be registered in EcoPortal otherwise they are not shown in the list to add other owners to. The owners of the resource can edit the list and then make submissions.
     - **Viewing restriction**: you can select whether the display of the resource to be submitted is public (all users, even unregistered users, can see it) or private, always indicating in the form the accounts that can access this resource.
     - **Categories**: you can select the categories to which the resource belongs, for example to improve the search tools.
-    - **View**: you can check "this semantic resource is a view of" if you want to create a new semantic resource as a [view](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#viewarea) of a selected semantic resource from the dropdown field.
+    - **View**: you can check "this semantic resource is a view of" if you want to create a new semantic resource as a [view](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#viewsarea) of a selected semantic resource from the dropdown field.
 
     You can also check the "Subscribe to email notifications for new notes" box if you are interested in updates from users of the EcoPortal community.
 
