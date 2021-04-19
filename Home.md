@@ -14,21 +14,21 @@ Here a list of software developed and maintained by the LifeWatch ERIC Service C
 **Documentation:**  
 Here is a list of documentation maintained by the LifeWatch ERIC Service Centre:
   - [EcoPortal wiki](#macroAreas) - navigate through the macro areas to find in detail all the user guides and technical documentation.
-  - [EcoPortal Help](http://ecoportal.lifewatchitaly.eu/help) - get help with the user interface and instructions for commonly performed tasks.
-  - [EcoPortal REST API Documentation](http://ecoportal.lifewatchitaly.eu:8080/documentation) - see a list of available endpoints with usage instructions.(the original documentation from the NCBO BioPortal)
+  - [EcoPortal Help](http://ecoportal.lifewatch.eu/help) - get help with the user interface and instructions for commonly performed tasks.
+  - [EcoPortal REST API Documentation](http://ecoportal.lifewatch.eu:8080/documentation) - see a list of available endpoints with usage instructions.(the original documentation from the NCBO BioPortal)
   - [EcoPortal Virtual Appliance](https://www.bioontology.org/wiki/Category:NCBO_Virtual_Appliance) - read a Get Started guide and installation instructions.
 
 **Mail Support:**  
-  - [Mail support](http://ecoportal.lifewatchitaly.eu/feedback?location=http%253A%252F%252Fecoportal.lifewatchitaly.eu%252F&pop=true) - support is available for Questions, Error reports, Feature requests, Semantic resource submissions, etc.
+  - [Mail support](http://ecoportal.lifewatch.eu/feedback?location=http%253A%252F%252Fecoportal.lifewatch.eu%252F&pop=true) - support is available for Questions, Error reports, Feature requests, Semantic resource submissions, etc.
 
 **Semantic Resources Development Projects:**  
 Here are some of the semantic resources development projects in which LifeWatch ERIC has participated in:
-  - [FISHTRAITS - Fish Traits Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/FISHTRAITS)
-  - [ENDEMISMS - Endemism Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/ENDEMISMS)
-  - [PHYTOTRAITS - Phytoplankton Traits Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/PHYTOTRAITS)
-  - [MACROALGAETRAITS - Macroalgae Traits Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/MACROALGAETRAITS)
-  - [ALIENSPECIES - Alien Species Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/ALIENSPECIES)
-  - [ZOOPLANKTRAITS - Zooplankton Traits Thesaurus](http://ecoportal.lifewatchitaly.eu/ontologies/ZOOPLANKTRAITS)
+  - [FISHTRAITS - Fish Traits Thesaurus](http://ecoportal.lifewatch.eu/ontologies/FISHTRAITS)
+  - [ENDEMISMS - Endemism Thesaurus](http://ecoportal.lifewatch.eu/ontologies/ENDEMISMS)
+  - [PHYTOTRAITS - Phytoplankton Traits Thesaurus](http://ecoportal.lifewatch.eu/ontologies/PHYTOTRAITS)
+  - [MACROALGAETRAITS - Macroalgae Traits Thesaurus](http://ecoportal.lifewatch.eu/ontologies/MACROALGAETRAITS)
+  - [ALIENSPECIES - Alien Species Thesaurus](http://ecoportal.lifewatch.eu/ontologies/ALIENSPECIES)
+  - [ZOOPLANKTRAITS - Zooplankton Traits Thesaurus](http://ecoportal.lifewatch.eu/ontologies/ZOOPLANKTRAITS)
 
 
 ***
