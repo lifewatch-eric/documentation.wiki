@@ -30,7 +30,7 @@
     - **Name**: name of the semantic resource
     - **Acronym**: semantic resource acronym 
     - **Administrators**: you can select the administrators of the resource. Please note that they must be registered in EcoPortal otherwise they are not shown on the users list. The administrators of the resource can edit the list and make submissions.
-    - **Viewing restriction**: you can select whether the display of the resource to be submitted is public (all users, even unregistered users, can see it) or private, always indicating in the form the accounts that can access this resource.
+    - **Viewing restriction**: you can select whether the resource is to be submitted for public viewing (i.e., all users, even ones not registered on the EcoPortal, may see it on the resources list and may display its contents) or for private viewing only, indicating in the form the accounts that can access it.
     - **Categories**: you can select the categories to which the resource belongs, for example to improve the search tools.
     - **View**: you can check "this semantic resource is a view of" if you want to create a new semantic resource as a [view](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#viewsarea) of a selected semantic resource from the dropdown field.
 
