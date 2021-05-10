@@ -35,7 +35,7 @@
       > For the moment, this functionality is not active. It will be activated in the near future, with the incorporation of categories from a published thesaurus.
     - **View**: you can check "this semantic resource is a view of" if you want to create a new semantic resource as a [view](https://github.com/lifewatch-eric/documentation/wiki/EcoTools#viewsarea) of a selected semantic resource from the dropdown field.
 
-    You can also check the "Subscribe to email notifications for new notes" box if you are interested in updates from users of the EcoPortal community.
+    You can also check the "Subscribe to email notifications for new notes" box if you are interested in receiving notifications when users of the EcoPortal community post notes on your published resource.
 
     ![Publish New Semantci Resource Page](https://github.com/lifewatch-eric/documentation/blob/main/assets/img/EcoTools/publishNewSemanticResource.png)
 
