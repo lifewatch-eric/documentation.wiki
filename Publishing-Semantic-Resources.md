@@ -23,7 +23,7 @@
 
   In order to publish a semantic resource on the EcoPortal website, you first need to [Create an Account](http://ecoportal.lifewatch.eu/accounts/new). Once your account is set up, you can  [Login](http://ecoportal.lifewatch.eu/login?redirect=http%3A%2F%2Fecoportal.lifewatchitaly.eu%2F) to start the publishing process.
 
-  From the main EcoPortal page, navigate to Tools -> Publish. Alternatively, if you are on the Browsing page (from Tools -> Browse), you may publish your semantic resource by clicking on the Submit New Ontology button.
+  From the main EcoPortal page, navigate to Tools -> Publish. Alternatively, if you are on the Browsing page (from Tools -> Browse), you may publish your semantic resource by clicking on the "Publish New Semantic Resource" button.
  
   In the resulting form, you will be asked to fill out some metadata about your semantic resource:   
 
