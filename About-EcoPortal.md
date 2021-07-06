@@ -102,7 +102,7 @@ LifeWatch ERIC 2020. EcoPortal, the repository of semantic resources for the eco
          <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/Xeni.jpg" alt="xeni"/>
     </td>
     <td align="center" width="300" height="300">
-<h3>Claudio Cruschi</h3>
+<h3>Xeni Kechagioglou</h3>
       <p>LifeWatch ERIC Ontology Developer<p/>
       <address>
        <a href="mailto:xeni.kechagioglou[at]lifewatch.eu">xeni.kechagioglou[at]lifewatch.eu</a>
