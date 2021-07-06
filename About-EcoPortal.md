@@ -99,13 +99,13 @@ LifeWatch ERIC 2020. EcoPortal, the repository of semantic resources for the eco
       </address>
     </td>
     <td align="center" width="200" height="200">
-         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/claudio-cruschi.jpg" alt="cruschi"/>
+         <img src="https://github.com/lifewatch-eric/documentation/blob/main/assets/img/team/Xeni.jpg" alt="xeni"/>
     </td>
     <td align="center" width="300" height="300">
 <h3>Claudio Cruschi</h3>
-      <p>Senior Software Engineer Consultant<p/>
+      <p>LifeWatch ERIC Ontology Developer<p/>
       <address>
-       <a href="mailto:c.cruschi[at]elif.it">c.cruschi[at]elif.it</a>
+       <a href="mailto:xeni.kechagioglou[at]lifewatch.eu">xeni.kechagioglou[at]lifewatch.eu</a>
       </address>
     </td>
   </tr>
