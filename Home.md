@@ -1,5 +1,5 @@
 
-# EcoPortal Help Desk Documentation
+# EcoPortal Documentation
 
 Welcome to the **EcoPortal public wiki**. This wiki provides user guides and technical documentation for software developed by EcoPortal.
 Note that this EcoPortal documentation was last updated in February 2021.
